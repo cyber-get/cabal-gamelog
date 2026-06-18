@@ -1,0 +1,14 @@
+[Unit]
+Description=Reanalise do desfecho de upgrade (Cabal Audit DB)
+After=network.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/cabal_gamelog
+EnvironmentFile=/home/cabal_gamelog/scripts/trc-import.env
+ExecStart=/usr/bin/node /home/cabal_gamelog/scripts/analyze-upgrade-outcome.js
+User=root
+Group=root
+
+[Install]
+WantedBy=multi-user.target

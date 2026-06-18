@@ -1,0 +1,7990 @@
+[
+  {
+    "addr": "0x40559b",
+    "text": "_ZN11ACE_Log_Msg12program_nameEv"
+  },
+  {
+    "addr": "0x405a54",
+    "text": "_ZN16ACE_Log_Category7ace_libEv"
+  },
+  {
+    "addr": "0x405a93",
+    "text": "_ZN11ACE_Log_Msg3logEPKc16ACE_Log_PriorityP13__va_list_tagP20ACE_Log_Category_TSS"
+  },
+  {
+    "addr": "0x405b7a",
+    "text": "_ZN11ACE_Log_Msg18last_error_adapterEv"
+  },
+  {
+    "addr": "0x405c15",
+    "text": "_ZN11ACE_Log_Msg9set_flagsEm"
+  },
+  {
+    "addr": "0x405e20",
+    "text": "_ZN16ACE_Log_Category11per_thr_objEv"
+  },
+  {
+    "addr": "0x405fd1",
+    "text": "_ZN11ACE_Log_Msg4syncEPKc"
+  },
+  {
+    "addr": "0x406223",
+    "text": "_ZN11ACE_Log_Msg9clr_flagsEm"
+  },
+  {
+    "addr": "0x4062d3",
+    "text": "_ZN20ACE_Log_Category_TSS3logE16ACE_Log_PriorityPKcz"
+  },
+  {
+    "addr": "0x406a38",
+    "text": "_ZN11ACE_Log_Msg15conditional_setEPKciii"
+  },
+  {
+    "addr": "0x406f80",
+    "text": "_ZN11ACE_Log_Msg8instanceEv"
+  },
+  {
+    "addr": "0x407128",
+    "text": "_ZN11ACE_Log_Msg11msg_ostreamEPSob"
+  },
+  {
+    "addr": "0x4071d0",
+    "text": "_ZN11ACE_Log_Msg3logE16ACE_Log_PriorityPKcz"
+  },
+  {
+    "addr": "0x40acda",
+    "text": "strcpy"
+  },
+  {
+    "addr": "0x40ae49",
+    "text": "strcat"
+  },
+  {
+    "addr": "0x40ae56",
+    "text": "strcasecmp"
+  },
+  {
+    "addr": "0x40aeed",
+    "text": "strchr"
+  },
+  {
+    "addr": "0x40af3f",
+    "text": "strcmp"
+  },
+  {
+    "addr": "0x40bcc1",
+    "text": "_ZN13ACE_SingletonI7GameLog26ACE_Recursive_Thread_MutexE7cleanupEPv"
+  },
+  {
+    "addr": "0xb52001",
+    "text": "item_index"
+  },
+  {
+    "addr": "0xb53130",
+    "text": "13INVENTORYSLOT"
+  },
+  {
+    "addr": "0xb531e0",
+    "text": "23ACE_Unmanaged_SingletonI7GameLog26ACE_Recursive_Thread_MutexE"
+  },
+  {
+    "addr": "0xb53240",
+    "text": "13ACE_SingletonI7GameLog26ACE_Recursive_Thread_MutexE"
+  },
+  {
+    "addr": "0xb55640",
+    "text": "SetSlotRewardItem"
+  },
+  {
+    "addr": "0xb55660",
+    "text": "SetLineRewardItem"
+  },
+  {
+    "addr": "0xb55970",
+    "text": "[EMS] Invalid InventorySlot Count. (EventID:%d, Order:%d, UsingNextBoardCount:%d, BingoID:%d, Slot:%d, Rewards:%d, Requests:%d, CharIdx:%d)"
+  },
+  {
+    "addr": "0xb55f00",
+    "text": "N3EMS13TabeContainerINS_16TLotteryItemPoolEEE"
+  },
+  {
+    "addr": "0xb55f40",
+    "text": "N3EMS13TabeContainerINS_17TNPCItemShopItemsEEE"
+  },
+  {
+    "addr": "0xb55fc0",
+    "text": "N3EMS13TabeContainerINS_11TEventItemsEEE"
+  },
+  {
+    "addr": "0xb64780",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xb64d00",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xb65e80",
+    "text": "SetSyncBoughtItemCount"
+  },
+  {
+    "addr": "0xb65eb0",
+    "text": "SendIPCPackageItemReward"
+  },
+  {
+    "addr": "0xb65ed0",
+    "text": "DoPeriodItemPacking"
+  },
+  {
+    "addr": "0xb65ef0",
+    "text": "DoPeriodItemUnPacking"
+  },
+  {
+    "addr": "0xb65f20",
+    "text": "OnCSCCashServicePersonalBuyLimitInitReq"
+  },
+  {
+    "addr": "0xb65f60",
+    "text": "OnIPCCashServiceCharacterTradeInfoGetResult"
+  },
+  {
+    "addr": "0xb65fc0",
+    "text": "OnIPCCashServiceServerTradeInfoGetResult"
+  },
+  {
+    "addr": "0xb66000",
+    "text": "OnIPCCashServiceUserTradeInfoGetResult"
+  },
+  {
+    "addr": "0xb66080",
+    "text": "OnCSCCashServicePeriodItemReward"
+  },
+  {
+    "addr": "0xb662a2",
+    "text": "item_data"
+  },
+  {
+    "addr": "0xb662ac",
+    "text": "itemIdx"
+  },
+  {
+    "addr": "0xb662b4",
+    "text": "itemOption"
+  },
+  {
+    "addr": "0xb66314",
+    "text": "Cannot find serial(%q)"
+  },
+  {
+    "addr": "0xb667e0",
+    "text": "[CashService] paymentItemListPacket_.count(%d)"
+  },
+  {
+    "addr": "0xb66810",
+    "text": "[CashService] paymentItemMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb66840",
+    "text": "[CashService] sellItemListPacketMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb66958",
+    "text": "[CashService] personalBuyCountMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb66988",
+    "text": "[CashService] characterBuyCountMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb669b8",
+    "text": "[CashService] serialNumberMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb669e8",
+    "text": "[CashService] serialNumberMapR_.size()(%d)"
+  },
+  {
+    "addr": "0xb66a78",
+    "text": "[CashService] packageItemPacketMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb66aa8",
+    "text": "[CashService] packageItemMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb66ad8",
+    "text": "[CashService] packageItemRewardList_.size()(%d)"
+  },
+  {
+    "addr": "0xb66b08",
+    "text": "[CashService] periodItemPacketMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb66b38",
+    "text": "[CashService] periodItemMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb66b60",
+    "text": "[CashService] periodItemRewardMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb66c70",
+    "text": "[CashService] eventSaleItemPacket_.size()(%d)"
+  },
+  {
+    "addr": "0xb66cf8",
+    "text": "[CashService] eventSaleItemList_.size()(%d)"
+  },
+  {
+    "addr": "0xb66d28",
+    "text": "Invalid Event SaleItem : poolID(%d), tabID(%d), slotID(%d), eventSaleID(%d)"
+  },
+  {
+    "addr": "0xb66db8",
+    "text": "[PackageItem][Reward] Invalid Data. charIndex(%d), packageItemID(%d)"
+  },
+  {
+    "addr": "0xb66e00",
+    "text": "[PeriodItem] Invalid Data. charIndex(%d), periodItemID(%d)"
+  },
+  {
+    "addr": "0xb66e40",
+    "text": "[PeriodItem][Reward] Invalid Data. charIndex(%d), periodItemID(%d)"
+  },
+  {
+    "addr": "0xb66e88",
+    "text": "[PeriodItem][Reward] Invalid Data. charIndex(%d), periodItemID(%d), periodItemOrder(%d)"
+  },
+  {
+    "addr": "0xb66ee0",
+    "text": "[PeriodItem][Reward] PeriodItem Expiration. charIndex(%d), periodItemID(%d), time(%q < %q, %q)"
+  },
+  {
+    "addr": "0xb66f40",
+    "text": "[PeriodItem][Reward] Invalid PeriodItem UpdateDate. charIndex(%d), periodItemID(%d), UpdateDate(%q)"
+  },
+  {
+    "addr": "0xb66fa8",
+    "text": "[PeriodItem][Reward] Invalid PeriodItem Order. charIndex(%d), periodItemID(%d), periodItemOrder(%d)"
+  },
+  {
+    "addr": "0xb67010",
+    "text": "[PeriodItem][Reward] Invalid PeriodItem Type. charIndex(%d), periodItemID(%d), Type(%d)"
+  },
+  {
+    "addr": "0xb67068",
+    "text": "[PeriodItem][Reward] PeriodItem Condition. charIndex(%d), Type(%d), Key(%d/%d), Value(%d)"
+  },
+  {
+    "addr": "0xb670c8",
+    "text": "[PeriodItem][Reward] Invalid PeriodItem. charIndex(%d), periodItemID(%d)"
+  },
+  {
+    "addr": "0xb67118",
+    "text": "[PackageItem][Reward] Invalid SaleItem. charIndex(%d)"
+  },
+  {
+    "addr": "0xb67150",
+    "text": "SerialNum(%q), BuyCount(%d)%s%s"
+  },
+  {
+    "addr": "0xb67170",
+    "text": "Invalid CashService Data. (itemPrice) Group(%d), ItemIndex(%d)"
+  },
+  {
+    "addr": "0xb671b0",
+    "text": "Invalid CashService Data. (cashShop) SerialNum(%d), PoolID(%d), TabID(%d), SlotID(%d), ItemKind(%q)"
+  },
+  {
+    "addr": "0xb67258",
+    "text": "Invalid CashService Data. (packageItem) ID(%d)"
+  },
+  {
+    "addr": "0xb67288",
+    "text": "Invalid CashService Data. (packageItemReward) ID(%d)"
+  },
+  {
+    "addr": "0xb672c0",
+    "text": "Invalid CashService Data. (periodItem) ID(%d)"
+  },
+  {
+    "addr": "0xb672f0",
+    "text": "Invalid CashService Data. (periodItemReward) ID(%d), Order(%d)"
+  },
+  {
+    "addr": "0xb673d0",
+    "text": "Invalid CashService Data. (eventSaleItem) ID(%d), PoolID(%d), TabID(%d), SlotID(%d)"
+  },
+  {
+    "addr": "0xb67568",
+    "text": "static_cast<unsigned int>(cur_item) < items_.size() || cur_item==0"
+  },
+  {
+    "addr": "0xb67680",
+    "text": "item.pad_scheme_ & format_item_t::tabulation"
+  },
+  {
+    "addr": "0xb6a020",
+    "text": "38IPS_CASH_SERVICE_SERVER_TRADE_INFO_GET"
+  },
+  {
+    "addr": "0xb6a6c0",
+    "text": "N11CashService18PaymentHandlerItemE"
+  },
+  {
+    "addr": "0xb6c0d0",
+    "text": "ApplyDamageDrop"
+  },
+  {
+    "addr": "0xb6c170",
+    "text": "ApplyItemDamageAmp"
+  },
+  {
+    "addr": "0xb6c2f0",
+    "text": "ApplyDamageDrop"
+  },
+  {
+    "addr": "0xb6c390",
+    "text": "ApplyItemDamageAmp"
+  },
+  {
+    "addr": "0xb6c500",
+    "text": "ApplyDamageDrop"
+  },
+  {
+    "addr": "0xb6c5a0",
+    "text": "ApplyItemDamageAmp"
+  },
+  {
+    "addr": "0xb6c710",
+    "text": "ApplyDamageDrop"
+  },
+  {
+    "addr": "0xb6c7b0",
+    "text": "ApplyItemDamageAmp"
+  },
+  {
+    "addr": "0xb6c930",
+    "text": "ApplyDamageDrop"
+  },
+  {
+    "addr": "0xb6c9d0",
+    "text": "ApplyItemDamageAmp"
+  },
+  {
+    "addr": "0xb6cb50",
+    "text": "ApplyDamageDrop"
+  },
+  {
+    "addr": "0xb6cbf0",
+    "text": "ApplyItemDamageAmp"
+  },
+  {
+    "addr": "0xb6cd60",
+    "text": "ApplyDamageDrop"
+  },
+  {
+    "addr": "0xb6ce00",
+    "text": "ApplyItemDamageAmp"
+  },
+  {
+    "addr": "0xb6cf70",
+    "text": "ApplyDamageDrop"
+  },
+  {
+    "addr": "0xb6d010",
+    "text": "ApplyItemDamageAmp"
+  },
+  {
+    "addr": "0xb6ed08",
+    "text": "Invalid Potion Buff. CharIndex(%d), itemIndex(%d), itemOption(%q)"
+  },
+  {
+    "addr": "0xb74ee0",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xb75020",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xb755ee",
+    "text": "Craft_Item_Category"
+  },
+  {
+    "addr": "0xb7569c",
+    "text": "Craft_ItemPool"
+  },
+  {
+    "addr": "0xb756ab",
+    "text": "Craft_Result_ItemPool_ID"
+  },
+  {
+    "addr": "0xb756c4",
+    "text": "Craft_ItemKind"
+  },
+  {
+    "addr": "0xb756d3",
+    "text": "Craft_Level%d_ItemPool_Rate"
+  },
+  {
+    "addr": "0xb75734",
+    "text": "Craft_Item_Grade"
+  },
+  {
+    "addr": "0xb7578e",
+    "text": "Craft_Material_ItemIndex"
+  },
+  {
+    "addr": "0xb757a7",
+    "text": "Craft_Material_ItemOption"
+  },
+  {
+    "addr": "0xb757c1",
+    "text": "Craft_Material_ItemCount"
+  },
+  {
+    "addr": "0xb758a0",
+    "text": "Craft_Category_Expansion_ItemIndex"
+  },
+  {
+    "addr": "0xb758f0",
+    "text": "ITEMUNIT::IsValidItem(registerItemIdx, true)"
+  },
+  {
+    "addr": "0xb75920",
+    "text": "script.Load(path, \"Craft_ItemPool\")"
+  },
+  {
+    "addr": "0xb75948",
+    "text": "ITEMUNIT::IsValidItem(itemKind, false)"
+  },
+  {
+    "addr": "0xb75998",
+    "text": "result && \"Craft_ItemPool_Rate overflow\""
+  },
+  {
+    "addr": "0xb759c8",
+    "text": "it->second.IsMax() && \"Not 100% Craft_Result_ItemPool_ID\""
+  },
+  {
+    "addr": "0xb75a30",
+    "text": "meisterID > 0 && meisterID < Items::MAX_MEISTER_CODE"
+  },
+  {
+    "addr": "0xb75b18",
+    "text": "itemPoolByIDIt != itemPoolByID_.end() && \"Not exists Craft_Result_ItemPool_ID\""
+  },
+  {
+    "addr": "0xb75b68",
+    "text": "it->second.IsValid(AllMeister()) && \"Has no meister item in item pool\""
+  },
+  {
+    "addr": "0xb75c48",
+    "text": "ITEMUNIT::IsValidItem(itemIdx, true)"
+  },
+  {
+    "addr": "0xb77507",
+    "text": "Register_ItemIndex"
+  },
+  {
+    "addr": "0xb7751a",
+    "text": "Register_ItemCount"
+  },
+  {
+    "addr": "0xb7752d",
+    "text": "costItemCount > 0"
+  },
+  {
+    "addr": "0xb7753f",
+    "text": "Result_ItemKind"
+  },
+  {
+    "addr": "0xb7754f",
+    "text": "Result_ItemOption"
+  },
+  {
+    "addr": "0xb77561",
+    "text": "Result_ItemCount"
+  },
+  {
+    "addr": "0xb7758e",
+    "text": "Material_ItemBind"
+  },
+  {
+    "addr": "0xb77618",
+    "text": "ITEMUNIT::IsValidItem(costItemIdx, true)"
+  },
+  {
+    "addr": "0xb77648",
+    "text": "requiredLevel == 0 || (costAlz > 0 || costItemIdx > 0)"
+  },
+  {
+    "addr": "0xb776b0",
+    "text": "ITEMUNIT::IsValidItem(resultItemKind, false)"
+  },
+  {
+    "addr": "0xb776e0",
+    "text": "resultCount > 0 && resultCount < INVENTORY_SLOTNUM"
+  },
+  {
+    "addr": "0xb777a0",
+    "text": "bind >= Craft::ComplexItemData::Element::BIND_BEGIN && bind <= Craft::ComplexItemData::Element::BIND_END"
+  },
+  {
+    "addr": "0xb77810",
+    "text": "Between<int>(enchant, 0, Craft::ComplexItemData::Element::MAX_ITEM_ENCHANT)"
+  },
+  {
+    "addr": "0xb7c020",
+    "text": "N3EMS26EventMonsterAttackDropDataE"
+  },
+  {
+    "addr": "0xb7d550",
+    "text": "Game/EMS/EventMonsterDrop.cpp"
+  },
+  {
+    "addr": "0xb7d570",
+    "text": "[EMS][MonsterDrop] Event(%d) New Data Recived."
+  },
+  {
+    "addr": "0xb7d6a0",
+    "text": "N3EMS20EventMonsterDropDataE"
+  },
+  {
+    "addr": "0xb7d6e0",
+    "text": "N3EMS13EventDropDataE"
+  },
+  {
+    "addr": "0xb7d720",
+    "text": "N3EMS13TabeContainerINS_21TEventSpecMonsterDropEEE"
+  },
+  {
+    "addr": "0xb837c1",
+    "text": "check 'itemSlotList' fail"
+  },
+  {
+    "addr": "0xb83b08",
+    "text": "Invalid Item Merge Request Char(%d): KindIdx(%q:%q), Opt(%q:%q), Period(%d:%d), Count(%d,%d)"
+  },
+  {
+    "addr": "0xb83b68",
+    "text": "Remain Item Count Char(%d): KindIdx(%q), Opt(%q), RemainCount(%d)"
+  },
+  {
+    "addr": "0xb83ec0",
+    "text": "N16SpecialInventory24CSpecialInventoryManagerE"
+  },
+  {
+    "addr": "0xb841c0",
+    "text": "13ACE_SingletonIN16SpecialInventory24CSpecialInventoryManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xb85ba0",
+    "text": "GetRewardItem"
+  },
+  {
+    "addr": "0xb85c50",
+    "text": "OnCSCGachaSystemPoolItemList"
+  },
+  {
+    "addr": "0xb85d00",
+    "text": "[GachaSystem] poolItemPacketMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb85d30",
+    "text": "[GachaSystem] poolItemListMap_.size()(%d)"
+  },
+  {
+    "addr": "0xb85e38",
+    "text": "Invalid Item. serialNum(%q), slotNum(%d), charIndex(%d)"
+  },
+  {
+    "addr": "0xb85e70",
+    "text": "Invalid ItemType. serialNum(%q), slotNum(%d), charIndex(%d)"
+  },
+  {
+    "addr": "0xb85eb0",
+    "text": "Invalid PoolID(%d != %d). serialNum(%q), slotNum(%d), charIndex(%d)"
+  },
+  {
+    "addr": "0xb85ef8",
+    "text": "Invalid ItemPeriod(%d). serialNum(%q), slotNum(%d), charIndex(%d)"
+  },
+  {
+    "addr": "0xb85ff8",
+    "text": "Not Found Item Pool! PoolID(%d)"
+  },
+  {
+    "addr": "0xb86018",
+    "text": "Item Pool Rate is abnormal! PoolID(%d), iRate(%d)"
+  },
+  {
+    "addr": "0xb86050",
+    "text": "Invalid GachaSystem Thema Data. SerialNum(%q), PoolID(%d)"
+  },
+  {
+    "addr": "0xb860c0",
+    "text": "Invalid GachaSystem Pool Item Data. ItemKind(%q), PoolID(%d)"
+  },
+  {
+    "addr": "0xb86128",
+    "text": "Invalid Thema Term, CharacterIdx(%d), SerialNum(%q)."
+  },
+  {
+    "addr": "0xb86160",
+    "text": "BattleStyle Not Satisfied, CharacterIdx(%d), SerialNum(%q)."
+  },
+  {
+    "addr": "0xb861a0",
+    "text": "Not Enough Open Cost, CharacterIdx(%d), SerialNum(%q)."
+  },
+  {
+    "addr": "0xb861d8",
+    "text": "Not Enough Free Open Count, CharacterIdx(%d), SerialNum(%q)."
+  },
+  {
+    "addr": "0xb86218",
+    "text": "Invalid Free Open Term, CharacterIdx(%d), SerialNum(%q)."
+  },
+  {
+    "addr": "0xb86258",
+    "text": "Invalid Item Open. CharacterIdx(%d), SerialNum(%q), openType(%d), slotNum(%d)"
+  },
+  {
+    "addr": "0xb862a8",
+    "text": "Invalid priceType, CharacterIdx(%d), SerialNum(%q), priceType(%d)."
+  },
+  {
+    "addr": "0xb862f0",
+    "text": "Not Exists Thema, CharacterIdx(%d), SerialNum(%q)."
+  },
+  {
+    "addr": "0xb87a68",
+    "text": "Game/SetItemEffect.cpp"
+  },
+  {
+    "addr": "0xb87a89",
+    "text": "item_count"
+  },
+  {
+    "addr": "0xb87ad9",
+    "text": "SetEffect_item"
+  },
+  {
+    "addr": "0xb87b70",
+    "text": "UnKnown BaseItem Set, ExtraSetIdx(%d) BaseSetIdx(%d) ItemCount(%d)"
+  },
+  {
+    "addr": "0xb87be0",
+    "text": "script.Load(cValue, \"SetEffect_item\")"
+  },
+  {
+    "addr": "0xb891a0",
+    "text": "PartyDrop"
+  },
+  {
+    "addr": "0xb891aa",
+    "text": "Game/Drop.cpp"
+  },
+  {
+    "addr": "0xb891b8",
+    "text": "No member to receive item"
+  },
+  {
+    "addr": "0xb891d8",
+    "text": "Overflow : ItemKind(%q), Opt(%q), Rate(%d,%d)"
+  },
+  {
+    "addr": "0xb89208",
+    "text": "DropRate Is 0. DropType(%d) ItemKind(%q) itemOption(%q)"
+  },
+  {
+    "addr": "0xb89240",
+    "text": "ContentsControl::ITEM (convertItemKind == 0) itemKind(%q)"
+  },
+  {
+    "addr": "0xb89280",
+    "text": "invalid DropType(%d). Rate(%d) item(kind :%q,option :%q)"
+  },
+  {
+    "addr": "0xb892e8",
+    "text": ") itemKind(%q)"
+  },
+  {
+    "addr": "0xb892f8",
+    "text": "invalid DropType(%d). Rate(%d), kind(%q), option(%q)"
+  },
+  {
+    "addr": "0xb89330",
+    "text": "ItemDrop: MaxDropLimited(%d/%d).DropType(%d), Item(%q, %q, %d)"
+  },
+  {
+    "addr": "0xb89370",
+    "text": "Invalid Kindidx drop! (type: %d, CharacterIdx: %d"
+  },
+  {
+    "addr": "0xb893a8",
+    "text": "Invalid WorldDropData. mobIdx: %d, groupIdx: %d,Item(%q, %q, %d), DropRate(%d)"
+  },
+  {
+    "addr": "0xb8be62",
+    "text": "LotteryItem"
+  },
+  {
+    "addr": "0xb8be6e",
+    "text": "ItemID"
+  },
+  {
+    "addr": "0xb8beb8",
+    "text": "script.Load( cValue, \"LotteryItem\")"
+  },
+  {
+    "addr": "0xb8bee0",
+    "text": "ITEMUNIT::IsValidItem(sItem.iItemID, false)"
+  },
+  {
+    "addr": "0xb8bf10",
+    "text": "LottoAllItemDrop::pWorld Is Null. CharIdx : %d"
+  },
+  {
+    "addr": "0xb8bf40",
+    "text": "Event ItemUse Lev Error : CharIdx(%d), ItemIdx(%d), ItemLev(%d), CharLev(%d)"
+  },
+  {
+    "addr": "0xb91be0",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xb91d20",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xb92450",
+    "text": "Invalid Grade : ItemKind(%q), Grade(%d), MaxGrade(%d)"
+  },
+  {
+    "addr": "0xb92488",
+    "text": "Fail to ClearLastSlot : ItemOption(%q)"
+  },
+  {
+    "addr": "0xb924b0",
+    "text": "Invalid Force Code : CharIdx(%d), ItemKind(%q), ItemOption(%q), OptionCode(%d), ForceCode(%d), Num(%d), Value(%d)"
+  },
+  {
+    "addr": "0xb92528",
+    "text": "Invalid Force Code : CharIdx(%d), ItemKind(%q), ItemOption(%q), MeisterCode(%d), ForceCode(%d), Value(%d)"
+  },
+  {
+    "addr": "0xb92598",
+    "text": "Invalid ItemOption : CharIdx(%d), ItemKind(%q), Option(%q)"
+  },
+  {
+    "addr": "0xb92d68",
+    "text": "itemType > 0 && itemType < ITEMDATA_TYPENUM"
+  },
+  {
+    "addr": "0xb92f58",
+    "text": "itemType > IDT_INVL && itemType < ITEMDATA_TYPENUM"
+  },
+  {
+    "addr": "0xb93010",
+    "text": "randomScrollRateStackMapOnly[grade][itemType].Insert(RandomInteger::Rate(rateOnly), forceCode)"
+  },
+  {
+    "addr": "0xb93070",
+    "text": "randomScrollRateStackMapMix[grade][itemType].Insert(RandomInteger::Rate(rateMix), forceCode)"
+  },
+  {
+    "addr": "0xb94730",
+    "text": "ItemCtxAlloc"
+  },
+  {
+    "addr": "0xb94740",
+    "text": "TradeCtxFree"
+  },
+  {
+    "addr": "0xb948e7",
+    "text": "m_bItemUsedIdx[iIdx]"
+  },
+  {
+    "addr": "0xb94918",
+    "text": "m_pItemNodeEnd == pObjPtrNode"
+  },
+  {
+    "addr": "0xb94936",
+    "text": "m_iItemNodeNum >= 0"
+  },
+  {
+    "addr": "0xb949e8",
+    "text": "m_iItemUnUsedEndIdx == iTmp - 1"
+  },
+  {
+    "addr": "0xb94a08",
+    "text": "m_iTradeUnUsedEndIdx == iTmp - 1"
+  },
+  {
+    "addr": "0xb94e28",
+    "text": "Item Alloc Max Count Over(%d / %d)"
+  },
+  {
+    "addr": "0xb94f40",
+    "text": "N14ItemCollection21ItemCollectionManagerE"
+  },
+  {
+    "addr": "0xb95100",
+    "text": "13ACE_SingletonIN14ItemCollection21ItemCollectionManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xb970e0",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xb97220",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xb976e0",
+    "text": "OpenItem"
+  },
+  {
+    "addr": "0xb97750",
+    "text": "ReadTable_World_BoxDrop"
+  },
+  {
+    "addr": "0xb97770",
+    "text": "ReadTable_World_MobsDrop"
+  },
+  {
+    "addr": "0xb97790",
+    "text": "ReadTable_World_CommDrop"
+  },
+  {
+    "addr": "0xb977b0",
+    "text": "ReadTable_World_MissionDrop"
+  },
+  {
+    "addr": "0xb977d0",
+    "text": "ReadTable_Party_ExtraDropRate"
+  },
+  {
+    "addr": "0xb977f0",
+    "text": "ReadTable_EliteDungeon_Drop"
+  },
+  {
+    "addr": "0xb97adf",
+    "text": "rddrop"
+  },
+  {
+    "addr": "0xb97aed",
+    "text": "eldrop"
+  },
+  {
+    "addr": "0xb97b9c",
+    "text": "ItemEquipLimit"
+  },
+  {
+    "addr": "0xb97cde",
+    "text": "Cashback_exception_Item"
+  },
+  {
+    "addr": "0xb97cf6",
+    "text": "GroupLooting"
+  },
+  {
+    "addr": "0xb97d53",
+    "text": "Ignore_Damagedrop"
+  },
+  {
+    "addr": "0xb97f90",
+    "text": "Item3"
+  },
+  {
+    "addr": "0xb97f96",
+    "text": "Item4"
+  },
+  {
+    "addr": "0xb97fcd",
+    "text": "script.Load( cValue, \"Item\" )"
+  },
+  {
+    "addr": "0xb97feb",
+    "text": "PriceSell"
+  },
+  {
+    "addr": "0xb97ffc",
+    "text": "pItemData->iPriceSell >= 0"
+  },
+  {
+    "addr": "0xb980dc",
+    "text": "pItemData->sItemSptn.iOpt > 0"
+  },
+  {
+    "addr": "0xb9817a",
+    "text": "pItemData->uniqueGrade == 1"
+  },
+  {
+    "addr": "0xb98196",
+    "text": "pItemData->uniqueGrade == 0"
+  },
+  {
+    "addr": "0xb981dc",
+    "text": "pItemData->fixType >= 0"
+  },
+  {
+    "addr": "0xb981f4",
+    "text": "pItemData->IsValidGrade()"
+  },
+  {
+    "addr": "0xb9820e",
+    "text": "CashItem"
+  },
+  {
+    "addr": "0xb983a2",
+    "text": "RewardItem"
+  },
+  {
+    "addr": "0xb983ad",
+    "text": "RewardItemIdx"
+  },
+  {
+    "addr": "0xb983cf",
+    "text": "ItemOpt"
+  },
+  {
+    "addr": "0xb984de",
+    "text": "OpenItem"
+  },
+  {
+    "addr": "0xb98539",
+    "text": "MissionItem"
+  },
+  {
+    "addr": "0xb9865f",
+    "text": "Item_ID"
+  },
+  {
+    "addr": "0xb989d5",
+    "text": "SpecialItem"
+  },
+  {
+    "addr": "0xb98a55",
+    "text": "Use_PointDrop"
+  },
+  {
+    "addr": "0xb98a63",
+    "text": "World_BoxDrop"
+  },
+  {
+    "addr": "0xb98a7b",
+    "text": "World_BoxDrop : worldIdx(%d)"
+  },
+  {
+    "addr": "0xb98aa4",
+    "text": "DropSvrCh"
+  },
+  {
+    "addr": "0xb98aae",
+    "text": "MaxDropCnt"
+  },
+  {
+    "addr": "0xb98ac4",
+    "text": "World_MobsDrop"
+  },
+  {
+    "addr": "0xb98ad3",
+    "text": "World_MobsDrop : worldIdx(%d)"
+  },
+  {
+    "addr": "0xb98af1",
+    "text": "World_CommDrop"
+  },
+  {
+    "addr": "0xb98b00",
+    "text": "World_CommDrop : worldIdx(%d)"
+  },
+  {
+    "addr": "0xb98b1e",
+    "text": "World_MissionDrop"
+  },
+  {
+    "addr": "0xb98b30",
+    "text": "iDropRate > 0"
+  },
+  {
+    "addr": "0xb98b3e",
+    "text": "Party_ExtraDropRate"
+  },
+  {
+    "addr": "0xb98b5a",
+    "text": "Extra_DropRate"
+  },
+  {
+    "addr": "0xb98b69",
+    "text": "World_EliteDrop"
+  },
+  {
+    "addr": "0xb98b83",
+    "text": "WorldDrop"
+  },
+  {
+    "addr": "0xb98bd0",
+    "text": "File: Const.scp, Table: Cashback_exception_Item,             ItemIdx: %d"
+  },
+  {
+    "addr": "0xb98c20",
+    "text": "ITEMUNIT::IsValidItem(itemKind, true)"
+  },
+  {
+    "addr": "0xb98cf0",
+    "text": "File: Const.scp, Table: DropDiscount,         OriginalKind: %d, ChangeKind %d"
+  },
+  {
+    "addr": "0xb98d40",
+    "text": "ITEMUNIT::IsValidItem(key.first, false)"
+  },
+  {
+    "addr": "0xb98d68",
+    "text": "ITEMUNIT::IsValidItem(value.changeKindIdx, false)"
+  },
+  {
+    "addr": "0xb98e30",
+    "text": "File: Quest.scp, Table: Quest, QuestIdx %d, OpenItem %d"
+  },
+  {
+    "addr": "0xb98e68",
+    "text": "(openItem == 0) || ITEMUNIT::IsValidItem(openItem, false)"
+  },
+  {
+    "addr": "0xb98ea8",
+    "text": "File: Quest.scp, Table: Quest, QuestIdx %d, MissionItem %d"
+  },
+  {
+    "addr": "0xb98ee8",
+    "text": "ITEMUNIT::IsValidItem(missionItem, false)"
+  },
+  {
+    "addr": "0xb98f18",
+    "text": "File: Quest.scp, Table: NpcActionSet,                 SetIdx %d, ActIdx %d, Item %d"
+  },
+  {
+    "addr": "0xb98f70",
+    "text": "File: Quest.scp, Table: QuestReward,                 RwdIdx %d, RewardItemIdx %d"
+  },
+  {
+    "addr": "0xb98fc8",
+    "text": "File: Item.scp, Table: Item, ItemIdx %d"
+  },
+  {
+    "addr": "0xb98ff0",
+    "text": "ITEMUNIT::IsValidItem(newPetItemIdx, false)"
+  },
+  {
+    "addr": "0xb99020",
+    "text": "File: Const.scp, Table: GroupLooting, ItemIdx: %d"
+  },
+  {
+    "addr": "0xb99058",
+    "text": "ITEMUNIT::IsValidItem(idx, true)"
+  },
+  {
+    "addr": "0xb99568",
+    "text": "script.Load( cValue, \"ItemEquipLimit\" )"
+  },
+  {
+    "addr": "0xb995e0",
+    "text": "script.Load(cValue, \"DropDiscount\")"
+  },
+  {
+    "addr": "0xb99628",
+    "text": "script.Load(cValue, \"Cashback_exception_Item\")"
+  },
+  {
+    "addr": "0xb99658",
+    "text": "script.Load(cValue, \"GroupLooting\")"
+  },
+  {
+    "addr": "0xb99928",
+    "text": "ITEMUNIT::GetItemData(itemIdx).IsValid() == false"
+  },
+  {
+    "addr": "0xb99960",
+    "text": "pItemData->iPriceSellByDuration >= 0"
+  },
+  {
+    "addr": "0xb99988",
+    "text": "!(pItemData->uniqueGrade && pItemData->meisterGrade)"
+  },
+  {
+    "addr": "0xb999c0",
+    "text": "CoolTime::IsValidCooTimeID(pItemData->coolTimeID)"
+  },
+  {
+    "addr": "0xb999f8",
+    "text": "pItemData->SetMaxStackCount(stackCount)"
+  },
+  {
+    "addr": "0xb99a20",
+    "text": "pItemData->_itType != IDT_PANT || pItemData->sItemEtcs.iOpt1 < 8"
+  },
+  {
+    "addr": "0xb99a68",
+    "text": "pItemData->sItemSptn.iLTime > 0"
+  },
+  {
+    "addr": "0xb99a88",
+    "text": "pItemData->sItemSptn.iOpt < SKILL_ABILITY_TYPE_END"
+  },
+  {
+    "addr": "0xb99ac0",
+    "text": "Skill::dataManager->IsValidForceEffect(pItemData->sItemSptn.iOpt)"
+  },
+  {
+    "addr": "0xb99b08",
+    "text": "pItemData->sItemPtns.iRecharge >= 0"
+  },
+  {
+    "addr": "0xb99b30",
+    "text": "pItemData->sItemPtns.iPtType > PTN_NONE && pItemData->sItemPtns.iPtType < PTN_END"
+  },
+  {
+    "addr": "0xb99b88",
+    "text": "pItemData->sItemPtns.iOpt4 >= STAT_LEV && pItemData->sItemPtns.iOpt4 <= STAT_YYY"
+  },
+  {
+    "addr": "0xb99c40",
+    "text": "pItemData->sItemRemoteCard.IsValid()"
+  },
+  {
+    "addr": "0xb99c88",
+    "text": "pItemData->sItemBfsp.duration > 0"
+  },
+  {
+    "addr": "0xb99cb0",
+    "text": "pItemData->sItemMptn.remainTime > 0"
+  },
+  {
+    "addr": "0xb99cd8",
+    "text": "pItemData->sItemDamageAmp.skillDamageType > Skill::DamageType::BEGIN && pItemData->sItemDamageAmp.skillDamageType < Skill::DamageType::END"
+  },
+  {
+    "addr": "0xb99d68",
+    "text": "pItemData->sItemDamageAmp.maxDamage >= pItemData->sItemDamageAmp.minDamage"
+  },
+  {
+    "addr": "0xb99db8",
+    "text": "pItemData->sItemOptionScroll.type.IsValid()"
+  },
+  {
+    "addr": "0xb99e28",
+    "text": "qData._quOpenItem.iKindIdx == pItemData->iKindIdx"
+  },
+  {
+    "addr": "0xb99e60",
+    "text": "qData._quOpenItem.iItemOpt == 0"
+  },
+  {
+    "addr": "0xb99e80",
+    "text": "Between<ItemPointSaver::SaverType>(pItemData->sItemPointSaver.saverType, ItemPointSaver::SAVER_BEGIN, ItemPointSaver::SAVER_END)"
+  },
+  {
+    "addr": "0xb99f08",
+    "text": "pItemData->sItemSlotConverter.limitSlotCount > 0"
+  },
+  {
+    "addr": "0xb99f40",
+    "text": "ITEMUNIT::IsValidItem(pItemData->sItemCostumeSafetyKit.dummycostumeIdx, true)"
+  },
+  {
+    "addr": "0xb99f90",
+    "text": "dummycostumeData->GetItemType() == IDT_DAVA"
+  },
+  {
+    "addr": "0xb99fc0",
+    "text": "NationConst::Validation::IsIncludedNationCode(pItemData->sItemEtcs.iOpt1)"
+  },
+  {
+    "addr": "0xb9a010",
+    "text": "pItemData->sItemUpgradeCore.type == ItemDataUpgradeCore::Type::NORMAL"
+  },
+  {
+    "addr": "0xb9a058",
+    "text": "Not Found Item Type: Index(%d), Type(%d)"
+  },
+  {
+    "addr": "0xb9a170",
+    "text": "script.Load(cValue, \"RewardItem\")"
+  },
+  {
+    "addr": "0xb9a198",
+    "text": "ITEMUNIT::IsValidItem(iKindIdx, false)"
+  },
+  {
+    "addr": "0xb9a660",
+    "text": "pItemData->_itType != IDT_QSTS"
+  },
+  {
+    "addr": "0xb9a680",
+    "text": "ITEMUNIT::IsValidItem(sBelongItemData.iItemID, true)"
+  },
+  {
+    "addr": "0xb9abf8",
+    "text": "script.GetRowNum() <= (LinkedWeapon::ItemOptionEnd - 1) * (NewBattleStyle::BATTLE_STYLE_END - 1)"
+  },
+  {
+    "addr": "0xb9ac60",
+    "text": "BetweenRightOpen<TItemOption>(itemOption, LinkedWeapon::ItemOptionBegin, LinkedWeapon::ItemOptionEnd)"
+  },
+  {
+    "addr": "0xb9ae68",
+    "text": "World_BoxDrop : boxIdx(%d) is not exist"
+  },
+  {
+    "addr": "0xb9ae90",
+    "text": "ITEMUNIT::IsValidItem(dropUnit.iKindIdx, false)"
+  },
+  {
+    "addr": "0xb9afe8",
+    "text": "ITEMUNIT::IsValidItem(iItemKind, false)"
+  },
+  {
+    "addr": "0xb9b010",
+    "text": "pMobsSpcsDropMission->iMobsDropUnitNum <= 6"
+  },
+  {
+    "addr": "0xb9b040",
+    "text": "pMobsSpcsDropMission->iMobsDropUnitNum <= MAX_MISSNMOBSDROPUNITNUM"
+  },
+  {
+    "addr": "0xb9b0f0",
+    "text": "Value of Extra_DropRate is over range."
+  },
+  {
+    "addr": "0xb9b168",
+    "text": "ITEMUNIT::IsValidItem(itemIndex, true)"
+  },
+  {
+    "addr": "0xb9b190",
+    "text": "ITEMUNIT::IsValidItem(result1, true)"
+  },
+  {
+    "addr": "0xb9b1b8",
+    "text": "ITEMUNIT::IsValidItem(result2, true)"
+  },
+  {
+    "addr": "0xb9b1e0",
+    "text": "g_ArmorBindingData.find(itemIndex) == g_ArmorBindingData.end()"
+  },
+  {
+    "addr": "0xb9b500",
+    "text": "N8DropRate17AlzDropRepositoryE"
+  },
+  {
+    "addr": "0xb9b5e0",
+    "text": "13ACE_SingletonIN8DropRate17AlzDropRepositoryE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xb9d5f0",
+    "text": "AlzDropRate"
+  },
+  {
+    "addr": "0xb9d600",
+    "text": "UserDropGoldCoin"
+  },
+  {
+    "addr": "0xb9d7c0",
+    "text": "SetSpawnItemPos"
+  },
+  {
+    "addr": "0xb9d7d0",
+    "text": "BoxMobItemDrop"
+  },
+  {
+    "addr": "0xb9d7e0",
+    "text": "BoxMobItemDropParty"
+  },
+  {
+    "addr": "0xb9d7f8",
+    "text": "MobsDrop"
+  },
+  {
+    "addr": "0xb9e3a3",
+    "text": "ItemCtx is null!"
+  },
+  {
+    "addr": "0xb9e3d7",
+    "text": "MOBSDROP pUserDataCtx is NULL"
+  },
+  {
+    "addr": "0xb9e560",
+    "text": "INVALID iTradeStatus(%d, %d). CharIdx(%d, %d)"
+  },
+  {
+    "addr": "0xb9e618",
+    "text": "[LootingPermission] No MaxDamage Attacker. MobsIdx(%d), SpeciesIdx(%d), LastAttacker(%d)"
+  },
+  {
+    "addr": "0xb9e7d0",
+    "text": "MOBSDROP pUserCtx is NULL. MobsIdx(%d), SpeciesIdx(%d), LastAttacker(%d)"
+  },
+  {
+    "addr": "0xb9e820",
+    "text": "MOBSDROP pMobsCtx->sPosData.pTile is NULL"
+  },
+  {
+    "addr": "0xb9e8f8",
+    "text": "UserDeadItemDrop::pWorld Is Null. CharIdx : %d"
+  },
+  {
+    "addr": "0xb9e928",
+    "text": "User Item Drop (CharacterIdx: %d, KindIdx: %q, SlotIdx: %d, SlotType: %d)"
+  },
+  {
+    "addr": "0xba9960",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xba9aa0",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xbaa0a0",
+    "text": "DecreaseAlzInInventory"
+  },
+  {
+    "addr": "0xbaa1e0",
+    "text": "DoRewardAdditionalItem"
+  },
+  {
+    "addr": "0xbaaa4e",
+    "text": "UserDropBase"
+  },
+  {
+    "addr": "0xbaaa64",
+    "text": "UserDropRate"
+  },
+  {
+    "addr": "0xbaaab5",
+    "text": "defaultUserDrop >= 0"
+  },
+  {
+    "addr": "0xbab0d5",
+    "text": "Add_Reward_Item_Kind"
+  },
+  {
+    "addr": "0xbab0ea",
+    "text": "Add_Reward_Item_Option"
+  },
+  {
+    "addr": "0xbab101",
+    "text": "Add_Reward_Item_Duration"
+  },
+  {
+    "addr": "0xbab7b8",
+    "text": "(forceCode == SAT_RESIST_CRI_DMG) || (forceCode == SAT_RESIST_CRI_RATE) || (forceCode == SAT_DEFENSE) || (forceCode == SAT_FDMD) || (forceCode == SAT_IGNORE_PENETRATION) || (forceCode == SAT_DAMAGE_DROP) || (forceCode == SAT_RESIST_AMP) || (forceCode == SAT_AVOID) || (forceCode == SAT_IGNORE_HIT) || (forceCode == SAT_OFFSET_IGNORE_AVOID) || (forceCode == SAT_DRATE)"
+  },
+  {
+    "addr": "0xbaba18",
+    "text": "userDropRate >= 0 && userDropRate <= 100"
+  },
+  {
+    "addr": "0xbabdc0",
+    "text": "BuyTicket failed. charIdx(%d), Alz(%q)"
+  },
+  {
+    "addr": "0xbac350",
+    "text": "Nation(%d), AdditionalReward: TotalCount(%d), Item(%q, %q, %d)"
+  },
+  {
+    "addr": "0xbac390",
+    "text": "AdditionalReward: Nation(%d), CharIdx(%d), ItemCount(%d)"
+  },
+  {
+    "addr": "0xbac518",
+    "text": "[GearReward] CharIdx(%d), GearReward(%q) = BuyingGear(%q) * GearAlzBonus(%d) / 1000"
+  },
+  {
+    "addr": "0xbaecfc",
+    "text": "Invalid ItemBind : Bind(%d)"
+  },
+  {
+    "addr": "0xbb349c",
+    "text": "ItemPrice"
+  },
+  {
+    "addr": "0xbb34a6",
+    "text": "group != INVALID_ITEM_GROUP"
+  },
+  {
+    "addr": "0xbb34c2",
+    "text": "itemCount > 0"
+  },
+  {
+    "addr": "0xbb3598",
+    "text": "script.Load(path, \"ItemPrice\")"
+  },
+  {
+    "addr": "0xbb35b8",
+    "text": "script.GetRowNum() <= MAX_ITEM_GROUP_COUNT"
+  },
+  {
+    "addr": "0xbb3688",
+    "text": "ITEMUNIT::IsValidItem(saleItem.itemInfo_.itemKindIdx, false) && \"Invalid ItemKind\""
+  },
+  {
+    "addr": "0xbb36e0",
+    "text": "CashItem::g_pItemDurationManager->CheckDurationData(saleItem.itemInfo_.durationIdx) && \"Invalid DurationIdx\""
+  },
+  {
+    "addr": "0xbb3888",
+    "text": "(saleItem.condition_.dailyLimit == 0) || (saleItem.condition_.weeklyLimit == 0)"
+  },
+  {
+    "addr": "0xbb38d8",
+    "text": "limitItemCount <= MAX_NPC_SHOP_BUY_LIMIT_COUNT"
+  },
+  {
+    "addr": "0xbb3908",
+    "text": "saleItem.condition_.minLevel <= saleItem.condition_.maxLevel"
+  },
+  {
+    "addr": "0xbb3a38",
+    "text": "payment.Add(Payment::ITEM, script.GetInt(i, \"ItemPrice\"))"
+  },
+  {
+    "addr": "0xbb3e60",
+    "text": "12SOLDITEMSLOT"
+  },
+  {
+    "addr": "0xbb3e70",
+    "text": "23IPS_SAVE_ITEMFEETOGUILD"
+  },
+  {
+    "addr": "0xbb3ec0",
+    "text": "23ACE_Unmanaged_SingletonIN7NPCShop8SoldItem19ExcludedItemManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xbb3f40",
+    "text": "13ACE_SingletonIN7NPCShop8SoldItem19ExcludedItemManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xbb40b0",
+    "text": "N7NPCShop18PaymentHandlerItemE"
+  },
+  {
+    "addr": "0xbb5608",
+    "text": "OnUsgItem___"
+  },
+  {
+    "addr": "0xbb5618",
+    "text": "OnUsgItemPtn_"
+  },
+  {
+    "addr": "0xbb5678",
+    "text": "OnPBLItem"
+  },
+  {
+    "addr": "0xbb57a2",
+    "text": "OnUsgItem___"
+  },
+  {
+    "addr": "0xbb57af",
+    "text": "OnUsgItemPtn_"
+  },
+  {
+    "addr": "0xbb57fd",
+    "text": "OnIEQPItem____"
+  },
+  {
+    "addr": "0xbb580c",
+    "text": "OnIUEQItem____"
+  },
+  {
+    "addr": "0xbb58ae",
+    "text": "OnPBLItem________"
+  },
+  {
+    "addr": "0xbb8ad8",
+    "text": "ContentsControl EpicDrop Set Error"
+  },
+  {
+    "addr": "0xbba0ce",
+    "text": "Inventory"
+  },
+  {
+    "addr": "0xbba0d8",
+    "text": "Inventory2"
+  },
+  {
+    "addr": "0xbba0e3",
+    "text": "Inventory3"
+  },
+  {
+    "addr": "0xbba0ee",
+    "text": "Inventory4"
+  },
+  {
+    "addr": "0xbba0f9",
+    "text": "WarehouseUseFlag"
+  },
+  {
+    "addr": "0xbba16a",
+    "text": "PremiumBuy"
+  },
+  {
+    "addr": "0xbba189",
+    "text": "RemoteWarehouse"
+  },
+  {
+    "addr": "0xbba21d",
+    "text": "PTUnlimitedTrade"
+  },
+  {
+    "addr": "0xbba2f6",
+    "text": "Multiple_BoxExtraDrop_Rate"
+  },
+  {
+    "addr": "0xbba628",
+    "text": "script.Load(cValue, \"Multiple_BoxExtraDrop_Rate\")"
+  },
+  {
+    "addr": "0xbba740",
+    "text": "(durationSvc == NULL) itemKind(%q)"
+  },
+  {
+    "addr": "0xbbbc00",
+    "text": "T& boost::array<T, N>::operator[](boost::array<T, N>::size_type) [with T = INVENTORYSLOT; long unsigned int N = 10; boost::array<T, N>::reference = INVENTORYSLOT&; boost::array<T, N>::size_type = long unsigned int]"
+  },
+  {
+    "addr": "0xbbe9d0",
+    "text": "RequestPetInfoSerial"
+  },
+  {
+    "addr": "0xbbeb33",
+    "text": "check 'pC2SItemUsing' fail"
+  },
+  {
+    "addr": "0xbbed98",
+    "text": "PET does not exit serial in DB : characteridx(%d), petSerial(%d), slotIdx(%d), result(%d)"
+  },
+  {
+    "addr": "0xbbee98",
+    "text": "PET invalid pet level : characterIdx(%d), petSerial(%d), level(0)"
+  },
+  {
+    "addr": "0xbbef28",
+    "text": "check 'petSafetyKitItemSlot' fail"
+  },
+  {
+    "addr": "0xbbef50",
+    "text": "Sealed Pet : charIdx(%d), petItemKind(%q)"
+  },
+  {
+    "addr": "0xbbef80",
+    "text": "IsPeriodItem : CharIndex(%d), ItemKind(%q)"
+  },
+  {
+    "addr": "0xbbefb0",
+    "text": "Invalid PetInformation : charIdx(%d), petSerial(%d)"
+  },
+  {
+    "addr": "0xbbefe8",
+    "text": "Invalid PetOption : charIdx(%d), petSerial(%d)"
+  },
+  {
+    "addr": "0xbbf018",
+    "text": "Exception(%d) : charIdx(%d), petItemSlot(%d), animaGemItemSlot(%d), backupOptionTab(%d)"
+  },
+  {
+    "addr": "0xbbf130",
+    "text": "Pet::Option::ClearTab(%d). petSerial:%d, petSlotIdx:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf178",
+    "text": "Exception(%d) : charIdx(%d), petItemSlot(%d), animaGemItemSlot(%d), petSafetyKitItemSlot(%d)"
+  },
+  {
+    "addr": "0xbbf1d8",
+    "text": "check 'animaGemItemInvenSlot' fail"
+  },
+  {
+    "addr": "0xbbf200",
+    "text": "Sealed AnimaGem : charIdx(%d), petItemKind(%q)"
+  },
+  {
+    "addr": "0xbbf230",
+    "text": "Invalid AnimaGemInformation : charIdx(%d), animaGemSerial(%d)"
+  },
+  {
+    "addr": "0xbbf2b0",
+    "text": "Invalid PetOption. petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf2e0",
+    "text": "Invalid PetOptionTab. petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf310",
+    "text": "Exception(%d) : charIdx(%d), petItemSlot(%d), animaGemItemSlot(%d)"
+  },
+  {
+    "addr": "0xbbf398",
+    "text": "PET invalid petitem slotIdx : characterIdx(%d), slotIdx(%d)"
+  },
+  {
+    "addr": "0xbbf440",
+    "text": "PET invalid item unit : characterIdx(%d), slotIdx(%d)"
+  },
+  {
+    "addr": "0xbbf4a8",
+    "text": "PET unsealed item : characterIdx(%d), iKindIdx(%q), slotIdx(%d)"
+  },
+  {
+    "addr": "0xbbf620",
+    "text": "PetInformation not exist. petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf658",
+    "text": "PetProperty not exist. petId:%d, petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf698",
+    "text": "Invalid petLevel(%d). maxLevel:%d, petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf6d8",
+    "text": "Invalid PetOptionSlot(%d). petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf710",
+    "text": "Invalid OptionTab(%d,%d). petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf748",
+    "text": "Corrupt OptionSlot(%d). petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf780",
+    "text": "TrainingCost not exist. optSlot:%d, petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf7c0",
+    "text": "Invalid pool. poolid:%d, petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf7f8",
+    "text": "Invalid PetProperty : charIdx(%d), petSerial(%d), PetId(%d)"
+  },
+  {
+    "addr": "0xbbf838",
+    "text": "Over Limit PetLevel : charIdx(%d), petSerial(%d), PetId(%d), Level(%d)"
+  },
+  {
+    "addr": "0xbbf880",
+    "text": "PetOption not found. Slot: %d, petOptionId:%d, petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf8c8",
+    "text": "force not applied. petSerial:%d, Slot: %d, optionId:%d, forceId:%d, value:(%d,%d)"
+  },
+  {
+    "addr": "0xbbf988",
+    "text": "Invalid PetOption(%d). petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf9b8",
+    "text": "Invalid Tab(%d). petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbf9e8",
+    "text": "Equiped Pet. petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbfa10",
+    "text": "Invalid PetOptionIndex(%d/%d). petSerial:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xbbfb80",
+    "text": "18InventoryException"
+  },
+  {
+    "addr": "0xbc5ef6",
+    "text": "PerfectDrop"
+  },
+  {
+    "addr": "0xbc6290",
+    "text": "Between<int>(linkMobData.multiDropType, ServerMobType::ItemDrop::Single, ServerMobType::ItemDrop::Multiple)"
+  },
+  {
+    "addr": "0xbcbb69",
+    "text": "Skl_use_item"
+  },
+  {
+    "addr": "0xbcbb7a",
+    "text": "Use_item_idx"
+  },
+  {
+    "addr": "0xbcbb87",
+    "text": "Item_count"
+  },
+  {
+    "addr": "0xbcbd80",
+    "text": "LoadSkillMain(DataType::PVPBATTLE_NOITEMMODE)"
+  },
+  {
+    "addr": "0xbccb30",
+    "text": "script.Load(cValue, \"Skl_use_item\")"
+  },
+  {
+    "addr": "0xbccb80",
+    "text": "data.itemIndex != 0 && data.usingCount != 0"
+  },
+  {
+    "addr": "0xbce580",
+    "text": "boost::optional<T>::pointer_type boost::optional<T>::operator->() [with T = SpecialInventory::BoxTimeInfo; boost::optional<T>::pointer_type = SpecialInventory::BoxTimeInfo*]"
+  },
+  {
+    "addr": "0xbce660",
+    "text": "GetServiceBoxItemCount"
+  },
+  {
+    "addr": "0xbce770",
+    "text": "SetBoxItemUnit"
+  },
+  {
+    "addr": "0xbce780",
+    "text": "DoSpecialInventoryPacking"
+  },
+  {
+    "addr": "0xbce7a0",
+    "text": "DoSpecialInventoryUnPacking"
+  },
+  {
+    "addr": "0xbce7c0",
+    "text": "OnCSCSpecialInventoryList"
+  },
+  {
+    "addr": "0xbce8b0",
+    "text": "Game/SpecialInventory.cpp"
+  },
+  {
+    "addr": "0xbce9df",
+    "text": "ServiceBox_ItemList"
+  },
+  {
+    "addr": "0xbce9f3",
+    "text": "Item_Opt"
+  },
+  {
+    "addr": "0xbcea08",
+    "text": "SpecialBox_ItemList"
+  },
+  {
+    "addr": "0xbcea70",
+    "text": "Invalid Special Box Item Data : Char Index (%d)"
+  },
+  {
+    "addr": "0xbceaa0",
+    "text": "Not Found Item Information : Char Index (%d)"
+  },
+  {
+    "addr": "0xbceaf0",
+    "text": "Invalid Service Box Item : Char Index (%d), Box Type (%d)"
+  },
+  {
+    "addr": "0xbceb30",
+    "text": "Not Found Item Information : Char Index (%d), Box Index (%d)"
+  },
+  {
+    "addr": "0xbceba8",
+    "text": "Invalid Inventory Slot : Char Index (%d), Slot Index (%d)"
+  },
+  {
+    "addr": "0xbcebe8",
+    "text": "Invaild Special Box Item : Char Index (%d)"
+  },
+  {
+    "addr": "0xbced08",
+    "text": "Invalid Inventory Slot : Char Index (%d), Box Index (%d), Slot Index (%d)"
+  },
+  {
+    "addr": "0xbced58",
+    "text": "Invalid Item Count : Char Index (%d), Box Index (%d), Item Index (%d), Item Count (%d), Max Stack Count (%d),"
+  },
+  {
+    "addr": "0xbcedc8",
+    "text": "Invalid Total Item Count : Char Index (%d), Box Index (%d), Request Item Count (%d), Total Item Count (%d)"
+  },
+  {
+    "addr": "0xbceee8",
+    "text": "Fail Clear Box Item: Char Index (%d), Box Type (%d)"
+  },
+  {
+    "addr": "0xbcf0d8",
+    "text": "Random::CheckRatioSum<std::vector<BoxTimeInfo>>(itItemInfo.second)"
+  },
+  {
+    "addr": "0xbcf120",
+    "text": "script.Load(cValue, \"ServiceBox_ItemList\")"
+  },
+  {
+    "addr": "0xbcf150",
+    "text": "ContentsControl(ServiceBox::Item). (convertItemKind == 0), itemIndex(%d). "
+  },
+  {
+    "addr": "0xbcf1a0",
+    "text": "ITEMUNIT::IsValidItem(itemUnit.iKindIdx, false)"
+  },
+  {
+    "addr": "0xbcf1d0",
+    "text": "SpecialInventory::IsValidItem(itemUnit)"
+  },
+  {
+    "addr": "0xbcf230",
+    "text": "script.Load(cValue, \"SpecialBox_ItemList\")"
+  },
+  {
+    "addr": "0xbcf260",
+    "text": "ContentsControl(SpecialBox::Item). (convertItemKind == 0), itemIndex(%d). "
+  },
+  {
+    "addr": "0xbcf610",
+    "text": "Invalid Item Count : Item Cou8nt (%d)"
+  },
+  {
+    "addr": "0xbd1a90",
+    "text": "15ItemSubPassword"
+  },
+  {
+    "addr": "0xbd6190",
+    "text": "OnCSCMakeForceTowerByItem"
+  },
+  {
+    "addr": "0xbd6260",
+    "text": "Not Enough Alz!: CharIdx(%d), RequiredAlz(%q), Inventory(%q)"
+  },
+  {
+    "addr": "0xbd6378",
+    "text": "ForceTower::CancelBuilding(No Item): UserObjIdx(%d)"
+  },
+  {
+    "addr": "0xbd63b0",
+    "text": "itemtype(%d), itemiKindIdx(%q), iSlotIdx(%d), invenKindIdx(%q)"
+  },
+  {
+    "addr": "0xbdcb60",
+    "text": "GetInventorySlot"
+  },
+  {
+    "addr": "0xbdceb0",
+    "text": "Invalid ItemSlot : CharIdx(%d), SlotIdx(%d)"
+  },
+  {
+    "addr": "0xbdd538",
+    "text": "DungeonBoostItem : CharIdx(%d), warpDungeonIdx(%d)"
+  },
+  {
+    "addr": "0xbdd5b8",
+    "text": "No Matched Open Item: CharIdx(%d), SlotIdx(%d), DungeonIdx(%d), Inven(%q:%q), Data(%q:%q)"
+  },
+  {
+    "addr": "0xbdd618",
+    "text": "DungeonBoostItem : CharIdx(%d), dungeonIdx(%d)"
+  },
+  {
+    "addr": "0xbdec5e",
+    "text": "[EMS][EventItem] (%d) Items."
+  },
+  {
+    "addr": "0xbdec7b",
+    "text": "[EMS][NPCShop] (%d) Items"
+  },
+  {
+    "addr": "0xbdecb8",
+    "text": "[EMS][EventItem] Invalid Item : ItemKind(%q)"
+  },
+  {
+    "addr": "0xbded08",
+    "text": "[EMS][NPCShop] Invalid Item : ItemKind(%q)"
+  },
+  {
+    "addr": "0xbded38",
+    "text": "[EMS][LotteryItem]Invalid Item : LotteryID(%d), ItemKind(%q)"
+  },
+  {
+    "addr": "0xbded78",
+    "text": "[EMS][LotteryItem] LotteryItemPool has (%d) Items."
+  },
+  {
+    "addr": "0xbdedb0",
+    "text": "[EMS][EventCrafts] Invalid Item : RecipeID(%d), ItemKind(%q)"
+  },
+  {
+    "addr": "0xbdedf0",
+    "text": "[EMS][EventCrafts] TFormulaCard has (%d) Items."
+  },
+  {
+    "addr": "0xbdee20",
+    "text": "[EMS][EventCrafts] TRecipePool has (%d) Items."
+  },
+  {
+    "addr": "0xbdef90",
+    "text": "[EMS][MonsterDrop] monsters has (%d) Datas."
+  },
+  {
+    "addr": "0xbdefc0",
+    "text": "[EMS][MonsterDrop] drops has (%d) Datas."
+  },
+  {
+    "addr": "0xbdeff0",
+    "text": "[EMS][MonsterDrop] TEventMonsterDropLimit has (%d) Datas."
+  },
+  {
+    "addr": "0xbdf260",
+    "text": "N3EMS24MonsterDropDataContainerE"
+  },
+  {
+    "addr": "0xbdf4a0",
+    "text": "N3EMS24LotteryItemPoolContainerE"
+  },
+  {
+    "addr": "0xbdf4e0",
+    "text": "N3EMS20NPCItemShopContainerE"
+  },
+  {
+    "addr": "0xbdf560",
+    "text": "N3EMS18EventItemContainerE"
+  },
+  {
+    "addr": "0xbe0988",
+    "text": "MakeDropUnit"
+  },
+  {
+    "addr": "0xbe0998",
+    "text": "MakeDropUnit"
+  },
+  {
+    "addr": "0xbe0a90",
+    "text": "Game/EMS/EventDropManager.cpp"
+  },
+  {
+    "addr": "0xbe0ab0",
+    "text": "[EMS] INVALID Event(%d) ItemCollecting ItemType, ItemKindIdx(%q)"
+  },
+  {
+    "addr": "0xbe0af8",
+    "text": "[EMS] INVALID Event(%d) MonsterAttackDropItem ItemType(%d), ItemKindIdx(%q)"
+  },
+  {
+    "addr": "0xbe20b0",
+    "text": "Game/EMS/EventItemCollecting.cpp"
+  },
+  {
+    "addr": "0xbe20d8",
+    "text": "[EMS][ItemCollecting] Invalid Item : Item(%q)"
+  },
+  {
+    "addr": "0xbe2108",
+    "text": "[EMS][ItemCollecting] Item(Kind:%q, Opt:%q, Rate:%f) will drop whole worlds."
+  },
+  {
+    "addr": "0xbe2158",
+    "text": "[EMS][ItemCollecting] Item(Kind:%q, Opt:%q, Rate:%f) will drop Region(%d)."
+  },
+  {
+    "addr": "0xbe21a8",
+    "text": "[EMS] Event(%d) Skip(%d) ItemDrop. "
+  },
+  {
+    "addr": "0xbe2260",
+    "text": "N3EMS23EventItemCollectingDataE"
+  },
+  {
+    "addr": "0xbe3dd0",
+    "text": "[EMS] Invalid Event(%d) Item(%q/%q)"
+  },
+  {
+    "addr": "0xbe3e58",
+    "text": "[EMS] Invalid Recipe Item Event(%d) Item(%q) recipecount(%d)"
+  },
+  {
+    "addr": "0xbe3f40",
+    "text": "35IPS_EMS_MONSTER_DROP_LIMIT_DATA_GET"
+  },
+  {
+    "addr": "0xbe8400",
+    "text": "CheckConditionBuyItem"
+  },
+  {
+    "addr": "0xbe8c60",
+    "text": "N3EMS8EventNPC20ActionManagerBuyItemE"
+  },
+  {
+    "addr": "0xbea1f0",
+    "text": "OnCSCAgentShopBuyItem"
+  },
+  {
+    "addr": "0xbea210",
+    "text": "IsValidPriceInTrade"
+  },
+  {
+    "addr": "0xbea228",
+    "text": "ItemErrorLog"
+  },
+  {
+    "addr": "0xbea260",
+    "text": "OnCSCAgentShopSellItem"
+  },
+  {
+    "addr": "0xbea2a0",
+    "text": "OnCSCAgentShopCancelSell"
+  },
+  {
+    "addr": "0xbea360",
+    "text": "OnCSCPersonalTradeAgentShopBuyItem"
+  },
+  {
+    "addr": "0xbea3c0",
+    "text": "OnCSCPersonalTradeAgentShopSellItem"
+  },
+  {
+    "addr": "0xbea420",
+    "text": "OnCSCPersonalTradeAgentShopRejectBuy"
+  },
+  {
+    "addr": "0xbea480",
+    "text": "OnCSCPersonalTradeAgentShopCancelSell"
+  },
+  {
+    "addr": "0xbea4e0",
+    "text": "OnCSCPersonalTradeAgentShopReceiveProceeds"
+  },
+  {
+    "addr": "0xbea530",
+    "text": "OnIPCAgentShopBuyItemResult"
+  },
+  {
+    "addr": "0xbea550",
+    "text": "OnITCAgentShopBuyItemResult"
+  },
+  {
+    "addr": "0xbea570",
+    "text": "LinkInventoryItems"
+  },
+  {
+    "addr": "0xbea590",
+    "text": "OnIPCAgentShopSellItemResult"
+  },
+  {
+    "addr": "0xbea5b0",
+    "text": "OnITCAgentShopSellItemResult"
+  },
+  {
+    "addr": "0xbea5d0",
+    "text": "UnLinkInventoryItems"
+  },
+  {
+    "addr": "0xbea5f0",
+    "text": "OnIPCAgentShopCancelSellResult"
+  },
+  {
+    "addr": "0xbea610",
+    "text": "OnITCAgentShopCancelSellResult"
+  },
+  {
+    "addr": "0xbea700",
+    "text": "OnIPCPersonalTradeAgentShopBuyItemResult"
+  },
+  {
+    "addr": "0xbea740",
+    "text": "OnITCPersonalTradeAgentShopBuyItemResult"
+  },
+  {
+    "addr": "0xbea780",
+    "text": "OnIPCPersonalTradeAgentShopSellItemResult"
+  },
+  {
+    "addr": "0xbea7c0",
+    "text": "OnITCPersonalTradeAgentShopSellItemResult"
+  },
+  {
+    "addr": "0xbea800",
+    "text": "OnIPCPersonalTradeAgentShopRejectBuyResult"
+  },
+  {
+    "addr": "0xbea840",
+    "text": "OnITCPersonalTradeAgentShopRejectBuyResult"
+  },
+  {
+    "addr": "0xbea880",
+    "text": "OnIPCPersonalTradeAgentShopCancelSellResult"
+  },
+  {
+    "addr": "0xbea8c0",
+    "text": "OnITCPersonalTradeAgentShopCancelSellResult"
+  },
+  {
+    "addr": "0xbea900",
+    "text": "OnIPCPersonalTradeAgentShopReceiveProceedsResult"
+  },
+  {
+    "addr": "0xbea940",
+    "text": "OnITCPersonalTradeAgentShopReceiveProceedsResult"
+  },
+  {
+    "addr": "0xbeab7c",
+    "text": "Proc/InventoryUtil.h"
+  },
+  {
+    "addr": "0xbeab91",
+    "text": "Proc/Item/BelongItem.h"
+  },
+  {
+    "addr": "0xbeaba8",
+    "text": "ItemIdx(%q), Opt(%q), Property(%d)"
+  },
+  {
+    "addr": "0xbeabf0",
+    "text": "Character(%d), Alz(%q), Count(%d) LimitTradeAlz(%q) Overflow!!"
+  },
+  {
+    "addr": "0xbeac80",
+    "text": "Waiting For Mail. Character(%d)"
+  },
+  {
+    "addr": "0xbead30",
+    "text": "AGENTSHOP_FAIL_GUILDWAREHOUSE_NOT_USED"
+  },
+  {
+    "addr": "0xbead58",
+    "text": "CharIdx(%d), ItemKindIdx(%q), ItemOption(%q): Can't trade item"
+  },
+  {
+    "addr": "0xbeadb8",
+    "text": "AGENTSHOP_FAIL_INVENTORY_LOCKED"
+  },
+  {
+    "addr": "0xbeae08",
+    "text": "Differ Item : CharIdx(%d), ItemKind(%q, %q), ItemOpt(%q, %q), Dur(%d, %d)"
+  },
+  {
+    "addr": "0xbeae58",
+    "text": "CharIdx(%d), ItemKind(%q), ItemOption(%q): Can't trade item"
+  },
+  {
+    "addr": "0xbeaec0",
+    "text": "AGENTSHOP_FAIL_TRADE_ACTION_RESTRICT"
+  },
+  {
+    "addr": "0xbeaf38",
+    "text": "check 'pCancelSellResult' fail"
+  },
+  {
+    "addr": "0xbeaf58",
+    "text": "[Debug] Character(%d:%d) InventoryData(0x%s)"
+  },
+  {
+    "addr": "0xbeaf88",
+    "text": "Invalid ItemKind(%q), ItemOpt(%q), ItemDuration(%d)"
+  },
+  {
+    "addr": "0xbeafc0",
+    "text": "[AgentShop] CharIdx(%d), SlotIdx(%d) Inventory Sync.AgentShop/WorldSvr"
+  },
+  {
+    "addr": "0xbeb008",
+    "text": "[AgentShop] CharIdx(%d), SlotIdx(%d) Inventory Sync. AgentShop/WorldSvr"
+  },
+  {
+    "addr": "0xbeb080",
+    "text": "23IPS_PT_ASHOP_CANCELSELL"
+  },
+  {
+    "addr": "0xbeb0a0",
+    "text": "22IPS_PT_ASHOP_REJECTBUY"
+  },
+  {
+    "addr": "0xbeb0c0",
+    "text": "21IPS_PT_ASHOP_SELLITEM"
+  },
+  {
+    "addr": "0xbeb0e0",
+    "text": "20IPS_PT_ASHOP_BUYITEM"
+  },
+  {
+    "addr": "0xbeb140",
+    "text": "20IPS_ASHOP_CANCELSELL"
+  },
+  {
+    "addr": "0xbeb160",
+    "text": "18IPS_ASHOP_SELLITEM"
+  },
+  {
+    "addr": "0xbeb180",
+    "text": "17IPS_ASHOP_BUYITEM"
+  },
+  {
+    "addr": "0xbecbb0",
+    "text": "AssistantItem_Index"
+  },
+  {
+    "addr": "0xbecbc4",
+    "text": "script.Load(cValue, \"Item\")"
+  },
+  {
+    "addr": "0xbecc40",
+    "text": "create_item"
+  },
+  {
+    "addr": "0xbecc4c",
+    "text": "result_item"
+  },
+  {
+    "addr": "0xbecc67",
+    "text": "level_item"
+  },
+  {
+    "addr": "0xbecc8c",
+    "text": "grade_item"
+  },
+  {
+    "addr": "0xbecd70",
+    "text": "ITEMUNIT::IsValidItem(assistItemIdx, true)"
+  },
+  {
+    "addr": "0xbecda0",
+    "text": "ITEMUNIT::IsValidItem(assistantSummonItemIdx, true)"
+  },
+  {
+    "addr": "0xbece00",
+    "text": "ITEMUNIT::IsValidItem(data.materialItemIdx, true)"
+  },
+  {
+    "addr": "0xbece38",
+    "text": "ITEMUNIT::IsValidItem(data.resultCardIdx, true)"
+  },
+  {
+    "addr": "0xbece90",
+    "text": "ITEMUNIT::IsValidItem(data.itemIdx, true)"
+  },
+  {
+    "addr": "0xbeff98",
+    "text": "CanUseItem. CharIndex(%d), Result(%d)"
+  },
+  {
+    "addr": "0xbeffc0",
+    "text": "Invalid pInventorySlot : CharIdx(%d), SlotIdx(%d)"
+  },
+  {
+    "addr": "0xbf5d20",
+    "text": "OnCSCQueryCashItem"
+  },
+  {
+    "addr": "0xbf5d40",
+    "text": "OnIPCResultQueryItem"
+  },
+  {
+    "addr": "0xbf5d60",
+    "text": "OnCSCCashInventoryGet"
+  },
+  {
+    "addr": "0xbf5d80",
+    "text": "OnIPCCashInventoryGetResult"
+  },
+  {
+    "addr": "0xbf5de0",
+    "text": "OnCSCUseCashItem"
+  },
+  {
+    "addr": "0xbf5e00",
+    "text": "OnIPCResultUseItem"
+  },
+  {
+    "addr": "0xbf5e18",
+    "text": "InsertCashItem"
+  },
+  {
+    "addr": "0xbf5e30",
+    "text": "OnITCResultUseItem"
+  },
+  {
+    "addr": "0xbf5e50",
+    "text": "OnCSCDestroyCashItem"
+  },
+  {
+    "addr": "0xbf5ec0",
+    "text": "T& boost::array<T, N>::operator[](boost::array<T, N>::size_type) [with T = CashItem::ItemDurationManager::DurationInfo; long unsigned int N = 32; boost::array<T, N>::reference = CashItem::ItemDurationManager::DurationInfo&; boost::array<T, N>::size_type = long unsigned int]"
+  },
+  {
+    "addr": "0xbf60f0",
+    "text": "Proc/CashItem.cpp"
+  },
+  {
+    "addr": "0xbf612f",
+    "text": "CashItem Size Error(%d, %d)"
+  },
+  {
+    "addr": "0xbf6167",
+    "text": "CheckControl(Item) (%d, %d)"
+  },
+  {
+    "addr": "0xbf619a",
+    "text": "check 'pInventorySlot' fail"
+  },
+  {
+    "addr": "0xbf61e5",
+    "text": "FromItemKind"
+  },
+  {
+    "addr": "0xbf61f2",
+    "text": "ToItemKind"
+  },
+  {
+    "addr": "0xbf6200",
+    "text": "gift card recived : characterIdx %d, itemindex %q, serial %q"
+  },
+  {
+    "addr": "0xbf6290",
+    "text": "[CashInventory] Receive failed. userNum(%d), result(%d)"
+  },
+  {
+    "addr": "0xbf62c8",
+    "text": "Cash Item SlotIdx Error!: CharacterIdx(%d), Location(%d), ItemIdx(%q), SlotIdx(%d)"
+  },
+  {
+    "addr": "0xbf6320",
+    "text": "Is IsSubscribeAutoRenewal : CharIdx(%d), itemKind(%q), serial(%q), total(%d), year(%d), month(%d), day(%d), hour(%d), minute(%d)"
+  },
+  {
+    "addr": "0xbf63a8",
+    "text": "Cash Item Period Error!: CharacterIdx(%d), ItemIdx(%q), Serials(%q), total(%d), year(%d), month(%d), day(%d), hour(%d), minute(%d)"
+  },
+  {
+    "addr": "0xbf6430",
+    "text": "script.Load(cValue, \"ItemDuration\")"
+  },
+  {
+    "addr": "0xbf64b0",
+    "text": "ITEMUNIT::IsValidItem(fromItemKind, false)"
+  },
+  {
+    "addr": "0xbf64e0",
+    "text": "ITEMUNIT::IsValidItem(toItemKind, false)"
+  },
+  {
+    "addr": "0xbf66f0",
+    "text": "13WAREHOUSESLOT"
+  },
+  {
+    "addr": "0xbf6700",
+    "text": "17BIKEINVENTORYSLOT"
+  },
+  {
+    "addr": "0xbf6740",
+    "text": "23ACE_Unmanaged_SingletonIN8CashItem15ItemSwapManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xbf67a0",
+    "text": "13ACE_SingletonIN8CashItem15ItemSwapManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xbf6800",
+    "text": "23ACE_Unmanaged_SingletonIN8CashItem19ItemDurationManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xbf6880",
+    "text": "13ACE_SingletonIN8CashItem19ItemDurationManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xbf68e0",
+    "text": "18CostumeBagCashItem"
+  },
+  {
+    "addr": "0xbf6910",
+    "text": "21BikeInventoryCashItem"
+  },
+  {
+    "addr": "0xbf6940",
+    "text": "20BlessingBeadCashItem"
+  },
+  {
+    "addr": "0xbf6970",
+    "text": "17WareHouseCashItem"
+  },
+  {
+    "addr": "0xbf69a0",
+    "text": "13EquipCashItem"
+  },
+  {
+    "addr": "0xbf69d0",
+    "text": "17InventoryCashItem"
+  },
+  {
+    "addr": "0xbf6a00",
+    "text": "15DestroyCashItem"
+  },
+  {
+    "addr": "0xbf9a89",
+    "text": "Exception_Item"
+  },
+  {
+    "addr": "0xbf9d80",
+    "text": "ITEMUNIT::IsValidItem(data.kindIdx, false)"
+  },
+  {
+    "addr": "0xbf9db0",
+    "text": "itemData->IsStackable() == true"
+  },
+  {
+    "addr": "0xbf9dd0",
+    "text": "GetStackableItemCount(itemData->GetItemType(), data.option) < itemData->GetMaxStackCount()"
+  },
+  {
+    "addr": "0xbf9eb0",
+    "text": "script.Load(cValue, \"Exception_Item\")"
+  },
+  {
+    "addr": "0xbfa110",
+    "text": "Invalid Request. rewardItem(%d:%d), mainInvenSlotIdx(%d), subInvenSlotIdx(%d)"
+  },
+  {
+    "addr": "0xbfc414",
+    "text": "ChaosUpgrade_ItemList"
+  },
+  {
+    "addr": "0xbfc440",
+    "text": "ChaosItem_Index"
+  },
+  {
+    "addr": "0xbfc450",
+    "text": "ChaosItem_Group"
+  },
+  {
+    "addr": "0xbfc47e",
+    "text": "ChaosItem_Level"
+  },
+  {
+    "addr": "0xbfc4e0",
+    "text": "ChaosItem_ForceID"
+  },
+  {
+    "addr": "0xbfc4f2",
+    "text": "ChaosItem_ForceValue"
+  },
+  {
+    "addr": "0xbfc507",
+    "text": "ChaosItem_ForceValueType"
+  },
+  {
+    "addr": "0xbfc557",
+    "text": "ConvertItem"
+  },
+  {
+    "addr": "0xbfc563",
+    "text": "SealItem"
+  },
+  {
+    "addr": "0xbfc56c",
+    "text": "TgtItemType"
+  },
+  {
+    "addr": "0xbfc578",
+    "text": "IsChaosItemType(itemType)"
+  },
+  {
+    "addr": "0xbfc598",
+    "text": "script.Load(cValue, \"ChaosUpgrade_ItemList\")"
+  },
+  {
+    "addr": "0xbfc5c8",
+    "text": "IsChaosItemType(ITEMUNIT::GetItemType(itemIdx))"
+  },
+  {
+    "addr": "0xbfc648",
+    "text": "groupInfo.destroyDefendingItemCount <= MAX_ENCHANT_BUFFER_COUNT"
+  },
+  {
+    "addr": "0xbfc730",
+    "text": "ITEMUNIT::IsValidItem(sealItemIdx, true)"
+  },
+  {
+    "addr": "0xbfc850",
+    "text": "Invalid recvPacket->targetItemSlotIdx(%d)"
+  },
+  {
+    "addr": "0xbfc880",
+    "text": "Invalid CoreSlotSize : Too More Slot Request CharIdx(%d), TargetItemKindIdx(%q)"
+  },
+  {
+    "addr": "0xc03240",
+    "text": "OnNewCashItemNotifyChange"
+  },
+  {
+    "addr": "0xc04b8e",
+    "text": "ChangeItem : %q => %q"
+  },
+  {
+    "addr": "0xc04bbe",
+    "text": "Item is invalid"
+  },
+  {
+    "addr": "0xc09120",
+    "text": "OnCSCDelayedItemUsingRequest"
+  },
+  {
+    "addr": "0xc09140",
+    "text": "const T& boost::array<T, N>::operator[](boost::array<T, N>::size_type) const [with T = DelayedItemUsing::Interface::Base*; long unsigned int N = 6; boost::array<T, N>::const_reference = DelayedItemUsing::Interface::Base* const&; boost::array<T, N>::size_type = long unsigned int]"
+  },
+  {
+    "addr": "0xc09260",
+    "text": "OnCSCDelayedItemUsingComplete"
+  },
+  {
+    "addr": "0xc09350",
+    "text": "OnCSCDelayedItemUsingAccept"
+  },
+  {
+    "addr": "0xc09370",
+    "text": "OnCSCDelayedItemUsingDeny"
+  },
+  {
+    "addr": "0xc09390",
+    "text": "OnCSCDelayedItemUsingCancel"
+  },
+  {
+    "addr": "0xc093c0",
+    "text": "Proc/DelayedItemUsingProc.cpp"
+  },
+  {
+    "addr": "0xc0a940",
+    "text": "const T& boost::array<T, N>::operator[](boost::array<T, N>::size_type) const [with T = DelayedItemUsing::Interface::Base*; long unsigned int N = 6; boost::array<T, N>::const_reference = DelayedItemUsing::Interface::Base* const&; boost::array<T, N>::size_type = long unsigned int]"
+  },
+  {
+    "addr": "0xc0ab30",
+    "text": "0 && \"[DelayedItemUsing::ProcManager::Initialize] Fail to new\""
+  },
+  {
+    "addr": "0xc0ab70",
+    "text": "Proc/DelayedItemUsingProcSystem.cpp"
+  },
+  {
+    "addr": "0xc0ae60",
+    "text": "23ACE_Unmanaged_SingletonIN16DelayedItemUsing11ProcManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xc0aee0",
+    "text": "13ACE_SingletonIN16DelayedItemUsing11ProcManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xc0af40",
+    "text": "N16DelayedItemUsing9Interface6SpiritE"
+  },
+  {
+    "addr": "0xc0af80",
+    "text": "N16DelayedItemUsing9Interface10ProtectionE"
+  },
+  {
+    "addr": "0xc0afe0",
+    "text": "N16DelayedItemUsing9Interface9SacrificeE"
+  },
+  {
+    "addr": "0xc0b040",
+    "text": "N16DelayedItemUsing9Interface11HeorsSummonE"
+  },
+  {
+    "addr": "0xc0b0a0",
+    "text": "N16DelayedItemUsing9Interface15HonorableCircleE"
+  },
+  {
+    "addr": "0xc0b0e0",
+    "text": "N16DelayedItemUsing9Interface4BaseE"
+  },
+  {
+    "addr": "0xc0c560",
+    "text": "OnCSCDimensionInventoryList"
+  },
+  {
+    "addr": "0xc0c580",
+    "text": "OnIPCDimensionInventoryListResponse"
+  },
+  {
+    "addr": "0xc0c5c0",
+    "text": "OnITCDimensionInventoryListResult"
+  },
+  {
+    "addr": "0xc0c6d0",
+    "text": "OnCSCDimensionInventoryExpend"
+  },
+  {
+    "addr": "0xc0c700",
+    "text": "OnIPCDimensionInventoryExpendResponse"
+  },
+  {
+    "addr": "0xc0c740",
+    "text": "OnITCDimensionInventoryExpendResult"
+  },
+  {
+    "addr": "0xc0c780",
+    "text": "OnIPCDimensionInventoryUpdateResponse"
+  },
+  {
+    "addr": "0xc0c7c0",
+    "text": "OnITCDimensionInventoryUpdateResult"
+  },
+  {
+    "addr": "0xc0c800",
+    "text": "OnCSCDimensionInventoryMoveProcess"
+  },
+  {
+    "addr": "0xc0c840",
+    "text": "SendDimensionInventoryUpdateRollback"
+  },
+  {
+    "addr": "0xc0c880",
+    "text": "SendDimensionInventoryExpendRollback"
+  },
+  {
+    "addr": "0xc0c8a5",
+    "text": "Proc/DimensionInventory.cpp"
+  },
+  {
+    "addr": "0xc0c8c1",
+    "text": "ChangeItem : %d => %q"
+  },
+  {
+    "addr": "0xc0c8f0",
+    "text": "Dimension Inventory was cached aleady! (%d)"
+  },
+  {
+    "addr": "0xc0c920",
+    "text": "Invalid Dimension Inventory SlotIdx: CharIdx(%d), SlotIdx(%d)"
+  },
+  {
+    "addr": "0xc0c960",
+    "text": "Diffrent Dimension Inventory SlotIdx: CharIdx(%d), SlotIdx(%d, %d)"
+  },
+  {
+    "addr": "0xc0c9a8",
+    "text": "DimensionInventory List. charIdx(%d), UserIndex(%d) SlotCount(%d) "
+  },
+  {
+    "addr": "0xc0c9f0",
+    "text": "DimensionInventory Expend Request. charIdx(%d), UserIndex(%d) SlotCount(%d) CurrentAlz(%q), costAlz(%q)"
+  },
+  {
+    "addr": "0xc0ca58",
+    "text": "DimensionInventory Expend Result. charIdx(%d), UserIndex(%d) SlotCount(%d)"
+  },
+  {
+    "addr": "0xc0caa8",
+    "text": "DimensionInventory Update failed. Rollback. UserIndex(%d)"
+  },
+  {
+    "addr": "0xc0cae8",
+    "text": "DimensionInventory Expend failed. Rollback. UserIndex(%d)"
+  },
+  {
+    "addr": "0xc0cb30",
+    "text": "22DIMENSIONINVENTORYSLOT"
+  },
+  {
+    "addr": "0xc0eeb5",
+    "text": "Item_type"
+  },
+  {
+    "addr": "0xc0eebf",
+    "text": "Item_grade"
+  },
+  {
+    "addr": "0xc0efa4",
+    "text": "No ChaosItem"
+  },
+  {
+    "addr": "0xc0efb1",
+    "text": "IsBreakItem"
+  },
+  {
+    "addr": "0xc0f068",
+    "text": "EnableTypeDataCheck(static_cast<ITEMDATA_TYPE>(getItemType))"
+  },
+  {
+    "addr": "0xc13720",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xc13860",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xc153c0",
+    "text": "UseFormulaCardItem"
+  },
+  {
+    "addr": "0xc153d8",
+    "text": "UseLotteryItem"
+  },
+  {
+    "addr": "0xc155c0",
+    "text": "OnCSCEMSRandomBoxV2ItemPurchase"
+  },
+  {
+    "addr": "0xc155e0",
+    "text": "OnCSCEMSRandomBoxV2ItemDelete"
+  },
+  {
+    "addr": "0xc15680",
+    "text": "OnIPCEMSMonsterDropLimitDataGet"
+  },
+  {
+    "addr": "0xc156a0",
+    "text": "OnIPCEMSMonsterDropLimitDataSet"
+  },
+  {
+    "addr": "0xc15798",
+    "text": "check 'pItemCtx' fail"
+  },
+  {
+    "addr": "0xc15900",
+    "text": "[EMS][MonsterDrop][Limit] Fail(%d). itemIdx(%d), worldIndex(%d)"
+  },
+  {
+    "addr": "0xc15940",
+    "text": "[EMS][MonsterDrop][Limit] Invalid OBJIDXDATA.wIndex. itemIdx(%d). itemIdx(%d), worldIndex(%d)"
+  },
+  {
+    "addr": "0xc1722d",
+    "text": "EnhancedItemDeleteRate"
+  },
+  {
+    "addr": "0xc17244",
+    "text": "SuperiorItemDeleteRate"
+  },
+  {
+    "addr": "0xc1728c",
+    "text": "ItemGrade"
+  },
+  {
+    "addr": "0xc17428",
+    "text": "Fail to Enchant : CharIdx(%d), Result(%d), TargetItem(%d,%d), RandomScroll(%d,%d), SpecificScroll(%d,%d), ForceCoreNum(%d)"
+  },
+  {
+    "addr": "0xc17610",
+    "text": "(itemGrade >= MIN_EQUIP_GRADE) && (itemGrade <= MAX_EQUIP_GRADE)"
+  },
+  {
+    "addr": "0xc1a9d0",
+    "text": "CanEquipItemInSlot"
+  },
+  {
+    "addr": "0xc1aa20",
+    "text": "Can't Equip To Hand Strongly : CharIdx(%d), Slot(%d), ItemType(%d)"
+  },
+  {
+    "addr": "0xc1aad8",
+    "text": "[EquipLimit] CharIndex(%d) ItemIndex(%d) Limited By Stat : CharStat(STR :%d DEX : %d INT : %d),StatLimit1(STR :%d DEX : %d INT : %d)"
+  },
+  {
+    "addr": "0xc1ac30",
+    "text": "[EquipLimit] Limited By Period. charIdx(%d), SlotIdx(%d), ItemIndex(%d), ItemPeriod(%d)"
+  },
+  {
+    "addr": "0xc1acc0",
+    "text": "CanEquipItemInSlot false. CharIdx(%d), SlotIdx(%d), ItemType(%d)"
+  },
+  {
+    "addr": "0xc1c0f0",
+    "text": "OnCSCEventInventoryReceive"
+  },
+  {
+    "addr": "0xc1c160",
+    "text": "OnIPCEventInventoryReceiveResult"
+  },
+  {
+    "addr": "0xc1c1a0",
+    "text": "OnITCEventInventoryReceiveResult"
+  },
+  {
+    "addr": "0xc1c1d0",
+    "text": "OnIPCEventInventoryNewReceived"
+  },
+  {
+    "addr": "0xc1c2d0",
+    "text": "Proc/EventInventory.cpp"
+  },
+  {
+    "addr": "0xc1c2e8",
+    "text": "[Auth] C2S_EVENT_INVENTORY_RECEIVE : UserIdx(%d), UserNum(%d), UserID(%s), IP(%s), processTick=%d(%dms), connctTick=%d(%dms)"
+  },
+  {
+    "addr": "0xc1c380",
+    "text": "32IPS_EVENT_INVENTORY_NEW_RECEIVED"
+  },
+  {
+    "addr": "0xc1c3b0",
+    "text": "27IPS_EVENT_INVENTORY_RECEIVE"
+  },
+  {
+    "addr": "0xc1c3d0",
+    "text": "28IPS_EVENT_INVENTORY_RECEIVED"
+  },
+  {
+    "addr": "0xc1c400",
+    "text": "35IPS_EVENT_INVENTORY_NOTICE_RECEIVED"
+  },
+  {
+    "addr": "0xc1db49",
+    "text": "ItemKindIdx"
+  },
+  {
+    "addr": "0xc1dcd8",
+    "text": "ITEMUNIT::IsValidItem(data.itemKind, false)"
+  },
+  {
+    "addr": "0xc1f71c",
+    "text": "reward_itemkindidx"
+  },
+  {
+    "addr": "0xc23d7b",
+    "text": "Invalid Trade Status "
+  },
+  {
+    "addr": "0xc23e1c",
+    "text": "Material_Item"
+  },
+  {
+    "addr": "0xc23e49",
+    "text": "Item_Need"
+  },
+  {
+    "addr": "0xc23e53",
+    "text": "Item2_Need"
+  },
+  {
+    "addr": "0xc23e5e",
+    "text": "Material_Item2"
+  },
+  {
+    "addr": "0xc23f9a",
+    "text": "Invalid Item Slot (%d) "
+  },
+  {
+    "addr": "0xc241f8",
+    "text": "Invalid pRecvPacket->itemCount(%d). needItemCount(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc24240",
+    "text": "Invalid pRecvPacket->itemCount2(%d). needItemCount2(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc24328",
+    "text": "Invalid itemSlot(%d). CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc24350",
+    "text": "Invalid material Item Index. ItemIndex (%d), ItemIndex2(%d) Inventory Slot Index (%d) Slot Item Index (%d). CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc243d0",
+    "text": "Invalid itemSlotSet.size(%d + %d). totalSlotCount(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc24418",
+    "text": "Invalid Item Count. pRecvPacket->itemCount(%d), itemCount(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc24468",
+    "text": "Invalid needItemCount(%d). registeredItemCount(%d), pRecvPacket->itemCount(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc244d0",
+    "text": "Invalid Item Count2. pRecvPacket->itemCount2(%d), itemCount2(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc24528",
+    "text": "Invalid needItemCount2(%d). registeredItemCount2(%d), pRecvPacket->itemCount2(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc24c10",
+    "text": "Item Count Is Not Matched: %d != %d, CharIdx(%d)"
+  },
+  {
+    "addr": "0xc24cb8",
+    "text": "Invalid Item Index: %d != %d, CharIdx(%d)"
+  },
+  {
+    "addr": "0xc24d30",
+    "text": "Item Count Is Not Enough: Inven(%d) < Need(%d), CharIdx(%d)"
+  },
+  {
+    "addr": "0xc24ee8",
+    "text": "Invalid Item Count pRecvPacket SlotIndex (%d) DecreaseCount (%d) Inventory Item Count (%d)"
+  },
+  {
+    "addr": "0xc24f48",
+    "text": "Not Matched Material Item Count"
+  },
+  {
+    "addr": "0xc24f68",
+    "text": "Not Exist Material Item Data in pRecvPacket ItemIndex (%d)"
+  },
+  {
+    "addr": "0xc24fa8",
+    "text": "Not Matched Material Item Count  Item Index (%d) pRecvPacket Item Count (%d) Need Item Count (%d)"
+  },
+  {
+    "addr": "0xc25160",
+    "text": "Invalid Inventory Slot Count (%d), CharIdx(%d)"
+  },
+  {
+    "addr": "0xc251c8",
+    "text": "Item Count Mismatch: itemCountFromClient(%d), needItemCount(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc25220",
+    "text": "Invalid itemSlot(%d). CharIdx(%d)"
+  },
+  {
+    "addr": "0xc25248",
+    "text": "Duplicated Item Slot From Client: SlotIndex(%d), CharIdx(%d)"
+  },
+  {
+    "addr": "0xc25288",
+    "text": "Invalid Material Item Index: MaterialIndex (%d), Inventory SlotIndex (%d), Slot Item Index (%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc25300",
+    "text": "Invalid itemSlotSet.size(%d). totalSlotCount(%d), CharIdx(%d)"
+  },
+  {
+    "addr": "0xc25340",
+    "text": "Not enough material count: itemCount(%d < %d), CharIdx(%d)"
+  },
+  {
+    "addr": "0xc282b0",
+    "text": "pUserDataCtx->iTradeStatus != TR_INVALD"
+  },
+  {
+    "addr": "0xc282d8",
+    "text": "pUserDataCtxLnk->iTradeStatus === TR_INVALD"
+  },
+  {
+    "addr": "0xc28308",
+    "text": "pUserDataCtx->iTradeStatus == TR_INVALD"
+  },
+  {
+    "addr": "0xc298f0",
+    "text": "OnUseAllItemDrop"
+  },
+  {
+    "addr": "0xc29910",
+    "text": "OnUseShowDropRate"
+  },
+  {
+    "addr": "0xc299a8",
+    "text": "OnPrettyDrop"
+  },
+  {
+    "addr": "0xc29af0",
+    "text": "OnQuestMissionAllDrop"
+  },
+  {
+    "addr": "0xc29b10",
+    "text": "OnGetCharacterExtraDropInfo"
+  },
+  {
+    "addr": "0xc29c88",
+    "text": "OnEventAllDrop"
+  },
+  {
+    "addr": "0xc29ca0",
+    "text": "OnRandomBoxAllDropOn"
+  },
+  {
+    "addr": "0xc29cc0",
+    "text": "OnRandomBoxAllDropOff"
+  },
+  {
+    "addr": "0xc29ce0",
+    "text": "OnEventLottoAllDropOn"
+  },
+  {
+    "addr": "0xc29d00",
+    "text": "OnEventLottoAllDropOff"
+  },
+  {
+    "addr": "0xc2a0f7",
+    "text": "RandomBoxAllDrop is On!"
+  },
+  {
+    "addr": "0xc2a10f",
+    "text": "RandomBoxAllDrop is Off!"
+  },
+  {
+    "addr": "0xc2a128",
+    "text": "EventLottoAllDrop is On!"
+  },
+  {
+    "addr": "0xc2a141",
+    "text": "EventLottoAllDrop is Off!"
+  },
+  {
+    "addr": "0xc2a2f0",
+    "text": "OnUseAllItemDrop. useAllItemDrop: %d, CharIdx: %d, flag: %d"
+  },
+  {
+    "addr": "0xc2a360",
+    "text": "OnQuestMissionAllDrop. useAllItemDrop: %d, CharIdx: %d, flag: %d"
+  },
+  {
+    "addr": "0xc2a3d0",
+    "text": "OnEventAllDrop. useAllItemDrop: %d, CharIdx: %d, flag: %d"
+  },
+  {
+    "addr": "0xc2a410",
+    "text": "OnRandomBoxAllDropOn. useAllItemDrop: %d, CharIdx: %d"
+  },
+  {
+    "addr": "0xc2a448",
+    "text": "OnRandomBoxAllDropOff. useAllItemDrop: %d, CharIdx: %d"
+  },
+  {
+    "addr": "0xc2a480",
+    "text": "OnEventLottoAllDropOn. useAllItemDrop: %d, CharIdx: %d"
+  },
+  {
+    "addr": "0xc2a4b8",
+    "text": "OnEventLottoAllDropOff. useAllItemDrop: %d, CharIdx: %d"
+  },
+  {
+    "addr": "0xc2c030",
+    "text": "ItemErrorLog"
+  },
+  {
+    "addr": "0xc2c0e0",
+    "text": "OnCSCGuildItemProcessRequest"
+  },
+  {
+    "addr": "0xc2c120",
+    "text": "OnIPCGuildItemProcessResponse"
+  },
+  {
+    "addr": "0xc2c140",
+    "text": "OnITCGuildItemProcessResponse"
+  },
+  {
+    "addr": "0xc2c700",
+    "text": "invenToWare charIdx(%d), inven: idx(%q), opt(%q), ware: idx(%q), opt(%q), guildNo(%d) itemCount(%d)"
+  },
+  {
+    "addr": "0xc2c7b8",
+    "text": "GuildExpansion::Result::WAREHOUSE_MOVE_FAIL_TRADE_RESTRICT"
+  },
+  {
+    "addr": "0xc2c7f8",
+    "text": "GuildExpansion::Result::WHAREOUSE_ALZ_PROCESS_FAIL_CANNOTUSEWAREHOUSE"
+  },
+  {
+    "addr": "0xc2ca10",
+    "text": "Inventory Recover Fail : CharIdx(%d), Slot(%d)"
+  },
+  {
+    "addr": "0xc2ca60",
+    "text": "26IPS_GUILD_ITEM_PROCESS_REQ"
+  },
+  {
+    "addr": "0xc2df80",
+    "text": "GuildDungeonRemoveEntryItem"
+  },
+  {
+    "addr": "0xc310c0",
+    "text": "No Matched Open Item: CharIdx(%d), SlotIdx(%d), DungeonIdx(%d), Inven(%q), Data(%q)"
+  },
+  {
+    "addr": "0xc312f8",
+    "text": "Invalid Inventory Slot : Char Index (%d), Reward Index (%d)"
+  },
+  {
+    "addr": "0xc31338",
+    "text": "Invalid Inventory Slot : Char Index (%d), Reward Index (%d), Slot Index (%d:%d)"
+  },
+  {
+    "addr": "0xc32f58",
+    "text": "Invalid Inventory Slot : Char(%d), Slot(%d)"
+  },
+  {
+    "addr": "0xc32f88",
+    "text": "Invalid Item Kind Reqeust : Char(%d), treasureID(%d)"
+  },
+  {
+    "addr": "0xc32fc0",
+    "text": "Invalid Inventory Slot(%d): Char(%d)"
+  },
+  {
+    "addr": "0xc33020",
+    "text": "Max Stackalbe Count Over : Char(%d), KindIdx(%q), itemCount(%d), invenCount(%d), MaxStack(%d)"
+  },
+  {
+    "addr": "0xc330b0",
+    "text": "Stackbale Treasure Not Found : Char(%d), ID(%d) ItemKind(%q)"
+  },
+  {
+    "addr": "0xc330f0",
+    "text": "Non-stackable Treasure Not Found : Char(%d), ID(%d) ItemKind(%q)"
+  },
+  {
+    "addr": "0xc33138",
+    "text": "Stackbale Treasure Count Unmatched: Char(%d), ItemKind(%q), DiffCnt(%d)"
+  },
+  {
+    "addr": "0xc33230",
+    "text": "ITEMUNIT::IsValidItem(data.goldenBoxItem.kindIdx, false)"
+  },
+  {
+    "addr": "0xc33308",
+    "text": "ITEMUNIT::IsValidItem(data.rewardItem.kindIdx, false)"
+  },
+  {
+    "addr": "0xc36360",
+    "text": "WareHouseDistanceHackCheckByNPC"
+  },
+  {
+    "addr": "0xc36380",
+    "text": "WareHouseDistanceHackCheckByBike"
+  },
+  {
+    "addr": "0xc363c0",
+    "text": "WareHouseDistanceHackCheckByRemoteCard"
+  },
+  {
+    "addr": "0xc36400",
+    "text": "WareHouseDistanceHackCheckByPremiumSvc"
+  },
+  {
+    "addr": "0xc36430",
+    "text": "InventoryDistanceHackCheck"
+  },
+  {
+    "addr": "0xc36d98",
+    "text": "No Warehouse NPC : CharIdx(%d), WorldIdx(%d)"
+  },
+  {
+    "addr": "0xc36dc8",
+    "text": "Too Far Warehouse NPC : CharIdx(%d), WorldIdx(%d), Distance(%d)"
+  },
+  {
+    "addr": "0xc36e08",
+    "text": "No RW3 or QW7 Bike : CharIdx(%d), ItemIdx(%d)"
+  },
+  {
+    "addr": "0xc36e90",
+    "text": "No Remote Card : CharIdx(%d), SlotIdx(%d), ItemKindIdx(%q)"
+  },
+  {
+    "addr": "0xc3be2d",
+    "text": "need_item"
+  },
+  {
+    "addr": "0xc3c0b0",
+    "text": "probSum >= (MAX_ITEMDROPRATE_ABS - 0x80)"
+  },
+  {
+    "addr": "0xc3db41",
+    "text": "check 'periodItem' fail"
+  },
+  {
+    "addr": "0xc3dd50",
+    "text": "EquipmentSlot bIsUsed FAIL : charIdx(%d), slot(%d), itemIdx(%q), itemOpt(%q), duration(%d)"
+  },
+  {
+    "addr": "0xc3ddb0",
+    "text": "[CHANGE ITEM] InstanceItem in equipment Deteled : %q, %q"
+  },
+  {
+    "addr": "0xc3ddf0",
+    "text": "InventorySlot bIsUsed FAIL : charIdx(%d), slot(%d), itemIdx(%q), itemOpt(%q), duration(%d)"
+  },
+  {
+    "addr": "0xc3de50",
+    "text": "[CHANGE ITEM] InstanceItem in inventory Deteled : %q, %q"
+  },
+  {
+    "addr": "0xc3ded8",
+    "text": "BBeadSlot bIsUsed FAIL : charIdx(%d), slot(%d), itemIdx(%q), itemOpt(%q), duration(%d)"
+  },
+  {
+    "addr": "0xc3df30",
+    "text": "BikeInventorySlot bIsUsed FAIL : charIdx(%d), slot(%d), itemIdx(%q), itemOpt(%q), duration(%d)"
+  },
+  {
+    "addr": "0xc3df90",
+    "text": "[CHANGE ITEM] InstanceItem in bike inventory Deteled : %q, %q"
+  },
+  {
+    "addr": "0xc3e188",
+    "text": "check 'npcShopBuyLimitData' fail"
+  },
+  {
+    "addr": "0xc3fd30",
+    "text": "GetItemSpawnPoint"
+  },
+  {
+    "addr": "0xc3fda0",
+    "text": "SpawnItemGM"
+  },
+  {
+    "addr": "0xc3fdb0",
+    "text": "SpawnItem"
+  },
+  {
+    "addr": "0xc3fdc0",
+    "text": "OnCSCItemLooting"
+  },
+  {
+    "addr": "0xc3fde0",
+    "text": "OnCSCItemLootin2"
+  },
+  {
+    "addr": "0xc3fe00",
+    "text": "OnCSCGroupLooting"
+  },
+  {
+    "addr": "0xc3fe20",
+    "text": "OnCSCPrivateLootingGroupInven"
+  },
+  {
+    "addr": "0xc3fe40",
+    "text": "OnCSCItemDropUsr"
+  },
+  {
+    "addr": "0xc3fe60",
+    "text": "OnCSCMergeItemEffect"
+  },
+  {
+    "addr": "0xc3fe80",
+    "text": "OnCSCItemUsing00"
+  },
+  {
+    "addr": "0xc3fee0",
+    "text": "OnCSCBuySkillBook"
+  },
+  {
+    "addr": "0xc3ff00",
+    "text": "OnCSCPrivateLootingTempInven"
+  },
+  {
+    "addr": "0xc3ff80",
+    "text": "OnCSCItemAttach"
+  },
+  {
+    "addr": "0xc3ffb0",
+    "text": "OnItemGroupSeparate"
+  },
+  {
+    "addr": "0xc3ffc8",
+    "text": "OnItemMergeAll"
+  },
+  {
+    "addr": "0xc3ffd8",
+    "text": "OnItemDelete"
+  },
+  {
+    "addr": "0xc3fff0",
+    "text": "ReadAlzLootingData"
+  },
+  {
+    "addr": "0xc40008",
+    "text": "CanUseItem"
+  },
+  {
+    "addr": "0xc40013",
+    "text": "Proc/Inventory.cpp"
+  },
+  {
+    "addr": "0xc40057",
+    "text": "check 'pC2SItemLooting' fail"
+  },
+  {
+    "addr": "0xc4008a",
+    "text": "InventorySlotHack (%d:%d:%q)"
+  },
+  {
+    "addr": "0xc400bf",
+    "text": "Out of Range itemIdx(%d)"
+  },
+  {
+    "addr": "0xc400d8",
+    "text": "Same ItemIdx(%d, %d)"
+  },
+  {
+    "addr": "0xc40108",
+    "text": "pGameMgr->m_pItemNodeEnd == &pItemCtx->sObjNode1"
+  },
+  {
+    "addr": "0xc40170",
+    "text": "pGameMgr->m_pItemNodeEnd == pObjPtrNode"
+  },
+  {
+    "addr": "0xc40198",
+    "text": "pObjPtrNode == pGameMgr->m_pItemNodeEnd"
+  },
+  {
+    "addr": "0xc401f8",
+    "text": "pItemCtx == (ITEMCONTEXT *)pObjPtrNode->pBase"
+  },
+  {
+    "addr": "0xc402a0",
+    "text": "pItemCtx->sItemUnit.iKindIdx != 0"
+  },
+  {
+    "addr": "0xc402c8",
+    "text": "Item Allocation fail. CharIdx : %d"
+  },
+  {
+    "addr": "0xc40340",
+    "text": "Is Not MonsterDrop And UserDrop. WorldIdx : %d, DungeonIdx : %d, ItemKind : %q, ItemOption : %q, "
+  },
+  {
+    "addr": "0xc403e8",
+    "text": "Invalid ItemKind : sItemUnit.iKindIdx(%q), pC2SItemLooting->wKindIdx(%q)"
+  },
+  {
+    "addr": "0xc40468",
+    "text": "PartyLootingException(%d) : CharIdx(%d)"
+  },
+  {
+    "addr": "0xc40490",
+    "text": "Duplicate itemIdx : CharIdx(%d), itemIdx(%d)"
+  },
+  {
+    "addr": "0xc404c0",
+    "text": "Invalid ItemKind. sItemUnit.iKindIdx : (%q) isn't for grouplooting item"
+  },
+  {
+    "addr": "0xc40548",
+    "text": "Empty Looting Inventory: CharIdx(%d) Item(%q, %q, %d)"
+  },
+  {
+    "addr": "0xc40580",
+    "text": "No Match Item: CharIdx(%d), RequestItem(%q,%q,%d) LootingInven(%q,%q,%d)"
+  },
+  {
+    "addr": "0xc405f8",
+    "text": "PcBang item error : CharIdx(%d), KindIdx(%q), ItemOpt(%q)"
+  },
+  {
+    "addr": "0xc40638",
+    "text": "Fail to Use : CharIdx(%d), SlotIdx(%d), ItemKind(%q), ItemOpt(%q)"
+  },
+  {
+    "addr": "0xc406c0",
+    "text": "S2C_BUY_SKILL_BOOK::FAIL_TOO_FAR_NPC"
+  },
+  {
+    "addr": "0xc40728",
+    "text": "No Selling Skill Book: CharIdx(%d), WorldIdx(%d), NpcIdx(%d), SetIdx(%d), SkillIdx(%d:%d)"
+  },
+  {
+    "addr": "0xc40788",
+    "text": "S2C_BUY_SKILL_BOOK::FAIL_NO_SELLING_BOOK"
+  },
+  {
+    "addr": "0xc407b8",
+    "text": "Invalid Inventory Slot Index: CharIdx(%d), SlotIdx(%d)"
+  },
+  {
+    "addr": "0xc407f0",
+    "text": "S2C_BUY_SKILL_BOOK::FAIL_INVALID_INVENTORY_SLOT"
+  },
+  {
+    "addr": "0xc40820",
+    "text": "No Empty Inventory Slot: CharIdx(%d), SlotIdx(%d), KindIdx(%q)"
+  },
+  {
+    "addr": "0xc40860",
+    "text": "S2C_BUY_SKILL_BOOK::FAIL_NO_EMPTY_INVENTORY_SLOT"
+  },
+  {
+    "addr": "0xc408c8",
+    "text": "S2C_BUY_SKILL_BOOK::FAIL_NOT_ENOUGH_ALZ"
+  },
+  {
+    "addr": "0xc40920",
+    "text": "Empty Looting Inventory: CharIdx(%d)"
+  },
+  {
+    "addr": "0xc40948",
+    "text": "PartyServerSystem::ServerResult:: EMPTY_PRIVATE_LOOTING_TEMP_INVEN"
+  },
+  {
+    "addr": "0xc40990",
+    "text": "PartyServerSystem::ServerResult::NO_MATCH_ITEM"
+  },
+  {
+    "addr": "0xc409c0",
+    "text": "No Stackable: CharIdx(%d), SlotIdx(%d), LootingInven(%q,%q), Inven(%q,%q)"
+  },
+  {
+    "addr": "0xc40a40",
+    "text": "MergeItemEffect(), CharacterIdx(%d), SrcItemIdx(%d), SrcItemOpt(%q), TargetItemIdx(%d), TargetItemOpt(%q)"
+  },
+  {
+    "addr": "0xc40ae8",
+    "text": "Invalid Stackable Item : ItemType(%d), Slot(%d) , Count(%d)"
+  },
+  {
+    "addr": "0xc40b50",
+    "text": "Read Error itemIdx(%d), UniqKey(%d)"
+  },
+  {
+    "addr": "0xc40b78",
+    "text": "EmptySlot. CharIndex(%d), iSlotIdx(%d), iKindIdx(%q), iItemOpt(%q)"
+  },
+  {
+    "addr": "0xc40bc0",
+    "text": "UnderTrade. CharIndex(%d), iSlotIdx(%d), iKindIdx(%q), iItemOpt(%q)"
+  },
+  {
+    "addr": "0xc40c20",
+    "text": "35IPS_EMS_MONSTER_DROP_LIMIT_DATA_SET"
+  },
+  {
+    "addr": "0xc40ca0",
+    "text": "N18S2C_BUY_SKILL_BOOK6ResultE"
+  },
+  {
+    "addr": "0xc43710",
+    "text": "InvenUnsavedItemClearByQDLeave"
+  },
+  {
+    "addr": "0xc43730",
+    "text": "InvenUnsavedItemClearByLogOut"
+  },
+  {
+    "addr": "0xc43750",
+    "text": "EquipUnsavedItemClearBYQDLeave"
+  },
+  {
+    "addr": "0xc43770",
+    "text": "EquipUnsavedItemClearBYLogOut"
+  },
+  {
+    "addr": "0xc43790",
+    "text": "SoldUnsavedItemClearByQDLeave"
+  },
+  {
+    "addr": "0xc437b0",
+    "text": "SoldUnsavedItemClearByLogOut"
+  },
+  {
+    "addr": "0xc437e0",
+    "text": "BikeInvenUnsavedItemClearByQDLeave"
+  },
+  {
+    "addr": "0xc43820",
+    "text": "BikeInvenUnsavedItemClearByLogOut"
+  },
+  {
+    "addr": "0xc43860",
+    "text": "CheckInvenItemSlotByServiceType"
+  },
+  {
+    "addr": "0xc43880",
+    "text": "CheckWarehouseItemSlotByServiceType"
+  },
+  {
+    "addr": "0xc438f0",
+    "text": "QuestOpenItemRemove"
+  },
+  {
+    "addr": "0xc43910",
+    "text": "IsMergeableWithOutMaxItemCount"
+  },
+  {
+    "addr": "0xc43a10",
+    "text": "Proc/Item.cpp"
+  },
+  {
+    "addr": "0xc43a60",
+    "text": "CharacterIdx(%d), SlotIdx(%d), KindIdx(%q), Opt(%q)No Unsaved Item In BikeInventory"
+  },
+  {
+    "addr": "0xc43ab8",
+    "text": "CharIdx(%d), SlotIdx(%d), MasteryLev(%d), WarehouseBitField(%d)"
+  },
+  {
+    "addr": "0xc43b60",
+    "text": "No Match : ItemType(%d), ItemKindIdx(%q), QuestIdx(%d, %d)"
+  },
+  {
+    "addr": "0xc43ba0",
+    "text": "No Match : ItemType(%d), ItemKindIdx(%q), EventID(%d, %d), OptIdx(%d, %d)"
+  },
+  {
+    "addr": "0xc43bf0",
+    "text": "No Match : ItemType(%d), ItemKindIdx(%q), Value(%d, %d)"
+  },
+  {
+    "addr": "0xc43c50",
+    "text": "Unequal Period : Item Period(%d, %d)"
+  },
+  {
+    "addr": "0xc43c78",
+    "text": "Limited Count : ItemType(%d), ItemKindIdx(%q), count(%d)"
+  },
+  {
+    "addr": "0xc43cb8",
+    "text": "No Match : ItemType(%d), ItemKindIdx(%q), RewordValue(%d, %d)"
+  },
+  {
+    "addr": "0xc45250",
+    "text": "Proc/ItemAttach.cpp"
+  },
+  {
+    "addr": "0xc45268",
+    "text": "GroupBindConverter itemkind(%q) Failtype mismatched. (Failtype(%d), CharIdx(%d))"
+  },
+  {
+    "addr": "0xc452c0",
+    "text": "OnTrophyTransform(), CharacterIdx(%d), SrcItemIdx(%d), SrcItemOpt(%q), TargetItemIdx(%d), TargetItemOpt(%q)"
+  },
+  {
+    "addr": "0xc45330",
+    "text": "Epic Boost ValidCheck Error : ErrorType(%d), CharIdx(%d), SrcItemIdx(%d), SrcItemOpt(%q), TargetItemIdx(%d), TargetItemOpt(%q)"
+  },
+  {
+    "addr": "0xc453b0",
+    "text": "OnEpicBooster Error : ErrorType(%d), CharIdx(%d), SrcItemIdx(%d), SrcItemOpt(%q), TargetItemIdx(%d), TargetItemOpt(%q)"
+  },
+  {
+    "addr": "0xc46940",
+    "text": "CheckItemIndexCondition"
+  },
+  {
+    "addr": "0xc46960",
+    "text": "CheckItemUpgradeCondition"
+  },
+  {
+    "addr": "0xc46980",
+    "text": "CheckItemScrollCondition"
+  },
+  {
+    "addr": "0xc469a0",
+    "text": "CheckItemQuestCondition"
+  },
+  {
+    "addr": "0xc469c0",
+    "text": "ItemCollectionRewardForcegem"
+  },
+  {
+    "addr": "0xc469e0",
+    "text": "ItemCollectionRewardItem"
+  },
+  {
+    "addr": "0xc46a00",
+    "text": "ItemCollectionRewardAbilityOnOff"
+  },
+  {
+    "addr": "0xc46a50",
+    "text": "IsRegisteredEquipmentItem"
+  },
+  {
+    "addr": "0xc46a70",
+    "text": "ItemCollectionReward"
+  },
+  {
+    "addr": "0xc46a90",
+    "text": "EventCollectionRewardItem"
+  },
+  {
+    "addr": "0xc46ab0",
+    "text": "ItemCollectionUnPacking"
+  },
+  {
+    "addr": "0xc46ad0",
+    "text": "ItemCollectionPackRollback"
+  },
+  {
+    "addr": "0xc46af0",
+    "text": "ItemCollectionUnPackingBackup"
+  },
+  {
+    "addr": "0xc46b80",
+    "text": "OnCSCItemCollectionItemRegister"
+  },
+  {
+    "addr": "0xc46ba0",
+    "text": "OnCSCItemCollectionReward"
+  },
+  {
+    "addr": "0xc46bc0",
+    "text": "OnIPCItemCollectionEventData"
+  },
+  {
+    "addr": "0xc46cb0",
+    "text": "OnCSCItemCollectionSeal"
+  },
+  {
+    "addr": "0xc46cec",
+    "text": "Proc/ItemCollection.cpp"
+  },
+  {
+    "addr": "0xc46d49",
+    "text": "m_item_type"
+  },
+  {
+    "addr": "0xc46d55",
+    "text": "m_item_id"
+  },
+  {
+    "addr": "0xc46d5f",
+    "text": "m_item_need"
+  },
+  {
+    "addr": "0xc46d6b",
+    "text": "M_itemType_index"
+  },
+  {
+    "addr": "0xc46d7c",
+    "text": "item_option"
+  },
+  {
+    "addr": "0xc46d88",
+    "text": "item_kind"
+  },
+  {
+    "addr": "0xc46d92",
+    "text": "M_itemType_upgrade"
+  },
+  {
+    "addr": "0xc46da5",
+    "text": "item_grade"
+  },
+  {
+    "addr": "0xc46db0",
+    "text": "M_itemType_quest"
+  },
+  {
+    "addr": "0xc46dd9",
+    "text": "Reward_item"
+  },
+  {
+    "addr": "0xc46de5",
+    "text": "item_opt"
+  },
+  {
+    "addr": "0xc46f00",
+    "text": "missionCount < MaxItemCollectionMissionIndex"
+  },
+  {
+    "addr": "0xc46f50",
+    "text": "missionData.slotIndex < ItemCollection::MaxItemCollectionMissionSlotCount"
+  },
+  {
+    "addr": "0xc46fa0",
+    "text": "script.Load(cValue, \"M_itemType_index\")"
+  },
+  {
+    "addr": "0xc46fc8",
+    "text": "script.Load(cValue, \"M_itemType_upgrade\")"
+  },
+  {
+    "addr": "0xc46ff8",
+    "text": "script.Load(cValue, \"M_itemType_quest\")"
+  },
+  {
+    "addr": "0xc47048",
+    "text": "script.Load(cValue, \"Reward_item\")"
+  },
+  {
+    "addr": "0xc47128",
+    "text": "Not Matched ItemIndex : CharIdx(%d), itemindex(%d), MissionID(%d)"
+  },
+  {
+    "addr": "0xc47170",
+    "text": "Not Register Upgrade Item : CharIdx(%d), itemindex(%d), Enchant(%d)"
+  },
+  {
+    "addr": "0xc471b8",
+    "text": "Not Register Scroll Item : CharIdx(%d), itemindex(%d), ForceCode(%d)"
+  },
+  {
+    "addr": "0xc47200",
+    "text": "Not Matched ItemIndex : CharIdx(%d), Conditionitemindex(%d), itemindex(%d)"
+  },
+  {
+    "addr": "0xc47250",
+    "text": "Not Matched questIndex : CharIdx(%d), itemindex(%d), questindex(%d)"
+  },
+  {
+    "addr": "0xc47300",
+    "text": "Not Register Duration Item : itemindex(%d)"
+  },
+  {
+    "addr": "0xc47330",
+    "text": "Not Register MAX_NORMAL_ENCHANT Over Item : itemindex(%d)"
+  },
+  {
+    "addr": "0xc47370",
+    "text": "Not Register Divine Enchanted Item : itemindex(%d)"
+  },
+  {
+    "addr": "0xc473a8",
+    "text": "Not Register Extreme Enchanted Item : itemindex(%d)"
+  },
+  {
+    "addr": "0xc47448",
+    "text": "Invalid ItemSlot Count : CharIdx(%d), NeedCount(%d), ReqCount(%d)"
+  },
+  {
+    "addr": "0xc47510",
+    "text": "duplicate Item Slot. CharIndex(%d)"
+  },
+  {
+    "addr": "0xc48d60",
+    "text": "OnC2SItemDisintegrate"
+  },
+  {
+    "addr": "0xc48e50",
+    "text": "Proc/ItemExtraction.cpp"
+  },
+  {
+    "addr": "0xc48f20",
+    "text": "group.Insert(itemKind, itemOption, fromItemCount, tempRateValuePerConvert)"
+  },
+  {
+    "addr": "0xc48f70",
+    "text": "group.Insert(itemKind, itemOption, itemCount, rateValue)"
+  },
+  {
+    "addr": "0xc48fd8",
+    "text": "ITEMUNIT::IsValidItem(itemIdx, false)"
+  },
+  {
+    "addr": "0xc49138",
+    "text": "iter->second <= TEMP_INVENTORY_SLOT_NUM"
+  },
+  {
+    "addr": "0xc49190",
+    "text": "Can't Extract Period Item : CharIdx(%d), ItemKind(%q), ItemOpt(%q), ItemPeriod(%d)"
+  },
+  {
+    "addr": "0xc491e8",
+    "text": "Can't Extract : CharIdx(%d), ItemKind(%q), ItemOpt(%q)"
+  },
+  {
+    "addr": "0xc49220",
+    "text": "Temp Inven Overflow : CharIdx(%d), ItemKind(%q), ItemOpt(%q)"
+  },
+  {
+    "addr": "0xc492e0",
+    "text": "23ACE_Unmanaged_SingletonIN5Items10Extraction7ManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xc49340",
+    "text": "13ACE_SingletonIN5Items10Extraction7ManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xc4bf20",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xc4c060",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xc4c420",
+    "text": "T& boost::array<T, N>::operator[](boost::array<T, N>::size_type) [with T = Items::Extension::ShapeChange::DurationData; long unsigned int N = 5; boost::array<T, N>::reference = Items::Extension::ShapeChange::DurationData&; boost::array<T, N>::size_type = long unsigned int]"
+  },
+  {
+    "addr": "0xc4c610",
+    "text": "ItemShapeChangeUnPack"
+  },
+  {
+    "addr": "0xc4c630",
+    "text": "ItemShapeChangeUnPack"
+  },
+  {
+    "addr": "0xc4c650",
+    "text": "OnCSCItemShapeChange"
+  },
+  {
+    "addr": "0xc4c670",
+    "text": "SendItemShapeChange"
+  },
+  {
+    "addr": "0xc4c690",
+    "text": "OnCSCItemShapeRestoration"
+  },
+  {
+    "addr": "0xc4c6b0",
+    "text": "SendItemShapeRestoration"
+  },
+  {
+    "addr": "0xc4c6d0",
+    "text": "OnCSCItemShapeExpiration"
+  },
+  {
+    "addr": "0xc4c6f0",
+    "text": "SendItemShapeExpiration"
+  },
+  {
+    "addr": "0xc4c722",
+    "text": "Proc/ItemShapeChange.cpp"
+  },
+  {
+    "addr": "0xc4c73b",
+    "text": "OriginalItemIndex"
+  },
+  {
+    "addr": "0xc4c74d",
+    "text": "OriginalItemGroup"
+  },
+  {
+    "addr": "0xc4c75f",
+    "text": "ShapeMaterialItemIndex"
+  },
+  {
+    "addr": "0xc4c808",
+    "text": "IsShapeChangableType(original) && \"OriginalItemIndex is not changable type\""
+  },
+  {
+    "addr": "0xc4c858",
+    "text": "ITEMUNIT::IsValidItem(original, true) && \"OriginalItemIndex is not index(maybe kind)\""
+  },
+  {
+    "addr": "0xc4c8b0",
+    "text": "ret.second && \"OriginalItemIndex duplication key\""
+  },
+  {
+    "addr": "0xc4c910",
+    "text": "ITEMUNIT::IsValidItem(shapeMeterial, true) && \"ShapeMaterialItemIndex is not index(maybe kind)\""
+  },
+  {
+    "addr": "0xc4c9c0",
+    "text": "CashItem::g_pItemDurationManager->CheckDurationData(duration)"
+  },
+  {
+    "addr": "0xc4ca00",
+    "text": "ret.second && \"ShapeMaterialItemIndex duplication key\""
+  },
+  {
+    "addr": "0xc4cb10",
+    "text": "no changable type : CharIdx(%d), SlotIdx(%d), ItemIdx(%d)"
+  },
+  {
+    "addr": "0xc4cb50",
+    "text": "invalid shape itemKind : CharIdx(%d), SlotIdx(%d), ItemIdx(%d), ShapeItmeKind(%d)"
+  },
+  {
+    "addr": "0xc4cba8",
+    "text": "no change data : CharIdx(%d), SlotIdx(%d), ItemIdx(%d), ShapeItmeKind(%d)"
+  },
+  {
+    "addr": "0xc4cbf8",
+    "text": "fail to extend : CharIdx(%d), SlotIdx(%d), ItemIdx(%d), ShapeItmeKind(%d)"
+  },
+  {
+    "addr": "0xc4cc48",
+    "text": "already changed : CharIdx(%d), SlotIdx(%d), ItemIdx(%d), ShapeItmeKind(%d:%d)"
+  },
+  {
+    "addr": "0xc4cd00",
+    "text": "23ACE_Unmanaged_SingletonIN5Items9Extension11ShapeChangeE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xc4cd80",
+    "text": "13ACE_SingletonIN5Items9Extension11ShapeChangeE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xc4e417",
+    "text": "Proc/Item/BlessingBead.cpp"
+  },
+  {
+    "addr": "0xc4e439",
+    "text": "boxDrop"
+  },
+  {
+    "addr": "0xc4e828",
+    "text": "Proc/Item/../../Game/../../Share/../NetLib/Typedef.h"
+  },
+  {
+    "addr": "0xc4fe30",
+    "text": "Proc/Item/../../../NetLib/Typedef.h"
+  },
+  {
+    "addr": "0xc4fe54",
+    "text": "Proc/Item/ItemAvatar.cpp"
+  },
+  {
+    "addr": "0xc4fea8",
+    "text": "Invalid inventory slot : characterIdx(%d),  slotIdx(%d)"
+  },
+  {
+    "addr": "0xc4ff60",
+    "text": "Invalid Dummy Costume Information : characterIdx(%d), dummyCostumeSerial(%q)"
+  },
+  {
+    "addr": "0xc50020",
+    "text": "Invalid inventory safety kit slot : characterIdx(%d),  kitSlotIdx(%d)"
+  },
+  {
+    "addr": "0xc50068",
+    "text": "Invalid inventory costume slot : characterIdx(%d),  costumeSlotIdx(%d)"
+  },
+  {
+    "addr": "0xc500f0",
+    "text": "IsPeriodItem : CharIndex(%d), ItemKind(%q), InvenSlot(%d)"
+  },
+  {
+    "addr": "0xc50280",
+    "text": "Proc/Item/../../ContextEx.h"
+  },
+  {
+    "addr": "0xc55980",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xc55ac0",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xc55fb0",
+    "text": "OnCSCRepairBreakItem"
+  },
+  {
+    "addr": "0xc5601f",
+    "text": "Item_Type"
+  },
+  {
+    "addr": "0xc56178",
+    "text": "(itemLimitEnchantType.second >= MIN_EQUIP_GRADE) && (itemLimitEnchantType.second <= MAX_EQUIP_GRADE)"
+  },
+  {
+    "addr": "0xc56380",
+    "text": "Invalid Enchant Result(%d). CharIdx:%d, ItemKind:%q Option:%q"
+  },
+  {
+    "addr": "0xc563c0",
+    "text": "Repair Core Error. Result(%d), CharIdx(%d), TargetItemKind(%q), Option(%q), CoreItemKind(%q)"
+  },
+  {
+    "addr": "0xc5a5b0",
+    "text": "OnCSCMailGetReceviedDetail"
+  },
+  {
+    "addr": "0xc5a5e0",
+    "text": "OnIPCMailGetReceviedDetail"
+  },
+  {
+    "addr": "0xc5a600",
+    "text": "OnCSCMailReadRecevied"
+  },
+  {
+    "addr": "0xc5a630",
+    "text": "OnCSCMailGetSentDetail"
+  },
+  {
+    "addr": "0xc5a660",
+    "text": "OnIPCMailGetSentDetail"
+  },
+  {
+    "addr": "0xc5a680",
+    "text": "OnCSCMailReceiveAlz"
+  },
+  {
+    "addr": "0xc5a6b0",
+    "text": "SendMailReceivedAlzRollback"
+  },
+  {
+    "addr": "0xc5a6e0",
+    "text": "OnIPCMailReceiveAlz"
+  },
+  {
+    "addr": "0xc5a700",
+    "text": "OnITCMailReceiveAlz"
+  },
+  {
+    "addr": "0xc5a7f0",
+    "text": "OnITCMailReceiveAlzProxy"
+  },
+  {
+    "addr": "0xc5a810",
+    "text": "OnCSCMailReceiveItem"
+  },
+  {
+    "addr": "0xc5a840",
+    "text": "SendMailReceivedItemRollback"
+  },
+  {
+    "addr": "0xc5a870",
+    "text": "OnIPCMailReceiveItem"
+  },
+  {
+    "addr": "0xc5a890",
+    "text": "OnITCMailReceiveItem"
+  },
+  {
+    "addr": "0xc5a8b0",
+    "text": "OnITCMailReceiveItemProxy"
+  },
+  {
+    "addr": "0xc5a8d0",
+    "text": "ItemErrorLog"
+  },
+  {
+    "addr": "0xc5a8e0",
+    "text": "OnCSCMailSend"
+  },
+  {
+    "addr": "0xc5a900",
+    "text": "SendMailSendRollback"
+  },
+  {
+    "addr": "0xc5a938",
+    "text": "OnIPCMailSend"
+  },
+  {
+    "addr": "0xc5a948",
+    "text": "OnITCMailSend"
+  },
+  {
+    "addr": "0xc5a960",
+    "text": "OnITCMailSendProxy"
+  },
+  {
+    "addr": "0xc5a980",
+    "text": "OnCSCMailReturn"
+  },
+  {
+    "addr": "0xc5a9a0",
+    "text": "OnIPCMailReturn"
+  },
+  {
+    "addr": "0xc5a9b0",
+    "text": "OnITCMailReturn"
+  },
+  {
+    "addr": "0xc5a9c0",
+    "text": "OnCSCMailDeleteReceived"
+  },
+  {
+    "addr": "0xc5a9f0",
+    "text": "OnIPCMailDeleteReceived"
+  },
+  {
+    "addr": "0xc5aa10",
+    "text": "OnCSCMailDeleteSent"
+  },
+  {
+    "addr": "0xc5aa40",
+    "text": "OnIPCMailDeleteSent"
+  },
+  {
+    "addr": "0xc5aa60",
+    "text": "OnCSCMailReceiverFind"
+  },
+  {
+    "addr": "0xc5aa90",
+    "text": "OnIPCMailReceiverFind"
+  },
+  {
+    "addr": "0xc5aab0",
+    "text": "OnITCMailReceiverFind"
+  },
+  {
+    "addr": "0xc5aad0",
+    "text": "OnCSCMailReport"
+  },
+  {
+    "addr": "0xc5aaf0",
+    "text": "OnIPCMailReport"
+  },
+  {
+    "addr": "0xc5ab00",
+    "text": "OnCSCMailGetReceivedPetInfo"
+  },
+  {
+    "addr": "0xc5ab30",
+    "text": "OnIPCMailGetReceivedPetInfo"
+  },
+  {
+    "addr": "0xc5ab50",
+    "text": "OnCSCMailGetSentPetInfo"
+  },
+  {
+    "addr": "0xc5ab80",
+    "text": "OnIPCMailGetSentPetInfo"
+  },
+  {
+    "addr": "0xc5aba0",
+    "text": "OnIPCMailNewReceived"
+  },
+  {
+    "addr": "0xc5acc0",
+    "text": "Proc/MailSystem.cpp"
+  },
+  {
+    "addr": "0xc5acd4",
+    "text": "CharIdx(%d), MailID(%d)"
+  },
+  {
+    "addr": "0xc5acf0",
+    "text": "Invalid DurationIdx : CharIdx(%d), MailID(%d), DurationIdx(%d)"
+  },
+  {
+    "addr": "0xc5ad30",
+    "text": "Mail send fail. (CharIdx: %d, result: %d)"
+  },
+  {
+    "addr": "0xc5ad60",
+    "text": "CharIdx(%d), MailID(%d), Alz(%d)"
+  },
+  {
+    "addr": "0xc5ad88",
+    "text": "CharIdx(%d), MailID(%d), KindIdx(%q), Option(%q), Serial(%q), DurationIdx(%d)"
+  },
+  {
+    "addr": "0xc5add8",
+    "text": "SenderCharIdx(%d), SentMailID(%d), ReceiverCharIdx(%d), ReceivedMailID(%d)"
+  },
+  {
+    "addr": "0xc5ae60",
+    "text": "33IPS_MAIL_CHALLENGE_DUNGEON_REWARD"
+  },
+  {
+    "addr": "0xc5aea0",
+    "text": "32IPS_MAIL_GUILD_DUNGEON_BOSS_KILL"
+  },
+  {
+    "addr": "0xc5aee0",
+    "text": "29IPS_MAIL_SEND_SHUTDOWN_REWARD"
+  },
+  {
+    "addr": "0xc5af00",
+    "text": "31IPS_MAIL_SEND_INSTANTWAR_REWARD"
+  },
+  {
+    "addr": "0xc5af30",
+    "text": "21IPS_MAIL_NEW_RECEIVED"
+  },
+  {
+    "addr": "0xc5af60",
+    "text": "N8SpamMail20SpamMailCheckManagerE"
+  },
+  {
+    "addr": "0xc5afa0",
+    "text": "13ACE_SingletonIN8SpamMail20SpamMailCheckManagerE14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xc63d50",
+    "text": "Between<int>(data.multiDropType, ServerMobType::ItemDrop::Single, ServerMobType::ItemDrop::Multiple)"
+  },
+  {
+    "addr": "0xc6864a",
+    "text": "itemidx"
+  },
+  {
+    "addr": "0xc68858",
+    "text": "ITEMUNIT::IsValidItem(restoreItemIndex, true)"
+  },
+  {
+    "addr": "0xc68a58",
+    "text": "ITEMUNIT::IsValidItem(resetBonusItem.iKindIdx, false)"
+  },
+  {
+    "addr": "0xc68a90",
+    "text": "itemData->GetItemType() == IDT_MYNR"
+  },
+  {
+    "addr": "0xc68e60",
+    "text": "Invalid Item Slot (%d). CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc68e90",
+    "text": "Invalid Item Type. CharacterIdx(%d), Slot(%d), ItemIndex(%d)"
+  },
+  {
+    "addr": "0xc68ed0",
+    "text": "Invalid material Item Index. ItemIndex (%d) Inventory Slot Index (%d) Slot Item Index (%d). CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc68f40",
+    "text": "Invalid Item Count Item Slot Size (%d) pRecvPacket slotCount (%d). CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc68f98",
+    "text": "Not Enough Item Need Item Count (%d) Inventory Item Count (%d) CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xc6bce0",
+    "text": "OnCSCNPCShopPaymentItemList"
+  },
+  {
+    "addr": "0xc6bd20",
+    "text": "OnCSCCashServicePaymentItemList"
+  },
+  {
+    "addr": "0xc6bd40",
+    "text": "OnCSCCashServiceItemPool"
+  },
+  {
+    "addr": "0xc6bda0",
+    "text": "OnCSCCashServicePackageItem"
+  },
+  {
+    "addr": "0xc6bdc0",
+    "text": "OnCSCCashServicePeriodItem"
+  },
+  {
+    "addr": "0xc6be40",
+    "text": "OnCSCCashServiceEventSaleItem"
+  },
+  {
+    "addr": "0xc6bf60",
+    "text": "OnCSCItemBuyings"
+  },
+  {
+    "addr": "0xc6bf80",
+    "text": "OnIPCItemBuyingsGuildShop"
+  },
+  {
+    "addr": "0xc6bfa0",
+    "text": "OnCSCItemBuyingsCashService"
+  },
+  {
+    "addr": "0xc6bfc0",
+    "text": "SendBuyingsRollback"
+  },
+  {
+    "addr": "0xc6c000",
+    "text": "OnIPCItemBuyingsCashServiceResult"
+  },
+  {
+    "addr": "0xc6c030",
+    "text": "OnItemBuyingsBody"
+  },
+  {
+    "addr": "0xc6c060",
+    "text": "OnITCItemBuyingsCashServiceResult"
+  },
+  {
+    "addr": "0xc6c0a0",
+    "text": "OnIPCItemBuyingsMobilePlatformResult"
+  },
+  {
+    "addr": "0xc6c0d0",
+    "text": "OnIPCItemBuyingsGamepotResult"
+  },
+  {
+    "addr": "0xc6c0f0",
+    "text": "OnCSCItemSelling"
+  },
+  {
+    "addr": "0xc6c108",
+    "text": "ItemErrorLog"
+  },
+  {
+    "addr": "0xc6c1f0",
+    "text": "OnCSCRequestSoldItemList"
+  },
+  {
+    "addr": "0xc6c210",
+    "text": "OnCSCRestoreSoldItem"
+  },
+  {
+    "addr": "0xc6c230",
+    "text": "OnCSCRequestSoldItemDelete"
+  },
+  {
+    "addr": "0xc6c2a0",
+    "text": "Invalid SaleItem. charidx(%d), npcIdx(%d), tabID(%d), slotIdx(%d)"
+  },
+  {
+    "addr": "0xc6c2e8",
+    "text": "Invalid SaleItem. charidx(%d), poolID(%d), tabID(%d), slotIdx(%d), eventSaleID(%d)"
+  },
+  {
+    "addr": "0xc6c340",
+    "text": "Invalid TokenItem : charIndex(%d)"
+  },
+  {
+    "addr": "0xc6c368",
+    "text": "characterIdx(%d), result(%d), cashLogNo(%q), poolID(%d), tabID(%d), slotIdx(%d)kindIdx(%q), itemOpt(%q), DurationIdx(%d)"
+  },
+  {
+    "addr": "0xc6c3e8",
+    "text": "Invalid SaleItem. charidx(%d), poolID(%d), tabID(%d), slotIdx(%d)"
+  },
+  {
+    "addr": "0xc6c4c0",
+    "text": "[PackageItem][Reward] Fail(%d). charIndex(%d), packageItemID(%d)"
+  },
+  {
+    "addr": "0xc6c508",
+    "text": "Invalid tradeCount : charIndex(%d), tradeCount(%d)"
+  },
+  {
+    "addr": "0xc6c620",
+    "text": " RestoreSoldItem : CIDX(%d), iSlotIdx(%d), pInventorySlot->bIsUsed(%d), iKindIdx(%q), iOpt(%q), pkKindIdx(%q)"
+  },
+  {
+    "addr": "0xc6c710",
+    "text": "26IPS_ITEMBUYINGS_GUILD_SHOP"
+  },
+  {
+    "addr": "0xc6f800",
+    "text": "DoInventoryPacking"
+  },
+  {
+    "addr": "0xc6f820",
+    "text": "DoBikeInventoryPacking"
+  },
+  {
+    "addr": "0xc6f840",
+    "text": "DoSoldItemPacking"
+  },
+  {
+    "addr": "0xc6f870",
+    "text": "DoWareHousePacking"
+  },
+  {
+    "addr": "0xc6fc00",
+    "text": "InstanceItem in equipment: itemkind : %q, opt : %q, serials : %q"
+  },
+  {
+    "addr": "0xc6fc88",
+    "text": "InstanceItem in equipment: itemkind : %q, opt : %q, serials : %d"
+  },
+  {
+    "addr": "0xc6fcd0",
+    "text": "InventoryNode : Not Used Slot(%d, %d, %q, %q, %q, %d)"
+  },
+  {
+    "addr": "0xc6fd08",
+    "text": "BikeInventoryNode : Not Used Slot(%d, %d, %q, %q, %q, %d)"
+  },
+  {
+    "addr": "0xc6fd48",
+    "text": "SoldItemNode : Not Used Slot(%d, %d, %q, %q, %q, %d)"
+  },
+  {
+    "addr": "0xc6fdd0",
+    "text": "WareHouseNode : Not Used Slot(%d, %d, %q, %q, %q, %d)"
+  },
+  {
+    "addr": "0xc6fec0",
+    "text": "InstanceItem in inventory: itemkind : %q, opt : %q, serials : %q"
+  },
+  {
+    "addr": "0xc6ff30",
+    "text": "[SoldItem] Invalid SoldItem ItemKind. SlotIdx(%d), ItemKind(%q)"
+  },
+  {
+    "addr": "0xc6ff70",
+    "text": "[SoldItem] Invalid sUserData.soldItemSlot is Used.SlotIdx(%d), ItemKind(%q), ItemOption(%q), ItemSerial(%q)"
+  },
+  {
+    "addr": "0xc6ffe0",
+    "text": "[CHANGE ITEM] InstanceItem in Sold Deteled : itemkind : %q, opt : %q, serials : %q"
+  },
+  {
+    "addr": "0xc70038",
+    "text": "IsExistBBeadCustom : itemKind(%q)"
+  },
+  {
+    "addr": "0xc70060",
+    "text": "CanSetBBeadItem : itemKind(%q)"
+  },
+  {
+    "addr": "0xc70080",
+    "text": "Convert BBeadItem -> Custom : itemKind(%q), code(%d)"
+  },
+  {
+    "addr": "0xc700b8",
+    "text": "InstanceItem in bike inventory: itemkind : %q, opt : %q, serials : %q"
+  },
+  {
+    "addr": "0xc72d95",
+    "text": "Proc/PartyLooting.cpp"
+  },
+  {
+    "addr": "0xc72db0",
+    "text": "looter(%d), itemIndex(%d) isn't for grouplooting item"
+  },
+  {
+    "addr": "0xc72e18",
+    "text": "[PartyLooting] AddLoser : PartyIndex(%d), CharIndex(%d)"
+  },
+  {
+    "addr": "0xc72e50",
+    "text": "[PartyLooting] EraseLoser : PartyIndex(%d), CharIndex(%d), DistributedAlz(%q), MemberInvenAlz(%q)"
+  },
+  {
+    "addr": "0xc74580",
+    "text": "GetExtraDropRateByPartyMemCnt"
+  },
+  {
+    "addr": "0xc75fb0",
+    "text": "OnCSCPartyLootingChange"
+  },
+  {
+    "addr": "0xc75fd0",
+    "text": "OnIPCPartyLootingChangeAck"
+  },
+  {
+    "addr": "0xc75ff0",
+    "text": "OnITCPartyLootingChangeAck"
+  },
+  {
+    "addr": "0xc76010",
+    "text": "OnIPCPartyLootingChange"
+  },
+  {
+    "addr": "0xc77b20",
+    "text": "OnCSCPartyQuestItemLooting"
+  },
+  {
+    "addr": "0xc77d08",
+    "text": "QuestException(%d) : CharIdx(%d), ItemKindIdx(%q), ItemOpt(%q)"
+  },
+  {
+    "addr": "0xc79598",
+    "text": "ContentsControl(PersonalMission::Item). (convertItemKind == 0), itemKind(%q). "
+  },
+  {
+    "addr": "0xc798f0",
+    "text": "PersonalMission Request reward. Invalid RewarItem pool Index. CharIdx(%d)"
+  },
+  {
+    "addr": "0xc7f417",
+    "text": "CSC_DESTROYCASHITEM"
+  },
+  {
+    "addr": "0xc7f4b7",
+    "text": "CSC_QUERYCASHITEM"
+  },
+  {
+    "addr": "0xc7f4da",
+    "text": "CSC_CASH_INVENTORY_GET"
+  },
+  {
+    "addr": "0xc7f50b",
+    "text": "CSC_ITEM_ALL_MERGE"
+  },
+  {
+    "addr": "0xc7f597",
+    "text": "REQ_TRADEREQUST"
+  },
+  {
+    "addr": "0xc7f5a7",
+    "text": "CSC_TRADEOPNEVT"
+  },
+  {
+    "addr": "0xc7f5b7",
+    "text": "CSC_ITEMEQUIPS0"
+  },
+  {
+    "addr": "0xc7f5c7",
+    "text": "CSC_ITEMXEQUIPS"
+  },
+  {
+    "addr": "0xc7f5d7",
+    "text": "CSC_ITEMUNEQUIP"
+  },
+  {
+    "addr": "0xc7f5e7",
+    "text": "CSC_ITEMLOOTING"
+  },
+  {
+    "addr": "0xc7f5f7",
+    "text": "CSC_ITEMLOOTIN2"
+  },
+  {
+    "addr": "0xc7f607",
+    "text": "CSC_ITEMLOOTIN3"
+  },
+  {
+    "addr": "0xc7f617",
+    "text": "CSC_ITEMLOOTIN4"
+  },
+  {
+    "addr": "0xc7f627",
+    "text": "CSC_ITEMDROPING"
+  },
+  {
+    "addr": "0xc7f637",
+    "text": "CSC_ITEMHOLDING"
+  },
+  {
+    "addr": "0xc7f647",
+    "text": "CSC_ITEMPUTTING"
+  },
+  {
+    "addr": "0xc7f657",
+    "text": "CSC_ITEMXCHANGE"
+  },
+  {
+    "addr": "0xc7f667",
+    "text": "CSC_ITEMMERGING"
+  },
+  {
+    "addr": "0xc7f677",
+    "text": "CSC_ITEMUSING00"
+  },
+  {
+    "addr": "0xc7f687",
+    "text": "CSC_ITEMSELLING"
+  },
+  {
+    "addr": "0xc7f697",
+    "text": "CSC_ITEMBUYINGS"
+  },
+  {
+    "addr": "0xc7f87a",
+    "text": "CSC_TRADEADDITM"
+  },
+  {
+    "addr": "0xc7f88a",
+    "text": "CSC_TRADERMVITM"
+  },
+  {
+    "addr": "0xc7f89a",
+    "text": "CSC_TRADEADDALZ"
+  },
+  {
+    "addr": "0xc7f8aa",
+    "text": "CSC_TRADECLSEVT"
+  },
+  {
+    "addr": "0xc7f8ba",
+    "text": "REQ_TRADEREQLST"
+  },
+  {
+    "addr": "0xc7f98d",
+    "text": "CSC_ITEMDROPUSR"
+  },
+  {
+    "addr": "0xc7f99d",
+    "text": "CSC_ACSYITEMXEQUIT"
+  },
+  {
+    "addr": "0xc7f9b0",
+    "text": "CSC_MERGE_ITEMEFFECT"
+  },
+  {
+    "addr": "0xc7f9c5",
+    "text": "IPC_ITEMBUYINGS_GUILD_SHOP"
+  },
+  {
+    "addr": "0xc7f9e0",
+    "text": "CSC_ITEMBUYINGS_CASH_SERVICE"
+  },
+  {
+    "addr": "0xc7f9fd",
+    "text": "ITC_ITEMBUYINGS_CASH_SERVICE"
+  },
+  {
+    "addr": "0xc7fa1a",
+    "text": "IPC_ITEMBUYINGS_CASH_SERVICE"
+  },
+  {
+    "addr": "0xc7fa37",
+    "text": "IPC_ITEMBUYINGS_GAMEPOT"
+  },
+  {
+    "addr": "0xc7fb0e",
+    "text": "CSC_CASH_SERVICE_PACKAGE_ITEM"
+  },
+  {
+    "addr": "0xc7fb2c",
+    "text": "CSC_CASH_SERVICE_PERIOD_ITEM"
+  },
+  {
+    "addr": "0xc7fb98",
+    "text": "CSC_RESTORESOLDITEM"
+  },
+  {
+    "addr": "0xc7fbac",
+    "text": "CSC_SOLDITEMLIST"
+  },
+  {
+    "addr": "0xc7fbbd",
+    "text": "CSC_DELETESOLDITEM"
+  },
+  {
+    "addr": "0xc7fd42",
+    "text": "CSC_ITEMBUFFREMOVEBLESSSELF"
+  },
+  {
+    "addr": "0xc800af",
+    "text": "CSC_PARTY_LOOTING_TYPE"
+  },
+  {
+    "addr": "0xc800c6",
+    "text": "IPC_PARTY_LOOTINGCHANGE_ACK"
+  },
+  {
+    "addr": "0xc800e2",
+    "text": "ITC_PARTY_LOOTINGCHANGE_ACK"
+  },
+  {
+    "addr": "0xc800fe",
+    "text": "IPC_PARTY_LOOTINGCHANGE"
+  },
+  {
+    "addr": "0xc80343",
+    "text": "IPC_OATHITEM_INFO"
+  },
+  {
+    "addr": "0xc80355",
+    "text": "ITC_OATHITEM_INFO"
+  },
+  {
+    "addr": "0xc806dd",
+    "text": "CSC_PSHOPBUY"
+  },
+  {
+    "addr": "0xc806ea",
+    "text": "CSC_PSHOPBUY: OnCSCPShopBuy"
+  },
+  {
+    "addr": "0xc80706",
+    "text": "CSC_PSHOPSELL"
+  },
+  {
+    "addr": "0xc80714",
+    "text": "CSC_PSHOPSELL: OnCSCPShopSell"
+  },
+  {
+    "addr": "0xc80785",
+    "text": "CSC_PARTYQUESTITEMLOOTING"
+  },
+  {
+    "addr": "0xc8086f",
+    "text": "CSC_ITEMDISINTEGRATE"
+  },
+  {
+    "addr": "0xc8089f",
+    "text": "IPC_CASH_INVENTORY_GET"
+  },
+  {
+    "addr": "0xc808e4",
+    "text": "CSC_USECASHITEM"
+  },
+  {
+    "addr": "0xc808f4",
+    "text": "ITC_RESULTUSEITEM"
+  },
+  {
+    "addr": "0xc80a96",
+    "text": "CSC_IWAR_MAKEFORCETOWERBYITEM"
+  },
+  {
+    "addr": "0xc80b65",
+    "text": "IPC_ASHOP_SELLITEM"
+  },
+  {
+    "addr": "0xc80b78",
+    "text": "IPC_ASHOP_BUYITEM"
+  },
+  {
+    "addr": "0xc80b8a",
+    "text": "IPC_ASHOP_CANCELSELL"
+  },
+  {
+    "addr": "0xc80bf8",
+    "text": "ITC_ASHOP_SELLITEM"
+  },
+  {
+    "addr": "0xc80c0b",
+    "text": "ITC_ASHOP_BUYITEM"
+  },
+  {
+    "addr": "0xc80c1d",
+    "text": "ITC_ASHOP_CANCELSELL"
+  },
+  {
+    "addr": "0xc80c5f",
+    "text": "CSC_ASHOP_BUYITEM"
+  },
+  {
+    "addr": "0xc80c71",
+    "text": "CSC_ASHOP_SELLITEM"
+  },
+  {
+    "addr": "0xc80c84",
+    "text": "CSC_ASHOP_CANCELSELL"
+  },
+  {
+    "addr": "0xc80cc6",
+    "text": "IPC_PT_ASHOP_SELLITEM"
+  },
+  {
+    "addr": "0xc80cdc",
+    "text": "IPC_PT_ASHOP_BUYITEM"
+  },
+  {
+    "addr": "0xc80cf1",
+    "text": "IPC_PT_ASHOP_REJECTBUY"
+  },
+  {
+    "addr": "0xc80d08",
+    "text": "IPC_PT_ASHOP_CANCELSELL"
+  },
+  {
+    "addr": "0xc80d3e",
+    "text": "ITC_PT_ASHOP_SELLITEM"
+  },
+  {
+    "addr": "0xc80d54",
+    "text": "ITC_PT_ASHOP_BUYITEM"
+  },
+  {
+    "addr": "0xc80d69",
+    "text": "ITC_PT_ASHOP_REJECTBUY"
+  },
+  {
+    "addr": "0xc80d80",
+    "text": "ITC_PT_ASHOP_CANCELSELL"
+  },
+  {
+    "addr": "0xc80db6",
+    "text": "CSC_PT_ASHOP_BUYITEM"
+  },
+  {
+    "addr": "0xc80dcb",
+    "text": "CSC_PT_ASHOP_SELLITEM"
+  },
+  {
+    "addr": "0xc80de1",
+    "text": "CSC_PT_ASHOP_REJECTBUY"
+  },
+  {
+    "addr": "0xc80df8",
+    "text": "CSC_PT_ASHOP_CANCELSELL"
+  },
+  {
+    "addr": "0xc81044",
+    "text": "CSC_EMS_EVENT_DIALOG_OPEN"
+  },
+  {
+    "addr": "0xc8136c",
+    "text": "CSC_GUILDEX_ITEM_PROCESS"
+  },
+  {
+    "addr": "0xc81385",
+    "text": "IPC_GUILDEX_ITEM_PROCESS"
+  },
+  {
+    "addr": "0xc813b6",
+    "text": "ITC_GUILDEX_ITEM_PROCESS"
+  },
+  {
+    "addr": "0xc813f9",
+    "text": "CSC_BUY_SKILL_BOOK"
+  },
+  {
+    "addr": "0xc81446",
+    "text": "CSC_PARTY_LOOTING_DICE_ACTION"
+  },
+  {
+    "addr": "0xc814c0",
+    "text": "CSC_PREMIUMITEM_USING"
+  },
+  {
+    "addr": "0xc814d6",
+    "text": "IPC_PREMIUMITEM_USING"
+  },
+  {
+    "addr": "0xc814ec",
+    "text": "ITC_PREMIUMITEM_USING"
+  },
+  {
+    "addr": "0xc81528",
+    "text": "CSC_DELAYED_ITEM_USING_ACCEPT"
+  },
+  {
+    "addr": "0xc81546",
+    "text": "CSC_DELAYED_ITEM_USING_DENY"
+  },
+  {
+    "addr": "0xc81562",
+    "text": "CSC_DELAYED_ITEM_USING_CANCEL"
+  },
+  {
+    "addr": "0xc81580",
+    "text": "IPC_CABAL_GIFT_ITEM"
+  },
+  {
+    "addr": "0xc81594",
+    "text": "ITC_CABAL_GIFT_ITEM"
+  },
+  {
+    "addr": "0xc81652",
+    "text": "CSC_MAIL_GET_RECEIVED_DETAIL"
+  },
+  {
+    "addr": "0xc8166f",
+    "text": "IPC_MAIL_GET_RECEIVED_DETAIL"
+  },
+  {
+    "addr": "0xc8168c",
+    "text": "CSC_MAIL_READ_RECEIVED"
+  },
+  {
+    "addr": "0xc816a3",
+    "text": "CSC_MAIL_GET_SENT_DETAIL"
+  },
+  {
+    "addr": "0xc816bc",
+    "text": "IPC_MAIL_GET_SENT_DETAIL"
+  },
+  {
+    "addr": "0xc816d5",
+    "text": "CSC_MAIL_RECEIVE_ALZ"
+  },
+  {
+    "addr": "0xc816ea",
+    "text": "IPC_MAIL_RECEIVE_ALZ"
+  },
+  {
+    "addr": "0xc816ff",
+    "text": "ITC_MAIL_RECEIVE_ALZ"
+  },
+  {
+    "addr": "0xc81714",
+    "text": "CSC_MAIL_RECEIVE_ITEM"
+  },
+  {
+    "addr": "0xc8172a",
+    "text": "IPC_MAIL_RECEIVE_ITEM"
+  },
+  {
+    "addr": "0xc81740",
+    "text": "ITC_MAIL_RECEIVE_ITEM"
+  },
+  {
+    "addr": "0xc81756",
+    "text": "CSC_MAIL_SEND"
+  },
+  {
+    "addr": "0xc81764",
+    "text": "CSC_MAIL_SEND: OnCSCMailSend"
+  },
+  {
+    "addr": "0xc81781",
+    "text": "IPC_MAIL_SEND"
+  },
+  {
+    "addr": "0xc8178f",
+    "text": "IPC_MAIL_SEND: OnIPCMailSend"
+  },
+  {
+    "addr": "0xc817ac",
+    "text": "ITC_MAIL_SEND"
+  },
+  {
+    "addr": "0xc817ba",
+    "text": "CSC_MAIL_RETURN"
+  },
+  {
+    "addr": "0xc817ca",
+    "text": "IPC_MAIL_RETURN"
+  },
+  {
+    "addr": "0xc817da",
+    "text": "ITC_MAIL_RETURN"
+  },
+  {
+    "addr": "0xc817ea",
+    "text": "CSC_MAIL_DELETE_RECEIVED"
+  },
+  {
+    "addr": "0xc81803",
+    "text": "IPC_MAIL_DELETE_RECEIVED"
+  },
+  {
+    "addr": "0xc8181c",
+    "text": "CSC_MAIL_DELETE_SENT"
+  },
+  {
+    "addr": "0xc81831",
+    "text": "IPC_MAIL_DELETE_SENT"
+  },
+  {
+    "addr": "0xc81846",
+    "text": "CSC_MAIL_REPORT"
+  },
+  {
+    "addr": "0xc81856",
+    "text": "IPC_MAIL_REPORT"
+  },
+  {
+    "addr": "0xc81866",
+    "text": "CSC_MAIL_GET_SENT_PET_INFO"
+  },
+  {
+    "addr": "0xc81881",
+    "text": "IPC_MAIL_GET_SENT_PET_INFO"
+  },
+  {
+    "addr": "0xc8189c",
+    "text": "IPC_MAIL_NEW_RECEIVED"
+  },
+  {
+    "addr": "0xc818b2",
+    "text": "CSC_MAIL_RECEIVER_FIND"
+  },
+  {
+    "addr": "0xc818c9",
+    "text": "IPC_MAIL_RECEIVER_FIND"
+  },
+  {
+    "addr": "0xc818e0",
+    "text": "ITC_MAIL_RECEIVER_FIND"
+  },
+  {
+    "addr": "0xc818f7",
+    "text": "CSC_EVENT_INVENTORY_RECEIVE"
+  },
+  {
+    "addr": "0xc81913",
+    "text": "IPC_EVENT_INVENTORY_RECEIVE"
+  },
+  {
+    "addr": "0xc81af3",
+    "text": "CSC_STORAGE_EXCHANGE_DROP"
+  },
+  {
+    "addr": "0xc81b0d",
+    "text": "CSC_INVENTORY_ITEM_MULTI_MOVE"
+  },
+  {
+    "addr": "0xc81b2b",
+    "text": "CSC_WAREHOUSE_ITEM_MULTI_MOVE"
+  },
+  {
+    "addr": "0xc81b49",
+    "text": "CSC_ITEM_ATTACH"
+  },
+  {
+    "addr": "0xc81c09",
+    "text": "CSC_ITEM_SHAPE_CHANGE"
+  },
+  {
+    "addr": "0xc81c1f",
+    "text": "CSC_ITEM_SHAPE_RESTORATION"
+  },
+  {
+    "addr": "0xc81c3a",
+    "text": "CSC_ITEM_SHAPE_EXPIRATION"
+  },
+  {
+    "addr": "0xc81e8a",
+    "text": "CSC_MISSIONBATTLE_BUYING_BUFF"
+  },
+  {
+    "addr": "0xc82108",
+    "text": "CSC_ITEM_GROUP_SEPARATE"
+  },
+  {
+    "addr": "0xc82120",
+    "text": "CSC_WAREHOUSE_ITEM_ALL_MERGE"
+  },
+  {
+    "addr": "0xc8213d",
+    "text": "CSC_ITEM_DELETE"
+  },
+  {
+    "addr": "0xc8214d",
+    "text": "CSC_ITEM_DELETE: OnItemDelete"
+  },
+  {
+    "addr": "0xc82199",
+    "text": "CSC_SUBSCRIBE_ITEM_EXPIRATION"
+  },
+  {
+    "addr": "0xc82262",
+    "text": "IPC_LOG_GUILD_TOP_RANK_REWARD"
+  },
+  {
+    "addr": "0xc82309",
+    "text": "CSC_DIMENSION_INVENTORY_LIST"
+  },
+  {
+    "addr": "0xc82b48",
+    "text": "CSC_SPECAIL_GIFT_BOX_GET_ITEM"
+  },
+  {
+    "addr": "0xc82b66",
+    "text": "CSC_SPECIAL_INVENTORY_LIST"
+  },
+  {
+    "addr": "0xc82cdd",
+    "text": "CSC_ITEM_COLLECTION_REWARD"
+  },
+  {
+    "addr": "0xc82d95",
+    "text": "CSC_GACHA_SYSTEM_POOL_ITEM"
+  },
+  {
+    "addr": "0xc82dc6",
+    "text": "CSC_ITEM_COLLECTION_SEAL"
+  },
+  {
+    "addr": "0xc82e14",
+    "text": "CSC_SECRET_SHOP_ITEM_BUY"
+  },
+  {
+    "addr": "0xc82e9b",
+    "text": "IPC_SPAMMAIL_WORD_GET"
+  },
+  {
+    "addr": "0xc83360",
+    "text": "REQ_TRADEREQUST: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83388",
+    "text": "REQ_TRADEREQUST: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc833b0",
+    "text": "CSC_TRADEOPNEVT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc833d8",
+    "text": "CSC_TRADEOPNEVT: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83400",
+    "text": "CSC_ITEMEQUIPS0: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83428",
+    "text": "CSC_ITEMEQUIPS0: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83450",
+    "text": "CSC_ITEMXEQUIPS: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83478",
+    "text": "CSC_ITEMXEQUIPS: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc834a0",
+    "text": "CSC_ITEMUNEQUIP: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc834c8",
+    "text": "CSC_ITEMUNEQUIP: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc834f0",
+    "text": "CSC_ITEMLOOTING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83518",
+    "text": "CSC_ITEMLOOTING: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83540",
+    "text": "CSC_ITEMLOOTIN2: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83568",
+    "text": "CSC_ITEMLOOTIN2: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83590",
+    "text": "CSC_ITEMLOOTIN3: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc835b8",
+    "text": "CSC_ITEMLOOTIN3: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc835e0",
+    "text": "CSC_ITEMLOOTIN4: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83608",
+    "text": "CSC_ITEMLOOTIN4: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83630",
+    "text": "CSC_ITEMDROPING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83658",
+    "text": "CSC_ITEMDROPING: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83680",
+    "text": "CSC_ITEMHOLDING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc836a8",
+    "text": "CSC_ITEMHOLDING: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc836d0",
+    "text": "CSC_ITEMPUTTING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc836f8",
+    "text": "CSC_ITEMPUTTING: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83720",
+    "text": "CSC_ITEMXCHANGE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83748",
+    "text": "CSC_ITEMXCHANGE: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83770",
+    "text": "CSC_ITEMMERGING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83798",
+    "text": "CSC_ITEMMERGING: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc837c0",
+    "text": "CSC_ITEMUSING00: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc837e8",
+    "text": "CSC_ITEMUSING00: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83810",
+    "text": "CSC_ITEMSELLING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83838",
+    "text": "CSC_ITEMSELLING: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc83860",
+    "text": "CSC_ITEMBUYINGS: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc83888",
+    "text": "CSC_ITEMBUYINGS: PShopModeCheckFilter"
+  },
+  {
+    "addr": "0xc84838",
+    "text": "REQ_TRADEREQUST: OnREQTradeRequst"
+  },
+  {
+    "addr": "0xc84860",
+    "text": "CSC_TRADEOPNEVT: OnCSCTradeOpnEvt"
+  },
+  {
+    "addr": "0xc84888",
+    "text": "CSC_TRADEADDITM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc848b0",
+    "text": "CSC_TRADEADDITM: OnCSCTradeAddItm"
+  },
+  {
+    "addr": "0xc848d8",
+    "text": "CSC_TRADERMVITM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc84900",
+    "text": "CSC_TRADERMVITM: OnCSCTradeRmvItm"
+  },
+  {
+    "addr": "0xc84928",
+    "text": "CSC_TRADEADDALZ: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc84950",
+    "text": "CSC_TRADEADDALZ: OnCSCTradeAddAlz"
+  },
+  {
+    "addr": "0xc84978",
+    "text": "CSC_TRADECLSEVT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc849a0",
+    "text": "CSC_TRADECLSEVT: OnCSCTradeClsEvt"
+  },
+  {
+    "addr": "0xc849c8",
+    "text": "REQ_TRADEREQLST: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc849f0",
+    "text": "REQ_TRADEREQLST: OnREQTradeReqLst"
+  },
+  {
+    "addr": "0xc84f18",
+    "text": "CSC_ITEMLOOTING: OnCSCItemLooting"
+  },
+  {
+    "addr": "0xc84f40",
+    "text": "CSC_ITEMLOOTIN2: OnCSCItemLootin2"
+  },
+  {
+    "addr": "0xc84f90",
+    "text": "CSC_GROUP_LOOT: OnCSCGroupLooting"
+  },
+  {
+    "addr": "0xc84fe8",
+    "text": "CSC_PRIVATE_GROUP_LOOT: OnCSCPrivateLootingGroupInven"
+  },
+  {
+    "addr": "0xc85020",
+    "text": "CSC_ITEMDROPUSR: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85048",
+    "text": "CSC_ITEMDROPUSR: OnCSCItemDropUsr"
+  },
+  {
+    "addr": "0xc85070",
+    "text": "CSC_ACSYITEMXEQUIT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85098",
+    "text": "CSC_ACSYITEMXEQUIT: OnC2SAcsyItemXEquit"
+  },
+  {
+    "addr": "0xc850c0",
+    "text": "CSC_MERGE_ITEMEFFECT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc850f0",
+    "text": "CSC_MERGE_ITEMEFFECT: OnCSCMergeItemEffect"
+  },
+  {
+    "addr": "0xc85120",
+    "text": "CSC_ITEMUSING00: OnCSCItemUsing00"
+  },
+  {
+    "addr": "0xc85148",
+    "text": "CSC_ITEMSELLING: OnCSCItemSelling"
+  },
+  {
+    "addr": "0xc85170",
+    "text": "CSC_ITEMBUYINGS: OnCSCItemBuyings"
+  },
+  {
+    "addr": "0xc85198",
+    "text": "IPC_ITEMBUYINGS_GUILD_SHOP: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc851c8",
+    "text": "IPC_ITEMBUYINGS_GUILD_SHOP: OnIPCItemBuyingsGuildShop"
+  },
+  {
+    "addr": "0xc85200",
+    "text": "CSC_ITEMBUYINGS_CASH_SERVICE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85238",
+    "text": "CSC_ITEMBUYINGS_CASH_SERVICE: OnCSCItemBuyingsCashService"
+  },
+  {
+    "addr": "0xc85278",
+    "text": "ITC_ITEMBUYINGS_CASH_SERVICE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc852b0",
+    "text": "ITC_ITEMBUYINGS_CASH_SERVICE: OnITCItemBuyingsCashServiceResult"
+  },
+  {
+    "addr": "0xc852f0",
+    "text": "IPC_ITEMBUYINGS_CASH_SERVICE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85328",
+    "text": "IPC_ITEMBUYINGS_CASH_SERVICE: OnIPCItemBuyingsCashServiceResult"
+  },
+  {
+    "addr": "0xc85368",
+    "text": "IPC_ITEMBUYINGS_MOBILE_PLATFORM"
+  },
+  {
+    "addr": "0xc85388",
+    "text": "IPC_ITEMBUYINGS_MOBILE_PLATFORM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc853c0",
+    "text": "IPC_ITEMBUYINGS_MOBILE_PLATFORM: OnIPCItemBuyingsMobilePlatformResult"
+  },
+  {
+    "addr": "0xc85408",
+    "text": "IPC_ITEMBUYINGS_GAMEPOT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85438",
+    "text": "IPC_ITEMBUYINGS_GAMEPOT: OnIPCItemBuyingsGamepotResult"
+  },
+  {
+    "addr": "0xc85470",
+    "text": "IPC_CASH_SERVICE_PACKAGE_ITEM_REWARD"
+  },
+  {
+    "addr": "0xc85498",
+    "text": "IPC_CASH_SERVICE_PACKAGE_ITEM_REWARD: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc854d8",
+    "text": "IPC_CASH_SERVICE_PACKAGE_ITEM_REWARD: OnIPCCashServicePackageItemRewardResult"
+  },
+  {
+    "addr": "0xc85668",
+    "text": "CSC_NPC_SHOP_PAYMENT_ITEM_LIST"
+  },
+  {
+    "addr": "0xc85688",
+    "text": "CSC_NPC_SHOP_PAYMENT_ITEM_LIST: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc856c0",
+    "text": "CSC_NPC_SHOP_PAYMENT_ITEM_LIST: OnCSCNPCShopPaymentItemList"
+  },
+  {
+    "addr": "0xc857a0",
+    "text": "CSC_CASH_SERVICE_PAYMENT_ITEM_LIST"
+  },
+  {
+    "addr": "0xc857c8",
+    "text": "CSC_CASH_SERVICE_PAYMENT_ITEM_LIST: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85800",
+    "text": "CSC_CASH_SERVICE_PAYMENT_ITEM_LIST: OnCSCCashServicePaymentItemList"
+  },
+  {
+    "addr": "0xc85878",
+    "text": "CSC_CASH_SERVICE_POOL: OnCSCCashServiceItemPool"
+  },
+  {
+    "addr": "0xc85980",
+    "text": "CSC_CASH_SERVICE_PACKAGE_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc859b8",
+    "text": "CSC_CASH_SERVICE_PACKAGE_ITEM: OnCSCCashServicePackageItem"
+  },
+  {
+    "addr": "0xc859f8",
+    "text": "CSC_CASH_SERVICE_PERIOD_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85a30",
+    "text": "CSC_CASH_SERVICE_PERIOD_ITEM: OnCSCCashServicePeriodItem"
+  },
+  {
+    "addr": "0xc85bb0",
+    "text": "CSC_CASH_SERVICE_EVENT_SALE_ITEM"
+  },
+  {
+    "addr": "0xc85bd8",
+    "text": "CSC_CASH_SERVICE_EVENT_SALE_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85c10",
+    "text": "CSC_CASH_SERVICE_EVENT_SALE_ITEM: OnCSCCashServiceEventSaleItem"
+  },
+  {
+    "addr": "0xc85c50",
+    "text": "CSC_RESTORESOLDITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85c80",
+    "text": "CSC_RESTORESOLDITEM: OnCSCRestoreSoldItem"
+  },
+  {
+    "addr": "0xc85cb0",
+    "text": "CSC_SOLDITEMLIST: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85cd8",
+    "text": "CSC_SOLDITEMLIST: OnCSCRequestSoldItemList"
+  },
+  {
+    "addr": "0xc85d08",
+    "text": "CSC_DELETESOLDITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc85d30",
+    "text": "CSC_DELETESOLDITEM: OnCSCRequestSoldItemDelete"
+  },
+  {
+    "addr": "0xc86440",
+    "text": "CSC_ITEMBUFFREMOVEBLESSSELF: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc86478",
+    "text": "CSC_ITEMBUFFREMOVEBLESSSELF: OnCSCItemBuffRemoveBlessSelf"
+  },
+  {
+    "addr": "0xc872c0",
+    "text": "CSC_PARTY_LOOTING_TYPE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc872f0",
+    "text": "CSC_PARTY_LOOTING_TYPE: OnCSCPartyLootingChange"
+  },
+  {
+    "addr": "0xc87320",
+    "text": "IPC_PARTY_LOOTINGCHANGE_ACK: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc87358",
+    "text": "IPC_PARTY_LOOTINGCHANGE_ACK: OnIPCPartyLootingChangeAck"
+  },
+  {
+    "addr": "0xc87390",
+    "text": "ITC_PARTY_LOOTINGCHANGE_ACK: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc873c8",
+    "text": "ITC_PARTY_LOOTINGCHANGE_ACK: OnITCPartyLootingChangeAck"
+  },
+  {
+    "addr": "0xc87400",
+    "text": "IPC_PARTY_LOOTINGCHANGE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc87430",
+    "text": "IPC_PARTY_LOOTINGCHANGE: OnIPCPartyLootingChange"
+  },
+  {
+    "addr": "0xc881a0",
+    "text": "IPC_OATHITEM_INFO: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc881c8",
+    "text": "IPC_OATHITEM_INFO: OnIPCOathInfoClear"
+  },
+  {
+    "addr": "0xc881f0",
+    "text": "ITC_OATHITEM_INFO: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc88218",
+    "text": "ITC_OATHITEM_INFO: OnITCOathInfoClear"
+  },
+  {
+    "addr": "0xc88500",
+    "text": "IPC_RESULTITEMS: OnIPCResultItems"
+  },
+  {
+    "addr": "0xc88f28",
+    "text": "CSC_PSHOPBUY: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc88f50",
+    "text": "CSC_PSHOPSELL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc890f0",
+    "text": "CSC_PARTYQUESTITEMLOOTING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc89120",
+    "text": "CSC_PARTYQUESTITEMLOOTING: OnCSCPartyQuestItemLooting"
+  },
+  {
+    "addr": "0xc89518",
+    "text": "CSC_ITEMDISINTEGRATE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc89548",
+    "text": "CSC_ITEMDISINTEGRATE: OnC2SItemDisintegrate"
+  },
+  {
+    "addr": "0xc895e0",
+    "text": "CSC_QUERYCASHITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc89608",
+    "text": "CSC_QUERYCASHITEM: OnCSCQueryCashItem"
+  },
+  {
+    "addr": "0xc89630",
+    "text": "CSC_CASH_INVENTORY_GET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc89660",
+    "text": "CSC_CASH_INVENTORY_GET: OnCSCCashInventoryGet"
+  },
+  {
+    "addr": "0xc89690",
+    "text": "IPC_CASH_INVENTORY_GET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc896c0",
+    "text": "IPC_CASH_INVENTORY_GET: OnIPCCashInventoryGetResult"
+  },
+  {
+    "addr": "0xc897c0",
+    "text": "CSC_USECASHITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc897e8",
+    "text": "CSC_USECASHITEM: OnCSCUseCashItem"
+  },
+  {
+    "addr": "0xc89810",
+    "text": "CSC_DESTROYCASHITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc89840",
+    "text": "CSC_DESTROYCASHITEM: OnCSCDestroyCashItem"
+  },
+  {
+    "addr": "0xc89870",
+    "text": "IPC_RESULTQUERYITEM: OnIPCResultQueryItem"
+  },
+  {
+    "addr": "0xc898a0",
+    "text": "IPC_RESULTUSEITEM: OnIPCResultUseItem"
+  },
+  {
+    "addr": "0xc898c8",
+    "text": "ITC_RESULTUSEITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc898f0",
+    "text": "ITC_RESULTUSEITEM: OnITCResultUseItem"
+  },
+  {
+    "addr": "0xc8a108",
+    "text": "CSC_IWAR_MAKEFORCETOWERBYITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8a140",
+    "text": "CSC_IWAR_MAKEFORCETOWERBYITEM: OnCSCMakeForceTowerByItem"
+  },
+  {
+    "addr": "0xc8a540",
+    "text": "IPC_ASHOP_SELLITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8a568",
+    "text": "IPC_ASHOP_SELLITEM: OnIPCAgentShopSellItemResult"
+  },
+  {
+    "addr": "0xc8a5a0",
+    "text": "IPC_ASHOP_BUYITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8a5c8",
+    "text": "IPC_ASHOP_BUYITEM: OnIPCAgentShopBuyItemResult"
+  },
+  {
+    "addr": "0xc8a5f8",
+    "text": "IPC_ASHOP_CANCELSELL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8a628",
+    "text": "IPC_ASHOP_CANCELSELL: OnIPCAgentShopCancelSellResult"
+  },
+  {
+    "addr": "0xc8a7e8",
+    "text": "ITC_ASHOP_SELLITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8a810",
+    "text": "ITC_ASHOP_SELLITEM: OnITCAgentShopSellItemResult"
+  },
+  {
+    "addr": "0xc8a848",
+    "text": "ITC_ASHOP_BUYITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8a870",
+    "text": "ITC_ASHOP_BUYITEM: OnITCAgentShopBuyItemResult"
+  },
+  {
+    "addr": "0xc8a8a0",
+    "text": "ITC_ASHOP_CANCELSELL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8a8d0",
+    "text": "ITC_ASHOP_CANCELSELL: OnITCAgentShopCancelSellResult"
+  },
+  {
+    "addr": "0xc8a9d0",
+    "text": "CSC_ASHOP_BUYITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8a9f8",
+    "text": "CSC_ASHOP_BUYITEM: OnCSCAgentShopBuyItem"
+  },
+  {
+    "addr": "0xc8aa28",
+    "text": "CSC_ASHOP_SELLITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8aa50",
+    "text": "CSC_ASHOP_SELLITEM: OnCSCAgentShopSellItem"
+  },
+  {
+    "addr": "0xc8aa80",
+    "text": "CSC_ASHOP_CANCELSELL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8aab0",
+    "text": "CSC_ASHOP_CANCELSELL: OnCSCAgentShopCancelSell"
+  },
+  {
+    "addr": "0xc8aba8",
+    "text": "IPC_PT_ASHOP_SELLITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8abd8",
+    "text": "IPC_PT_ASHOP_SELLITEM: OnIPCPersonalTradeAgentShopSellItemResult"
+  },
+  {
+    "addr": "0xc8ac20",
+    "text": "IPC_PT_ASHOP_BUYITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ac50",
+    "text": "IPC_PT_ASHOP_BUYITEM: OnIPCPersonalTradeAgentShopBuyItemResult"
+  },
+  {
+    "addr": "0xc8ac90",
+    "text": "IPC_PT_ASHOP_REJECTBUY: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8acc0",
+    "text": "IPC_PT_ASHOP_REJECTBUY: OnIPCPersonalTradeAgentShopRejectBuyResult"
+  },
+  {
+    "addr": "0xc8ad08",
+    "text": "IPC_PT_ASHOP_CANCELSELL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ad38",
+    "text": "IPC_PT_ASHOP_CANCELSELL: OnIPCPersonalTradeAgentShopCancelSellResult"
+  },
+  {
+    "addr": "0xc8adb8",
+    "text": "IPC_PT_ASHOP_RECEIVE_PROCEEDS: OnIPCPersonalTradeAgentShopReceiveProceedsResult"
+  },
+  {
+    "addr": "0xc8ae08",
+    "text": "ITC_PT_ASHOP_SELLITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ae38",
+    "text": "ITC_PT_ASHOP_SELLITEM: OnITCPersonalTradeAgentShopSellItemResult"
+  },
+  {
+    "addr": "0xc8ae80",
+    "text": "ITC_PT_ASHOP_BUYITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8aeb0",
+    "text": "ITC_PT_ASHOP_BUYITEM: OnITCPersonalTradeAgentShopBuyItemResult"
+  },
+  {
+    "addr": "0xc8aef0",
+    "text": "ITC_PT_ASHOP_REJECTBUY: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8af20",
+    "text": "ITC_PT_ASHOP_REJECTBUY: OnITCPersonalTradeAgentShopRejectBuyResult"
+  },
+  {
+    "addr": "0xc8af68",
+    "text": "ITC_PT_ASHOP_CANCELSELL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8af98",
+    "text": "ITC_PT_ASHOP_CANCELSELL: OnITCPersonalTradeAgentShopCancelSellResult"
+  },
+  {
+    "addr": "0xc8b018",
+    "text": "ITC_PT_ASHOP_RECEIVE_PROCEEDS: OnITCPersonalTradeAgentShopReceiveProceedsResult"
+  },
+  {
+    "addr": "0xc8b068",
+    "text": "CSC_PT_ASHOP_BUYITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8b098",
+    "text": "CSC_PT_ASHOP_BUYITEM: OnCSCPersonalTradeAgentShopBuyItem"
+  },
+  {
+    "addr": "0xc8b0d8",
+    "text": "CSC_PT_ASHOP_SELLITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8b108",
+    "text": "CSC_PT_ASHOP_SELLITEM: OnCSCPersonalTradeAgentShopSellItem"
+  },
+  {
+    "addr": "0xc8b148",
+    "text": "CSC_PT_ASHOP_REJECTBUY: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8b178",
+    "text": "CSC_PT_ASHOP_REJECTBUY: OnCSCPersonalTradeAgentShopRejectBuy"
+  },
+  {
+    "addr": "0xc8b1b8",
+    "text": "CSC_PT_ASHOP_CANCELSELL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8b1e8",
+    "text": "CSC_PT_ASHOP_CANCELSELL: OnCSCPersonalTradeAgentShopCancelSell"
+  },
+  {
+    "addr": "0xc8b260",
+    "text": "CSC_PT_ASHOP_RECEIVE_PROCEEDS: OnCSCPersonalTradeAgentShopReceiveProceeds"
+  },
+  {
+    "addr": "0xc8bc78",
+    "text": "CSC_EMS_RANDOMBOX_V2_ITEM_PURCHASE"
+  },
+  {
+    "addr": "0xc8bca0",
+    "text": "CSC_EMS_RANDOMBOX_V2_ITEM_PURCHASE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8bcd8",
+    "text": "CSC_EMS_RANDOMBOX_V2_ITEM_PURCHASE: OnCSCEMSRandomBoxV2ItemPurchase"
+  },
+  {
+    "addr": "0xc8bd20",
+    "text": "CSC_EMS_RANDOMBOX_V2_ITEM_DELETE"
+  },
+  {
+    "addr": "0xc8bd48",
+    "text": "CSC_EMS_RANDOMBOX_V2_ITEM_DELETE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8bd80",
+    "text": "CSC_EMS_RANDOMBOX_V2_ITEM_DELETE: OnCSCEMSRandomBoxV2ItemDelete"
+  },
+  {
+    "addr": "0xc8be60",
+    "text": "CSC_EMS_EVENT_DIALOG_OPEN: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8be90",
+    "text": "CSC_EMS_EVENT_DIALOG_OPEN: OnCSCEMSEventDialogOpen"
+  },
+  {
+    "addr": "0xc8d5c8",
+    "text": "CSC_GUILDEX_ITEM_PROCESS: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8d5f8",
+    "text": "CSC_GUILDEX_ITEM_PROCESS: OnCSCGuildItemProcessRequest"
+  },
+  {
+    "addr": "0xc8d630",
+    "text": "IPC_GUILDEX_ITEM_PROCESS: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8d660",
+    "text": "IPC_GUILDEX_ITEM_PROCESS: OnIPCGuildItemProcessResponse"
+  },
+  {
+    "addr": "0xc8d700",
+    "text": "ITC_GUILDEX_ITEM_PROCESS: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8d730",
+    "text": "ITC_GUILDEX_ITEM_PROCESS: OnITCGuildItemProcessResponse"
+  },
+  {
+    "addr": "0xc8d818",
+    "text": "CSC_BUY_SKILL_BOOK: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8d840",
+    "text": "CSC_BUY_SKILL_BOOK: OnCSCBuySkillBook"
+  },
+  {
+    "addr": "0xc8d950",
+    "text": "CSC_PRIVATE_LOOTING_TEMP_INVEN"
+  },
+  {
+    "addr": "0xc8d970",
+    "text": "CSC_PRIVATE_LOOTING_TEMP_INVEN: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8d9a8",
+    "text": "CSC_PRIVATE_LOOTING_TEMP_INVEN: OnCSCPrivateLootingTempInven"
+  },
+  {
+    "addr": "0xc8d9e8",
+    "text": "CSC_PARTY_LOOTING_DICE_ACTION: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8da20",
+    "text": "CSC_PARTY_LOOTING_DICE_ACTION: OnCSCPartyThrowDice"
+  },
+  {
+    "addr": "0xc8da58",
+    "text": "CSC_PARTY_LOOTING_AUCTION_ACTION"
+  },
+  {
+    "addr": "0xc8da80",
+    "text": "CSC_PARTY_LOOTING_AUCTION_ACTION: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8dab8",
+    "text": "CSC_PARTY_LOOTING_AUCTION_ACTION: OnCSCPartyBidAuction"
+  },
+  {
+    "addr": "0xc8dc70",
+    "text": "CSC_PREMIUMITEM_USING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8dca0",
+    "text": "CSC_PREMIUMITEM_USING: OnCSCUSGPremiumBead"
+  },
+  {
+    "addr": "0xc8dcd0",
+    "text": "IPC_PREMIUMITEM_USING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8dd00",
+    "text": "IPC_PREMIUMITEM_USING: OnIPCUSGPremiumBead"
+  },
+  {
+    "addr": "0xc8dd30",
+    "text": "ITC_PREMIUMITEM_USING: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8dd60",
+    "text": "ITC_PREMIUMITEM_USING: OnITCUSGPremiumBead"
+  },
+  {
+    "addr": "0xc8de30",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_GET"
+  },
+  {
+    "addr": "0xc8de58",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_GET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8de98",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_GET: OnIPCEMSMonsterDropLimitDataGet"
+  },
+  {
+    "addr": "0xc8dee0",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_SET"
+  },
+  {
+    "addr": "0xc8df08",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_SET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8df48",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_SET: OnIPCEMSMonsterDropLimitDataSet"
+  },
+  {
+    "addr": "0xc8df90",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_RESET"
+  },
+  {
+    "addr": "0xc8dfb8",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_RESET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8dff8",
+    "text": "IPC_EMS_MONSTER_DROP_LIMIT_DATA_RESET: OnIPCEMSMonsterDropLimitDataReset"
+  },
+  {
+    "addr": "0xc8e048",
+    "text": "CSC_DELAYED_ITEM_USING_REQUEST"
+  },
+  {
+    "addr": "0xc8e068",
+    "text": "CSC_DELAYED_ITEM_USING_REQUEST: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e0a0",
+    "text": "CSC_DELAYED_ITEM_USING_REQUEST: OnCSCDelayedItemUsingRequest"
+  },
+  {
+    "addr": "0xc8e0e0",
+    "text": "CSC_DELAYED_ITEM_USING_COMPLETE"
+  },
+  {
+    "addr": "0xc8e100",
+    "text": "CSC_DELAYED_ITEM_USING_COMPLETE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e138",
+    "text": "CSC_DELAYED_ITEM_USING_COMPLETE: OnCSCDelayedItemUsingComplete"
+  },
+  {
+    "addr": "0xc8e178",
+    "text": "CSC_DELAYED_ITEM_USING_ACCEPT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e1b0",
+    "text": "CSC_DELAYED_ITEM_USING_ACCEPT: OnCSCDelayedItemUsingAccept"
+  },
+  {
+    "addr": "0xc8e1f0",
+    "text": "CSC_DELAYED_ITEM_USING_DENY: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e228",
+    "text": "CSC_DELAYED_ITEM_USING_DENY: OnCSCDelayedItemUsingDeny"
+  },
+  {
+    "addr": "0xc8e260",
+    "text": "CSC_DELAYED_ITEM_USING_CANCEL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e298",
+    "text": "CSC_DELAYED_ITEM_USING_CANCEL: OnCSCDelayedItemUsingCancel"
+  },
+  {
+    "addr": "0xc8e2d8",
+    "text": "IPC_CABAL_GIFT_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e308",
+    "text": "IPC_CABAL_GIFT_ITEM: OnIPCUSGGiftCard"
+  },
+  {
+    "addr": "0xc8e330",
+    "text": "ITC_CABAL_GIFT_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e360",
+    "text": "ITC_CABAL_GIFT_ITEM: OnITCUSGGiftCard"
+  },
+  {
+    "addr": "0xc8e798",
+    "text": "CSC_MAIL_GET_RECEIVED_DETAIL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e7d0",
+    "text": "CSC_MAIL_GET_RECEIVED_DETAIL: OnCSCMailGetReceviedDetail"
+  },
+  {
+    "addr": "0xc8e810",
+    "text": "IPC_MAIL_GET_RECEIVED_DETAIL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e848",
+    "text": "IPC_MAIL_GET_RECEIVED_DETAIL: OnIPCMailGetReceviedDetail"
+  },
+  {
+    "addr": "0xc8e888",
+    "text": "CSC_MAIL_READ_RECEIVED: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e8b8",
+    "text": "CSC_MAIL_READ_RECEIVED: OnCSCMailReadRecevied"
+  },
+  {
+    "addr": "0xc8e8e8",
+    "text": "CSC_MAIL_GET_SENT_DETAIL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e918",
+    "text": "CSC_MAIL_GET_SENT_DETAIL: OnCSCMailGetSentDetail"
+  },
+  {
+    "addr": "0xc8e950",
+    "text": "IPC_MAIL_GET_SENT_DETAIL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e980",
+    "text": "IPC_MAIL_GET_SENT_DETAIL: OnIPCMailGetSentDetail"
+  },
+  {
+    "addr": "0xc8e9b8",
+    "text": "CSC_MAIL_RECEIVE_ALZ: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8e9e8",
+    "text": "CSC_MAIL_RECEIVE_ALZ: OnCSCMailReceiveAlz"
+  },
+  {
+    "addr": "0xc8ea18",
+    "text": "IPC_MAIL_RECEIVE_ALZ: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ea48",
+    "text": "IPC_MAIL_RECEIVE_ALZ: OnIPCMailReceiveAlz"
+  },
+  {
+    "addr": "0xc8ea78",
+    "text": "ITC_MAIL_RECEIVE_ALZ: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8eaa8",
+    "text": "ITC_MAIL_RECEIVE_ALZ: OnITCMailReceiveAlzProxy"
+  },
+  {
+    "addr": "0xc8ead8",
+    "text": "CSC_MAIL_RECEIVE_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8eb08",
+    "text": "CSC_MAIL_RECEIVE_ITEM: OnCSCMailReceiveItem"
+  },
+  {
+    "addr": "0xc8eb38",
+    "text": "IPC_MAIL_RECEIVE_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8eb68",
+    "text": "IPC_MAIL_RECEIVE_ITEM: OnIPCMailReceiveItem"
+  },
+  {
+    "addr": "0xc8eb98",
+    "text": "ITC_MAIL_RECEIVE_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ebc8",
+    "text": "ITC_MAIL_RECEIVE_ITEM: OnITCMailReceiveItemProxy"
+  },
+  {
+    "addr": "0xc8ec00",
+    "text": "CSC_MAIL_SEND: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ec28",
+    "text": "IPC_MAIL_SEND: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ec50",
+    "text": "ITC_MAIL_SEND: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ec78",
+    "text": "ITC_MAIL_SEND: OnITCMailSendProxy"
+  },
+  {
+    "addr": "0xc8eca0",
+    "text": "CSC_MAIL_RETURN: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ecc8",
+    "text": "CSC_MAIL_RETURN: OnCSCMailReturn"
+  },
+  {
+    "addr": "0xc8ecf0",
+    "text": "IPC_MAIL_RETURN: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ed18",
+    "text": "IPC_MAIL_RETURN: OnIPCMailReturn"
+  },
+  {
+    "addr": "0xc8ed40",
+    "text": "ITC_MAIL_RETURN: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ed68",
+    "text": "ITC_MAIL_RETURN: OnITCMailReturn"
+  },
+  {
+    "addr": "0xc8ed90",
+    "text": "CSC_MAIL_DELETE_RECEIVED: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8edc0",
+    "text": "CSC_MAIL_DELETE_RECEIVED: OnCSCMailDeleteReceived"
+  },
+  {
+    "addr": "0xc8edf8",
+    "text": "IPC_MAIL_DELETE_RECEIVED: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ee28",
+    "text": "IPC_MAIL_DELETE_RECEIVED: OnIPCMailDeleteReceived"
+  },
+  {
+    "addr": "0xc8ee60",
+    "text": "CSC_MAIL_DELETE_SENT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ee90",
+    "text": "CSC_MAIL_DELETE_SENT: OnCSCMailDeleteSent"
+  },
+  {
+    "addr": "0xc8eec0",
+    "text": "IPC_MAIL_DELETE_SENT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8eef0",
+    "text": "IPC_MAIL_DELETE_SENT: OnIPCMailDeleteSent"
+  },
+  {
+    "addr": "0xc8ef20",
+    "text": "CSC_MAIL_REPORT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ef48",
+    "text": "CSC_MAIL_REPORT: OnCSCMailReport"
+  },
+  {
+    "addr": "0xc8ef70",
+    "text": "IPC_MAIL_REPORT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ef98",
+    "text": "IPC_MAIL_REPORT: OnIPCMailReport"
+  },
+  {
+    "addr": "0xc8efc0",
+    "text": "CSC_MAIL_GET_RECEIVED_PET_INFO"
+  },
+  {
+    "addr": "0xc8efe0",
+    "text": "CSC_MAIL_GET_RECEIVED_PET_INFO: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f018",
+    "text": "CSC_MAIL_GET_RECEIVED_PET_INFO: OnCSCMailGetReceivedPetInfo"
+  },
+  {
+    "addr": "0xc8f058",
+    "text": "IPC_MAIL_GET_RECEIVED_PET_INFO"
+  },
+  {
+    "addr": "0xc8f078",
+    "text": "IPC_MAIL_GET_RECEIVED_PET_INFO: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f0b0",
+    "text": "IPC_MAIL_GET_RECEIVED_PET_INFO: OnIPCMailGetReceivedPetInfo"
+  },
+  {
+    "addr": "0xc8f0f0",
+    "text": "CSC_MAIL_GET_SENT_PET_INFO: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f120",
+    "text": "CSC_MAIL_GET_SENT_PET_INFO: OnCSCMailGetSentPetInfo"
+  },
+  {
+    "addr": "0xc8f158",
+    "text": "IPC_MAIL_GET_SENT_PET_INFO: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f188",
+    "text": "IPC_MAIL_GET_SENT_PET_INFO: OnIPCMailGetSentPetInfo"
+  },
+  {
+    "addr": "0xc8f1c0",
+    "text": "IPC_MAIL_NEW_RECEIVED: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f1f0",
+    "text": "IPC_MAIL_NEW_RECEIVED: OnIPCMailNewReceived"
+  },
+  {
+    "addr": "0xc8f220",
+    "text": "CSC_MAIL_RECEIVER_FIND: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f250",
+    "text": "CSC_MAIL_RECEIVER_FIND: OnCSCMailReceiverFind"
+  },
+  {
+    "addr": "0xc8f280",
+    "text": "IPC_MAIL_RECEIVER_FIND: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f2b0",
+    "text": "IPC_MAIL_RECEIVER_FIND: OnIPCMailReceiverFind"
+  },
+  {
+    "addr": "0xc8f2e0",
+    "text": "ITC_MAIL_RECEIVER_FIND: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f310",
+    "text": "ITC_MAIL_RECEIVER_FIND: OnITCMailReceiverFind"
+  },
+  {
+    "addr": "0xc8f340",
+    "text": "CSC_EVENT_INVENTORY_RECEIVE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f378",
+    "text": "CSC_EVENT_INVENTORY_RECEIVE: OnCSCEventInventoryReceive"
+  },
+  {
+    "addr": "0xc8f3b0",
+    "text": "IPC_EVENT_INVENTORY_RECEIVE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f3e8",
+    "text": "IPC_EVENT_INVENTORY_RECEIVE: OnIPCEventInventoryReceiveResult"
+  },
+  {
+    "addr": "0xc8f428",
+    "text": "ITC_EVENT_INVENTORY_RECEIVE_RESULT"
+  },
+  {
+    "addr": "0xc8f450",
+    "text": "ITC_EVENT_INVENTORY_RECEIVE_RESULT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8f488",
+    "text": "ITC_EVENT_INVENTORY_RECEIVE_RESULT: OnITCEventInventoryReceiveResult"
+  },
+  {
+    "addr": "0xc8fdf0",
+    "text": "CSC_STORAGE_EXCHANGE_DROP: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8fe20",
+    "text": "CSC_STORAGE_EXCHANGE_DROP: OnCSCStorageExchangeDrop"
+  },
+  {
+    "addr": "0xc8fe58",
+    "text": "CSC_INVENTORY_ITEM_MULTI_MOVE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8fe90",
+    "text": "CSC_INVENTORY_ITEM_MULTI_MOVE: OnCSCInventoryItemMutiMove"
+  },
+  {
+    "addr": "0xc8fed0",
+    "text": "CSC_WAREHOUSE_ITEM_MULTI_MOVE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ff08",
+    "text": "CSC_WAREHOUSE_ITEM_MULTI_MOVE: OnCSCWarehouseItemMutiMove"
+  },
+  {
+    "addr": "0xc8ff48",
+    "text": "CSC_ITEM_ATTACH: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc8ff70",
+    "text": "CSC_ITEM_ATTACH: OnCSCItemAttach"
+  },
+  {
+    "addr": "0xc902b0",
+    "text": "CSC_ITEM_SHAPE_CHANGE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc902e0",
+    "text": "CSC_ITEM_SHAPE_CHANGE: OnCSCItemShapeChange"
+  },
+  {
+    "addr": "0xc90310",
+    "text": "CSC_ITEM_SHAPE_RESTORATION: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc90340",
+    "text": "CSC_ITEM_SHAPE_RESTORATION: OnCSCItemShapeRestoration"
+  },
+  {
+    "addr": "0xc90378",
+    "text": "CSC_ITEM_SHAPE_EXPIRATION: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc903a8",
+    "text": "CSC_ITEM_SHAPE_EXPIRATION: OnCSCItemShapeExpiration"
+  },
+  {
+    "addr": "0xc91628",
+    "text": "CSC_MISSIONBATTLE_BUYING_BUFF: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc91660",
+    "text": "CSC_MISSIONBATTLE_BUYING_BUFF: OnCSCMissionBattleBuingUsing"
+  },
+  {
+    "addr": "0xc92b88",
+    "text": "CSC_ITEM_GROUP_SEPARATE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc92bb8",
+    "text": "CSC_ITEM_GROUP_SEPARATE: OnItemGroupSeparate"
+  },
+  {
+    "addr": "0xc92be8",
+    "text": "CSC_ITEM_ALL_MERGE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc92c10",
+    "text": "CSC_ITEM_ALL_MERGE: OnItemMergeAll"
+  },
+  {
+    "addr": "0xc92c38",
+    "text": "CSC_WAREHOUSE_ITEM_ALL_MERGE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc92c70",
+    "text": "CSC_WAREHOUSE_ITEM_ALL_MERGE: OnWarehouseItemMergeAll"
+  },
+  {
+    "addr": "0xc92ca8",
+    "text": "CSC_ITEM_DELETE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc92cd0",
+    "text": "IPC_NEW_CHSHITEM_NOTIFY_CHANGE"
+  },
+  {
+    "addr": "0xc92cf0",
+    "text": "IPC_NEW_CHSHITEM_NOTIFY_CHANGE: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc92d28",
+    "text": "IPC_NEW_CHSHITEM_NOTIFY_CHANGE: OnNewCashItemNotifyChange"
+  },
+  {
+    "addr": "0xc92df8",
+    "text": "CSC_REPAIR_LIMIT_BREAK: OnCSCRepairBreakItem"
+  },
+  {
+    "addr": "0xc92e28",
+    "text": "CSC_SUBSCRIBE_ITEM_AUTO_RENEWAL_SET"
+  },
+  {
+    "addr": "0xc92e50",
+    "text": "CSC_SUBSCRIBE_ITEM_AUTO_RENEWAL_SET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc92e90",
+    "text": "CSC_SUBSCRIBE_ITEM_AUTO_RENEWAL_SET: OnCSCSubscribeItemAutoRenewalSet"
+  },
+  {
+    "addr": "0xc92ed8",
+    "text": "CSC_SUBSCRIBE_ITEM_EXPIRATION: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc92f10",
+    "text": "CSC_SUBSCRIBE_ITEM_EXPIRATION: OnCSCSubscribeItemExpiration"
+  },
+  {
+    "addr": "0xc94918",
+    "text": "IPC_LOG_GUILD_TOP_RANK_REWARD: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc94950",
+    "text": "IPC_LOG_GUILD_TOP_RANK_REWARD: OnIPCLogGuildTopRankReward"
+  },
+  {
+    "addr": "0xc94990",
+    "text": "IPC_LOG_GUILD_BONUS_RANK_REWARD"
+  },
+  {
+    "addr": "0xc949b0",
+    "text": "IPC_LOG_GUILD_BONUS_RANK_REWARD: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc949e8",
+    "text": "IPC_LOG_GUILD_BONUS_RANK_REWARD: OnIPCLogGuildBonusRankReward"
+  },
+  {
+    "addr": "0xc952f0",
+    "text": "CSC_DIMENSION_INVENTORY_LIST: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc95328",
+    "text": "CSC_DIMENSION_INVENTORY_LIST: OnCSCDimensionInventoryList"
+  },
+  {
+    "addr": "0xc95368",
+    "text": "ITC_DIMENSION_INVENTORY_LIST_RESULT"
+  },
+  {
+    "addr": "0xc95390",
+    "text": "ITC_DIMENSION_INVENTORY_LIST_RESULT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc953d0",
+    "text": "ITC_DIMENSION_INVENTORY_LIST_RESULT: OnITCDimensionInventoryListResult"
+  },
+  {
+    "addr": "0xc95418",
+    "text": "CSC_DIMENSION_INVENTORY_EXPEND"
+  },
+  {
+    "addr": "0xc95438",
+    "text": "CSC_DIMENSION_INVENTORY_EXPEND: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc95470",
+    "text": "CSC_DIMENSION_INVENTORY_EXPEND: OnCSCDimensionInventoryExpend"
+  },
+  {
+    "addr": "0xc954b0",
+    "text": "ITC_DIMENSION_INVENTORY_EXPEND_RESULT"
+  },
+  {
+    "addr": "0xc954d8",
+    "text": "ITC_DIMENSION_INVENTORY_EXPEND_RESULT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc95518",
+    "text": "ITC_DIMENSION_INVENTORY_EXPEND_RESULT: OnITCDimensionInventoryExpendResult"
+  },
+  {
+    "addr": "0xc95568",
+    "text": "CSC_DIMENSION_INVENTORY_MOVE_PROCESS"
+  },
+  {
+    "addr": "0xc95590",
+    "text": "CSC_DIMENSION_INVENTORY_MOVE_PROCESS: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc955d0",
+    "text": "CSC_DIMENSION_INVENTORY_MOVE_PROCESS: OnCSCDimensionInventoryMoveProcess"
+  },
+  {
+    "addr": "0xc95620",
+    "text": "IPC_DIMENSION_INVENTORY_LIST_RES"
+  },
+  {
+    "addr": "0xc95648",
+    "text": "IPC_DIMENSION_INVENTORY_LIST_RES: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc95680",
+    "text": "IPC_DIMENSION_INVENTORY_LIST_RES: OnIPCDimensionInventoryListResponse"
+  },
+  {
+    "addr": "0xc956c8",
+    "text": "IPC_DIMENSION_INVENTORY_EXPEND_RES"
+  },
+  {
+    "addr": "0xc956f0",
+    "text": "IPC_DIMENSION_INVENTORY_EXPEND_RES: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc95728",
+    "text": "IPC_DIMENSION_INVENTORY_EXPEND_RES: OnIPCDimensionInventoryExpendResponse"
+  },
+  {
+    "addr": "0xc95778",
+    "text": "IPC_DIMENSION_INVENTORY_UPDATE_RES"
+  },
+  {
+    "addr": "0xc957a0",
+    "text": "IPC_DIMENSION_INVENTORY_UPDATE_RES: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc957d8",
+    "text": "IPC_DIMENSION_INVENTORY_UPDATE_RES: OnIPCDimensionInventoryUpdateResponse"
+  },
+  {
+    "addr": "0xc95828",
+    "text": "ITC_DIMENSION_INVENTORY_UPDATE_RESULT"
+  },
+  {
+    "addr": "0xc95850",
+    "text": "ITC_DIMENSION_INVENTORY_UPDATE_RESULT: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc95890",
+    "text": "ITC_DIMENSION_INVENTORY_UPDATE_RESULT: OnITCDimensionInventoryUpdateResult"
+  },
+  {
+    "addr": "0xc978c8",
+    "text": "CSC_CASH_SERVICE_PERIOD_ITEM_REWARD"
+  },
+  {
+    "addr": "0xc978f0",
+    "text": "CSC_CASH_SERVICE_PERIOD_ITEM_REWARD: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc97930",
+    "text": "CSC_CASH_SERVICE_PERIOD_ITEM_REWARD: OnCSCCashServicePeriodItemReward"
+  },
+  {
+    "addr": "0xc97978",
+    "text": "CSC_CASH_SERVICE_PERSONAL_BUY_LIMIT_INIT_REQ"
+  },
+  {
+    "addr": "0xc979a8",
+    "text": "CSC_CASH_SERVICE_PERSONAL_BUY_LIMIT_INIT_REQ: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc979f0",
+    "text": "CSC_CASH_SERVICE_PERSONAL_BUY_LIMIT_INIT_REQ: OnCSCCashServicePersonalBuyLimitInitReq"
+  },
+  {
+    "addr": "0xc97ae8",
+    "text": "IPC_CASH_SERVICE_USER_TRADE_INFO_GET"
+  },
+  {
+    "addr": "0xc97b10",
+    "text": "IPC_CASH_SERVICE_USER_TRADE_INFO_GET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc97b50",
+    "text": "IPC_CASH_SERVICE_USER_TRADE_INFO_GET: OnIPCCashServiceUserTradeInfoGetResult"
+  },
+  {
+    "addr": "0xc97ba0",
+    "text": "IPC_CASH_SERVICE_SERVER_TRADE_INFO_GET"
+  },
+  {
+    "addr": "0xc97bc8",
+    "text": "IPC_CASH_SERVICE_SERVER_TRADE_INFO_GET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc97c08",
+    "text": "IPC_CASH_SERVICE_SERVER_TRADE_INFO_GET: OnIPCCashServiceServerTradeInfoGetResult"
+  },
+  {
+    "addr": "0xc97cc0",
+    "text": "IPC_CASH_SERVICE_CHARACTER_TRADE_INFO_GET"
+  },
+  {
+    "addr": "0xc97cf0",
+    "text": "IPC_CASH_SERVICE_CHARACTER_TRADE_INFO_GET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc97d30",
+    "text": "IPC_CASH_SERVICE_CHARACTER_TRADE_INFO_GET: OnIPCCashServiceCharacterTradeInfoGetResult"
+  },
+  {
+    "addr": "0xc98cd0",
+    "text": "CSC_SPECAIL_GIFT_BOX_GET_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc98d08",
+    "text": "CSC_SPECAIL_GIFT_BOX_GET_ITEM: OnCSCSpecialBoxGet"
+  },
+  {
+    "addr": "0xc98d40",
+    "text": "CSC_SERVICE_BENEFIT_BOX_GET_ITEM"
+  },
+  {
+    "addr": "0xc98d68",
+    "text": "CSC_SERVICE_BENEFIT_BOX_GET_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc98da0",
+    "text": "CSC_SERVICE_BENEFIT_BOX_GET_ITEM: OnCSCServiceBoxGet"
+  },
+  {
+    "addr": "0xc98dd8",
+    "text": "CSC_SPECIAL_INVENTORY_LIST: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc98e08",
+    "text": "CSC_SPECIAL_INVENTORY_LIST: OnCSCSpecialInventoryList"
+  },
+  {
+    "addr": "0xc9aaf8",
+    "text": "CSC_ITEM_COLLECTION_ITEM_REGISTER"
+  },
+  {
+    "addr": "0xc9ab20",
+    "text": "CSC_ITEM_COLLECTION_ITEM_REGISTER: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9ab58",
+    "text": "CSC_ITEM_COLLECTION_ITEM_REGISTER: OnCSCItemCollectionItemRegister"
+  },
+  {
+    "addr": "0xc9aba0",
+    "text": "CSC_ITEM_COLLECTION_REWARD: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9abd0",
+    "text": "CSC_ITEM_COLLECTION_REWARD: OnCSCItemCollectionReward"
+  },
+  {
+    "addr": "0xc9aff0",
+    "text": "CSC_GACHA_SYSTEM_POOL_ITEM: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9b020",
+    "text": "CSC_GACHA_SYSTEM_POOL_ITEM: OnCSCGachaSystemPoolItemList"
+  },
+  {
+    "addr": "0xc9b0c0",
+    "text": "IPC_EVENT_ITEM_COLLECTION_DATA"
+  },
+  {
+    "addr": "0xc9b0e0",
+    "text": "IPC_EVENT_ITEM_COLLECTION_DATA: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9b118",
+    "text": "IPC_EVENT_ITEM_COLLECTION_DATA: OnIPCItemCollectionEventData"
+  },
+  {
+    "addr": "0xc9b158",
+    "text": "CSC_ITEM_COLLECTION_SEAL: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9b188",
+    "text": "CSC_ITEM_COLLECTION_SEAL: OnCSCItemCollectionSeal"
+  },
+  {
+    "addr": "0xc9b230",
+    "text": "IPC_EVENT_INVENTORY_NEW_RECEIVED"
+  },
+  {
+    "addr": "0xc9b258",
+    "text": "IPC_EVENT_INVENTORY_NEW_RECEIVED: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9b290",
+    "text": "IPC_EVENT_INVENTORY_NEW_RECEIVED: OnIPCEventInventoryNewReceived"
+  },
+  {
+    "addr": "0xc9b340",
+    "text": "CSC_SECRET_SHOP_ITEM_BUY: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9b370",
+    "text": "CSC_SECRET_SHOP_ITEM_BUY: OnCSCSecretShopItemBuy"
+  },
+  {
+    "addr": "0xc9b418",
+    "text": "IPC_DUNGEON_SPECIAL_ITEM_OBTAIN_INFO"
+  },
+  {
+    "addr": "0xc9b440",
+    "text": "IPC_DUNGEON_SPECIAL_ITEM_OBTAIN_INFO: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9b480",
+    "text": "IPC_DUNGEON_SPECIAL_ITEM_OBTAIN_INFO: OnIPCDungeonObtainInfo"
+  },
+  {
+    "addr": "0xc9b7e0",
+    "text": "IPC_SPAMMAIL_WORD_GET: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9b810",
+    "text": "IPC_SPAMMAIL_WORD_GET: OnIPCSpamMailWordGetResult"
+  },
+  {
+    "addr": "0xc9b848",
+    "text": "IPC_SPAMMAIL_WORD_NOTIFY_CHANGED"
+  },
+  {
+    "addr": "0xc9b870",
+    "text": "IPC_SPAMMAIL_WORD_NOTIFY_CHANGED: UserActionTopFilter"
+  },
+  {
+    "addr": "0xc9b8a8",
+    "text": "IPC_SPAMMAIL_WORD_NOTIFY_CHANGED: OnIPCSpamMailWordNotifyChanged"
+  },
+  {
+    "addr": "0xc9c910",
+    "text": "(strcmp(Addr, \"\") != 0) && (Port != 0)"
+  },
+  {
+    "addr": "0xc9cb58",
+    "text": "(strcmp(Addr.c_str(), \"\") != 0) && (Port != 0)"
+  },
+  {
+    "addr": "0xc9ccd8",
+    "text": "(strcmp(AddrForClient, \"\") != 0) && (PortForClient != 0)"
+  },
+  {
+    "addr": "0xc9e410",
+    "text": "ItemErrorLog"
+  },
+  {
+    "addr": "0xc9e450",
+    "text": "OnCSCPShopBuy"
+  },
+  {
+    "addr": "0xc9e4c4",
+    "text": "check 'pBuyUserCtx' fail"
+  },
+  {
+    "addr": "0xc9e4dd",
+    "text": "check 'pBuyUserDataCtx' fail"
+  },
+  {
+    "addr": "0xc9e4fa",
+    "text": "check 'pC2SPShopBuy' fail"
+  },
+  {
+    "addr": "0xc9e550",
+    "text": "Proc/../Proc/Item/BelongItem.h"
+  },
+  {
+    "addr": "0xc9e570",
+    "text": "PSHOP_MODE_SELLING, pInventorySlot->bIsUsed(false). charIdx:%d"
+  },
+  {
+    "addr": "0xc9e5b0",
+    "text": "PSHOP_MODE_BUYING, pInventorySlot->bIsUsed(true). charIdx:%d"
+  },
+  {
+    "addr": "0xc9e5f0",
+    "text": "PSHOP_MODE_SELLING, Mismatch Item(Kind:%q/%q, Opt:%q/%q). charIdx:%d"
+  },
+  {
+    "addr": "0xca194d",
+    "text": "PvP_Enter_Item"
+  },
+  {
+    "addr": "0xca195c",
+    "text": "PvP_Reward_Item"
+  },
+  {
+    "addr": "0xca1a40",
+    "text": "script.Load(cValue, \"PvP_Enter_Item\")"
+  },
+  {
+    "addr": "0xca1a68",
+    "text": "script.Load(cValue, \"PvP_Reward_Item\")"
+  },
+  {
+    "addr": "0xca1bc0",
+    "text": "Not Exist EntryItem : CharIdx(%d)"
+  },
+  {
+    "addr": "0xca1c10",
+    "text": "Can't Remove EntryItem : CharIdx(%d)"
+  },
+  {
+    "addr": "0xca4c40",
+    "text": "30IPS_MAIL_SEND_PVPBATTLE_REWARD"
+  },
+  {
+    "addr": "0xca65f0",
+    "text": "AddQuestItemByCancel"
+  },
+  {
+    "addr": "0xca673c",
+    "text": "check 'pQuestItem' fail"
+  },
+  {
+    "addr": "0xca6758",
+    "text": "ItemOpt AddCount(0). CharIdx:%d, QuestIdx:%d, SlotIdx:%d, Item(%q,%q)"
+  },
+  {
+    "addr": "0xca67a0",
+    "text": "Invalid Recover Item : CharIdx(%d), Item(%q,%q), Quest(%d)"
+  },
+  {
+    "addr": "0xca6838",
+    "text": "Invalid Forcecalibur ItemKind. ItemKind:%q, CharIdx:%d, "
+  },
+  {
+    "addr": "0xca6948",
+    "text": "QSTNPCACTIN_G : CIDX(%d), iQuestIdx(%d), iSlotIdx(%d), iKindIdx(%q), iItemOpt(%q)"
+  },
+  {
+    "addr": "0xca82d0",
+    "text": "Can't Remove EntryItem : CharIdx(%d) SlotIdx(%d) dungeonIdx(%d)"
+  },
+  {
+    "addr": "0xcaaf00",
+    "text": "LoadDropEffectData"
+  },
+  {
+    "addr": "0xcaaf50",
+    "text": "NotifyLootingSpecialItem"
+  },
+  {
+    "addr": "0xcab0ed",
+    "text": "DropEffect"
+  },
+  {
+    "addr": "0xcab210",
+    "text": "script.Load(cValue, \"DropEffect\")"
+  },
+  {
+    "addr": "0xcab238",
+    "text": "Dungeon Special Item Load Data. Duplicate ItemKind, ItemOption. DungeonIdx(%d), ItemKindIdx(%d), ItemOption(%d)"
+  },
+  {
+    "addr": "0xcaf360",
+    "text": "OnCSCSecretShopItemBuy"
+  },
+  {
+    "addr": "0xcaf4b4",
+    "text": "saleItem.count <= 512"
+  },
+  {
+    "addr": "0xcaf528",
+    "text": "nor_item_list"
+  },
+  {
+    "addr": "0xcaf536",
+    "text": "q_item_list"
+  },
+  {
+    "addr": "0xcaf670",
+    "text": "ITEMUNIT::IsValidItem(saleItem.itemKind, false)"
+  },
+  {
+    "addr": "0xcaf6a0",
+    "text": "saleItem.count <= NORMAL_INVENTORY_SLOT_NUM"
+  },
+  {
+    "addr": "0xcaf6d0",
+    "text": "ratioSum >= (MAX_ITEMDROPRATE_ABS - 0x80)"
+  },
+  {
+    "addr": "0xcaf750",
+    "text": "script.Load(cValue, \"nor_item_list\")"
+  },
+  {
+    "addr": "0xcaf778",
+    "text": "ITEMUNIT::IsValidItem(itemCost.itemKind, false)"
+  },
+  {
+    "addr": "0xcaf7a8",
+    "text": "script.Load(cValue, \"q_item_list\")"
+  },
+  {
+    "addr": "0xcaf7d0",
+    "text": "[SecretShop] Sale Item Data Rate Error"
+  },
+  {
+    "addr": "0xcaf868",
+    "text": "[SecretShop] Sale Item Data Error. shopIndex(%d), Special(%d)"
+  },
+  {
+    "addr": "0xcaf8a8",
+    "text": "[SecretShop] Sale Item Check Error.  CharIdx(%d), shopIndex(%d), Special(%d), slot(%d)"
+  },
+  {
+    "addr": "0xcaf970",
+    "text": "[SecretShop] Sale Item Pay Error. CharIdx(%d), shopIndex(%d), Special(%d), slot(%d)"
+  },
+  {
+    "addr": "0xcb8610",
+    "text": "ITEMUNIT::IsValidItem(material.itemIndex, true)"
+  },
+  {
+    "addr": "0xcb9fe3",
+    "text": "Cost_Item_id1"
+  },
+  {
+    "addr": "0xcb9ff9",
+    "text": "Cost_Item_id2"
+  },
+  {
+    "addr": "0xcba128",
+    "text": "newData.costItemIdx1 == 0 || ITEMUNIT::IsValidItem(newData.costItemIdx1, true)"
+  },
+  {
+    "addr": "0xcba178",
+    "text": "newData.costItemIdx2 == 0 || ITEMUNIT::IsValidItem(newData.costItemIdx2, true)"
+  },
+  {
+    "addr": "0xcbe6f9",
+    "text": "AbilityItem_Index"
+  },
+  {
+    "addr": "0xcbe719",
+    "text": "Item1id"
+  },
+  {
+    "addr": "0xcbe721",
+    "text": "Item1opt"
+  },
+  {
+    "addr": "0xcbe72a",
+    "text": "Item1count"
+  },
+  {
+    "addr": "0xcbe735",
+    "text": "Item2id"
+  },
+  {
+    "addr": "0xcbe73d",
+    "text": "Item2opt"
+  },
+  {
+    "addr": "0xcbe746",
+    "text": "Item2count"
+  },
+  {
+    "addr": "0xcbe980",
+    "text": "ITEMUNIT::IsValidItem(key.elements.itemKind, true)"
+  },
+  {
+    "addr": "0xcbe9b8",
+    "text": "(costItemKind == 0) || ITEMUNIT::IsValidItem(costItemKind, true)"
+  },
+  {
+    "addr": "0xcc01f0",
+    "text": "OnIPCSpamMailWordGetResult"
+  },
+  {
+    "addr": "0xcc0210",
+    "text": "OnIPCSpamMailWordNotifyChanged"
+  },
+  {
+    "addr": "0xcc0310",
+    "text": "Proc/SpamMail.cpp"
+  },
+  {
+    "addr": "0xcc0328",
+    "text": "[SpamMailCheck] Get(%d). WordCount(%d)"
+  },
+  {
+    "addr": "0xcc03b8",
+    "text": "[SpamMailCheck] Catch SpamMail Word. CharacterIdx(%d), WordIndex(%d), Word(%s)"
+  },
+  {
+    "addr": "0xcc3418",
+    "text": "ITEMUNIT::IsValidItem(markingData.itemIndex, true)"
+  },
+  {
+    "addr": "0xcc35e8",
+    "text": "Can't find marking data. CharacterIdx(%d), Group(%d), Line(%d), ItemCount(%d)"
+  },
+  {
+    "addr": "0xcc3638",
+    "text": "Invalid Item Type. Slot(%d), CharacterIdx(%d)"
+  },
+  {
+    "addr": "0xcc37c0",
+    "text": "Not Enough Item Need Item Count (%d) Inventory Item Count (%d)"
+  },
+  {
+    "addr": "0xcc4d90",
+    "text": "PutToInventory"
+  },
+  {
+    "addr": "0xcc4e70",
+    "text": "PutToWarehouse"
+  },
+  {
+    "addr": "0xcc4e80",
+    "text": "ItemErrorLog"
+  },
+  {
+    "addr": "0xcc4f30",
+    "text": "OnCSCStorageExchangeDrop"
+  },
+  {
+    "addr": "0xcc4f50",
+    "text": "OnC2SAcsyItemXEquit"
+  },
+  {
+    "addr": "0xcc4f70",
+    "text": "OnCSCInventoryItemMutiMove"
+  },
+  {
+    "addr": "0xcc4f90",
+    "text": "OnCSCWarehouseItemMutiMove"
+  },
+  {
+    "addr": "0xcc503c",
+    "text": "Invalid ItemSlot. charIdx(%d)"
+  },
+  {
+    "addr": "0xcc5060",
+    "text": "Invalid Stackable Item : ItemType(%d), FromCount(%d), ToCount(%d)"
+  },
+  {
+    "addr": "0xcc50d8",
+    "text": "%s : CharIdx(%d), Source(%d, %d), Target(%d, %d),Exception(%d), Item(%q, %q, %q, %d)"
+  },
+  {
+    "addr": "0xcc5170",
+    "text": "Invalid ItemSlot. charIdx(%d), sourceItemSlot(%d), targetItemSlot(%d)"
+  },
+  {
+    "addr": "0xcc51b8",
+    "text": "Not Empty ItemSlot. charIdx(%d), SlotNum(%d)"
+  },
+  {
+    "addr": "0xcc8040",
+    "text": "OnCSCSubscribeItemAutoRenewalSet"
+  },
+  {
+    "addr": "0xcc8070",
+    "text": "OnCSCSubscribeItemExpiration"
+  },
+  {
+    "addr": "0xcc8170",
+    "text": "Subscribe_Item"
+  },
+  {
+    "addr": "0xcc817f",
+    "text": "Subscribe_item_list"
+  },
+  {
+    "addr": "0xcc8193",
+    "text": "Proc/SubscribeItem.cpp"
+  },
+  {
+    "addr": "0xcc81aa",
+    "text": "Item_idx"
+  },
+  {
+    "addr": "0xcc81ea",
+    "text": "Subscribe_item_value"
+  },
+  {
+    "addr": "0xcc8210",
+    "text": "script.Load(cValue, \"Subscribe_item_list\")"
+  },
+  {
+    "addr": "0xcc8240",
+    "text": "script.Load(cValue, \"Subscribe_item_value\")"
+  },
+  {
+    "addr": "0xcc8270",
+    "text": "Not Enough Cost. CharIdx(%d), ItemKind(%q), Forcegem(%d), Cost(%d)"
+  },
+  {
+    "addr": "0xcc82e8",
+    "text": "Is Not Expired. CharIdx(%d), ItemKind(%q), ItemOpt(%q), ItemPeriod(%d)"
+  },
+  {
+    "addr": "0xccef30",
+    "text": "OnREQTradeRequst"
+  },
+  {
+    "addr": "0xccef50",
+    "text": "OnCSCTradeOpnEvt"
+  },
+  {
+    "addr": "0xccef70",
+    "text": "OnCSCTradeAddItm"
+  },
+  {
+    "addr": "0xccef88",
+    "text": "ItemErrorLog"
+  },
+  {
+    "addr": "0xccefa0",
+    "text": "OnCSCTradeRmvItm"
+  },
+  {
+    "addr": "0xccefc0",
+    "text": "OnCSCTradeAddAlz"
+  },
+  {
+    "addr": "0xccefe0",
+    "text": "OnCSCTradeClsEvt"
+  },
+  {
+    "addr": "0xccf000",
+    "text": "OnREQTradeReqLst"
+  },
+  {
+    "addr": "0xccf0f0",
+    "text": "Proc/Trade.cpp"
+  },
+  {
+    "addr": "0xccf0ff",
+    "text": "check 'pC2STradeAddAlz' fail"
+  },
+  {
+    "addr": "0xccf139",
+    "text": "check 'pC2STradeClsEvt' fail"
+  },
+  {
+    "addr": "0xccf156",
+    "text": "Trade Cancel Ovelapped ! "
+  },
+  {
+    "addr": "0xccf170",
+    "text": "check 'pRESTradeReqLst' fail"
+  },
+  {
+    "addr": "0xccf190",
+    "text": "Invalid Alz For Trade (From. %d To. %d) : tradeAlz(%q)"
+  },
+  {
+    "addr": "0xcd0a20",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xcd0b60",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xcd1558",
+    "text": "UseItem_Index"
+  },
+  {
+    "addr": "0xcd16e1",
+    "text": "Need_Item"
+  },
+  {
+    "addr": "0xcd1a00",
+    "text": "Trophy Appraise Error : ErrorType(%d), CharIdx(%d), ItemIdx(%d), IdxMap(%d), Type(%d), TryCount(%d)"
+  },
+  {
+    "addr": "0xcd1a68",
+    "text": "Trophy Rollback Error : ErrorType(%d), CharIdx(%d), ItemIdx(%d), IdxMap(%d), Type(%d), TryCount(%d)"
+  },
+  {
+    "addr": "0xcd1b38",
+    "text": "Invalid TrophyItemSlots : ResultType(%d)"
+  },
+  {
+    "addr": "0xcd2010",
+    "text": "Not Match Item. CharacterIndex(%d), ItemIndex(%d), NeedItemIndex(%d)"
+  },
+  {
+    "addr": "0xcd2058",
+    "text": "Not enough ItemCount. CharacterIndex(%d), curCount(%d), NeedCount(%d)"
+  },
+  {
+    "addr": "0xcd21b0",
+    "text": "Not enough ItemCount. CharacterIndex(%d), curCount1(%d), NeedCount1(%d), curCount2(%d), NeedCount2(%d)"
+  },
+  {
+    "addr": "0xcd7f80",
+    "text": "OnWarehouseItemMergeAll"
+  },
+  {
+    "addr": "0xcd7f98",
+    "text": "Proc/WareHouse.cpp"
+  },
+  {
+    "addr": "0xcd7fc8",
+    "text": "WareHouse was cached aleady! (%d)"
+  },
+  {
+    "addr": "0xcd7ff0",
+    "text": "Invalid Warehouse SlotIdx: CharIdx(%d), SlotIdx(%d)"
+  },
+  {
+    "addr": "0xcd8028",
+    "text": "Diffrent Warehouse SlotIdx: CharIdx(%d), SlotIdx(%d, %d)"
+  },
+  {
+    "addr": "0xcd8068",
+    "text": "Limit Warehouse Alz Overflow. charIndex(%d), limitWarehouseAlz(%q), warehouseAlz(%q)"
+  },
+  {
+    "addr": "0xcdaf40",
+    "text": "RewardItem000"
+  },
+  {
+    "addr": "0xcdb018",
+    "text": "INVALID Item Reward : ItemKind(%q)"
+  },
+  {
+    "addr": "0xcdb040",
+    "text": ", [current] itemIndex(%q) questIdx(%d),, count(%d) : [data] missionitemIdx(%q), missionitemoption(%q), count(%d)"
+  },
+  {
+    "addr": "0xcdc628",
+    "text": "QuestItemError (%d:%q:%q:%d)"
+  },
+  {
+    "addr": "0xcdc645",
+    "text": "QuestItemError (%d:%d:%d:%d)"
+  },
+  {
+    "addr": "0xcedfd0",
+    "text": "Proc/Item/ItemAcsy.cpp"
+  },
+  {
+    "addr": "0xcedfe8",
+    "text": "[EquipLimit] Limited By Arcana : CurrentEquipedType(%d), ItemType(%d), Arcana Slot Number (%d)"
+  },
+  {
+    "addr": "0xcf0ab0",
+    "text": "ChangeItem"
+  },
+  {
+    "addr": "0xcf0abb",
+    "text": "change old item to new : (On)"
+  },
+  {
+    "addr": "0xcf0ad9",
+    "text": "OldItemIndex"
+  },
+  {
+    "addr": "0xcf0ae6",
+    "text": "OldItemOption"
+  },
+  {
+    "addr": "0xcf0af4",
+    "text": "NewItemIndex"
+  },
+  {
+    "addr": "0xcf0b01",
+    "text": "NewItemOption"
+  },
+  {
+    "addr": "0xcf0b10",
+    "text": "Proc/Item/ItemChangeManager.cpp"
+  },
+  {
+    "addr": "0xcf0b30",
+    "text": "ITEMUNIT::IsValidItem(changeIdx, false)"
+  },
+  {
+    "addr": "0xcf0b58",
+    "text": "change old item to new : (Off)"
+  },
+  {
+    "addr": "0xcf22fd",
+    "text": "Proc/Item/ItemProc.cpp"
+  },
+  {
+    "addr": "0xcf3f30",
+    "text": "OnUSGWarpCashItem"
+  },
+  {
+    "addr": "0xcf3f48",
+    "text": "OnUSGItemSwap"
+  },
+  {
+    "addr": "0xcf3f60",
+    "text": "OnUSGItemGiftCard"
+  },
+  {
+    "addr": "0xcf41c0",
+    "text": "OnCSCItemBuffRemoveBlessSelf"
+  },
+  {
+    "addr": "0xcf4260",
+    "text": "OnUSGChangeNationItem"
+  },
+  {
+    "addr": "0xcf4280",
+    "text": "OnUSGStackableElixirItem"
+  },
+  {
+    "addr": "0xcf42c0",
+    "text": "OnUSGTimeReduceItem"
+  },
+  {
+    "addr": "0xcf42f6",
+    "text": "Proc/Item/ItemUsing.cpp"
+  },
+  {
+    "addr": "0xcf431c",
+    "text": "Proc/Item/../../World.h"
+  },
+  {
+    "addr": "0xcf434c",
+    "text": "check 'pC2SItemUsing00' fail"
+  },
+  {
+    "addr": "0xcf4438",
+    "text": "Invalid Stackable Item : Charidx(%d), ItemType(%d), ItemCount(%d)"
+  },
+  {
+    "addr": "0xcf4480",
+    "text": "Fail to Check target on SkillBuffPotion, Charidx(%d) Itemidx(%d)"
+  },
+  {
+    "addr": "0xcf44c8",
+    "text": "[ForcecaliburBuff] Potion, Charidx(%d) Itemidx(%d) Result(%d)"
+  },
+  {
+    "addr": "0xcf4508",
+    "text": "Fail to SkillBuffPotion, Charidx(%d) Itemidx(%d) Result(%d)"
+  },
+  {
+    "addr": "0xcf45b0",
+    "text": "PET invalid inventory pet slot : characterIdx(%d),  slotIdx(%d)"
+  },
+  {
+    "addr": "0xcf4628",
+    "text": "PET invalid petInformation : characterIdx(%d), petSerial(%d)"
+  },
+  {
+    "addr": "0xcf46a8",
+    "text": "PET invalid pet seal item use : characterIdx(%d), Flag(%d), pet level(%d), itemIdx(%d). <low(%d), max(%d)>"
+  },
+  {
+    "addr": "0xcf4718",
+    "text": "PET invalid pet slot index : characteridx(%d), inventory slot index(%d)"
+  },
+  {
+    "addr": "0xcf4760",
+    "text": "PET invalid inventory rename slot : characterIdx(%d),  inventory slot idx(%d)"
+  },
+  {
+    "addr": "0xcf47b0",
+    "text": "PET this pet is already sealed : characterIdx(%d), inventory slot idx(%d), iKindIdx(%q)"
+  },
+  {
+    "addr": "0xcf4808",
+    "text": "PET petInformation null : characterIdx(%d), inventory slot idx(%d), petSerial(%d)"
+  },
+  {
+    "addr": "0xcf48e0",
+    "text": "Pet::Option::ClearTab(%d) fail. petSerial:%d, petSlotIdx:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xcf4928",
+    "text": "PET ChangeKit: Invalid ItemOption: characterIdx(%d), targetPetItemIdx(%d)"
+  },
+  {
+    "addr": "0xcf4978",
+    "text": "charIdx:%d, itemtype:%d, itemKindIdx:%q iSlotIdx:%d, invenKindIdx:%q"
+  },
+  {
+    "addr": "0xcf49c0",
+    "text": "invalid gambleTicketType. charIdx:%d, itemKind:%q, slotIdx:%d"
+  },
+  {
+    "addr": "0xcf4a00",
+    "text": "no exist user. charIdx:%d, result:%d, slotIdx:%d, itemKind:%q, itemSerial:%q, period:%d"
+  },
+  {
+    "addr": "0xcf4a58",
+    "text": "no exist user(pUserDataCtx == NULL). charIdx:%d, result:%d, slotIdx:%d, itemKind:%q, itemSerial:%q, period:%d"
+  },
+  {
+    "addr": "0xcf4ac8",
+    "text": "pInventorySlot->bIsUsed(true). charIdx:%d, slotIdx:%d, itemKind:%q, itemSerial:%q, period:%d"
+  },
+  {
+    "addr": "0xcf4bb0",
+    "text": "No Unilimited Target Item : CharIdx(%d), SlotIdx(%d), ItemKind(%q), Duration(%d)"
+  },
+  {
+    "addr": "0xcf4c08",
+    "text": "Can't Change : CharIdx(%d), Group(%d), ItemKindIdx(%q)"
+  },
+  {
+    "addr": "0xcf4c78",
+    "text": "Invalid ItemType : CharIndex(%d), itemType(%d)"
+  },
+  {
+    "addr": "0xcf4ca8",
+    "text": "Invalid ItemSerial(0) : CharIndex(%d), SlotIdx(%d), iKindIdx(%q)"
+  },
+  {
+    "addr": "0xcf4cf0",
+    "text": "Inventory::Backup(%d) : CharIndex(%d), SlotIdx(%d)"
+  },
+  {
+    "addr": "0xcf4d70",
+    "text": "Inventory::Recover(%d) : CharIndex(%d), SlotIdx(%d)"
+  },
+  {
+    "addr": "0xcf4df8",
+    "text": "Invalid ItemType : CharIdx(%d), itemType(%d)"
+  },
+  {
+    "addr": "0xcf4f18",
+    "text": "Invalid IMRW Item subtype : %d"
+  },
+  {
+    "addr": "0xcf5090",
+    "text": "Pet::Option::Clear fail. petSerial:%d, petSlotIdx:%d, charIdx:%d"
+  },
+  {
+    "addr": "0xcf50d8",
+    "text": "Inventory Backup Fail(%d) %d, %d"
+  },
+  {
+    "addr": "0xcf5100",
+    "text": "Inventory Recover Fail(%d) %d, %d"
+  },
+  {
+    "addr": "0xcf51c0",
+    "text": "Inventory::Backup Fail : CharIndex(%d), InvenSlot(%d), Result(%d)"
+  },
+  {
+    "addr": "0xcf5208",
+    "text": "check 'pTargetInventorySlot' fail"
+  },
+  {
+    "addr": "0xcf5230",
+    "text": "Mismatch Item Grade:CharIdx(%d), SrcSlot(%d), Target(%d)"
+  },
+  {
+    "addr": "0xcf53a8",
+    "text": "Invalid inventory target slot : characterIdx(%d),  targetSlotIdx(%d)"
+  },
+  {
+    "addr": "0xcf5478",
+    "text": "Invalid DummyCostumeInformation : characterIdx(%d), dummyCostumeSerial(%q)"
+  },
+  {
+    "addr": "0xcf5540",
+    "text": "ChangeNation Error : CharIdx(%d), CurrentNationCode(%d), ItemIndex(%d), Item.iOpt1(%d)"
+  },
+  {
+    "addr": "0xcf5598",
+    "text": "Invalid ItemSlotCount : CharIdx(%d), SlotCount(%d)"
+  },
+  {
+    "addr": "0xcf55d0",
+    "text": "Invalid RequestCount : CharIdx(%d), requestItemCount(%d), inventorySlotCount(%d)"
+  },
+  {
+    "addr": "0xcf5628",
+    "text": "Invalid ItemSlot1st : CharIdx(%d), InventorySlotCount1st(%d)"
+  },
+  {
+    "addr": "0xcf5668",
+    "text": "Invalid ItemSlot1stItemKind : CharIdx(%d), InventorySlotCount1st(%d), RequestKindIdx(%d)"
+  },
+  {
+    "addr": "0xcf56c8",
+    "text": "Invalid ItemSlot1stItemValue : CharIdx(%d), InventorySlotCount1st(%d), RequestUnitRewardValue(%d)"
+  },
+  {
+    "addr": "0xcf5730",
+    "text": "Invalid ItemSlot1stItemType : CharIdx(%d), InventorySlotCount1st(%d), RequestUnitItemType(%d)"
+  },
+  {
+    "addr": "0xcf5790",
+    "text": "Invalid ItemSlot : CharIdx(%d), SlotIdx(%d), CheckSlotCount(%d/%d)"
+  },
+  {
+    "addr": "0xcf57d8",
+    "text": "Invalid ItemSlot Duplicate : CharIdx(%d), SlotIdx(%d), CheckSlotCount(%d/%d)"
+  },
+  {
+    "addr": "0xcf5890",
+    "text": "Invalid ItemOption : CharIdx(%d), SlotIdx(%d), ItemOptionCount(%d), ItemOptionValue(%d), RequestItemValue(%d), CheckSlotCount(%d/%d)"
+  },
+  {
+    "addr": "0xcf5918",
+    "text": "Invalid ItemPeriod : CharIdx(%d), SlotIdx(%d), ItemPeriod(%d), RequestItemPeriod(%d), CheckSlotCount(%d/%d)"
+  },
+  {
+    "addr": "0xcf5988",
+    "text": "Invalid ItemCountToInventory : InvenItemCount(%d), RequestItemCount(%d)"
+  },
+  {
+    "addr": "0xcf59d0",
+    "text": "Invalid RequestCount : CharIdx(%d), itemType(%d) , RequestCount(%d)"
+  },
+  {
+    "addr": "0xcf5af0",
+    "text": "Not Match ItemType. CharacterIndex(%d), ItemIndex(%d)"
+  },
+  {
+    "addr": "0xcf5b28",
+    "text": "Not Merit TimeReduceType. CharacterIndex(%d), ItemIndex(%d)"
+  },
+  {
+    "addr": "0xcf5b68",
+    "text": "Not Matched TimeReduceTime. CharacterIndex(%d), ItemIndex(%d)"
+  },
+  {
+    "addr": "0xcf5ba8",
+    "text": "Invalid ItemCountToInventory : InvenItemCount(%d), UsingItemCount(%d)"
+  },
+  {
+    "addr": "0xcf5bf0",
+    "text": "Invalid ReduceType : itemIndex(%d), ReduceType(%d)"
+  },
+  {
+    "addr": "0xcf5c23",
+    "text": "Proc/Item/../Cast.h"
+  },
+  {
+    "addr": "0xd01db0",
+    "text": "SetMobsDropUnit"
+  },
+  {
+    "addr": "0xd01dd0",
+    "text": "RemoveEntryItem"
+  },
+  {
+    "addr": "0xd01df0",
+    "text": "IncreaseItemDropCount"
+  },
+  {
+    "addr": "0xd020f8",
+    "text": "Can't Remove BoostItem : CharIndex(%d), DungeonIdx(%d)"
+  },
+  {
+    "addr": "0xd02130",
+    "text": "Can't Remove BoostItem (itemIdx != needItemIdx) : CharIndex(%d), SlotIdx(%d), itemIdx(%d), DungeonIdx(%d)"
+  },
+  {
+    "addr": "0xd021a0",
+    "text": "Can't Remove BoostItem (itemCount < 1) : CharIndex(%d), SlotIdx(%d), itemCount(%d), DungeonIdx(%d)"
+  },
+  {
+    "addr": "0xd02208",
+    "text": "Can't Remove BoostItem (RemainItemCount != 0) : CharIndex(%d), RemainItemCount(%d), DungeonIdx(%d)"
+  },
+  {
+    "addr": "0xd03d10",
+    "text": "CheckDungeonBoostItem"
+  },
+  {
+    "addr": "0xd04039",
+    "text": "RemoveItem"
+  },
+  {
+    "addr": "0xd044ea",
+    "text": "Reward_ItemKind"
+  },
+  {
+    "addr": "0xd044fa",
+    "text": "Reward_ItemOption"
+  },
+  {
+    "addr": "0xd0450c",
+    "text": "Reward_ItemDuration"
+  },
+  {
+    "addr": "0xd04680",
+    "text": "DBoost_ItemIdx"
+  },
+  {
+    "addr": "0xd0468f",
+    "text": "DBoost_ItemCount"
+  },
+  {
+    "addr": "0xd046a0",
+    "text": "DBoost_DropRate"
+  },
+  {
+    "addr": "0xd04816",
+    "text": "BoxItemIdx"
+  },
+  {
+    "addr": "0xd04dd0",
+    "text": "ITEMUNIT::IsValidItem(qddata->_quOpenItem.iKindIdx, false)"
+  },
+  {
+    "addr": "0xd05090",
+    "text": "ITEMUNIT::IsValidItem(mddata->_quOpenItem.iKindIdx, false)"
+  },
+  {
+    "addr": "0xd05418",
+    "text": "ITEMUNIT::IsValidItem(pDungeonData->needNotifyItem_, true)"
+  },
+  {
+    "addr": "0xd05938",
+    "text": "Between<BYTE>(pMobsDataEx->multiDropType, ServerMobType::ItemDrop::Single, ServerMobType::ItemDrop::Multiple)"
+  },
+  {
+    "addr": "0xd05f18",
+    "text": "ITEMUNIT::IsValidItem(data.Info.itemInfo.itemKind, false)"
+  },
+  {
+    "addr": "0xd063b8",
+    "text": "ITEMUNIT::IsValidItem(itemUnit.iKindIdx, true)"
+  },
+  {
+    "addr": "0xd06438",
+    "text": "ITEMUNIT::IsValidItem(data.itemKindIdx, true)"
+  },
+  {
+    "addr": "0xd096e0",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xd09820",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xd09c00",
+    "text": "SetMaxDropCount"
+  },
+  {
+    "addr": "0xd0a053",
+    "text": "ignoreDamageDrop.Value()"
+  },
+  {
+    "addr": "0xd0a343",
+    "text": "pvpIgnoreDamageDrop.Value()"
+  },
+  {
+    "addr": "0xd0a35f",
+    "text": "pveIgnoreDamageDrop.Value()"
+  },
+  {
+    "addr": "0xd0a3a8",
+    "text": "damageDrop.Value()"
+  },
+  {
+    "addr": "0xd0a4ea",
+    "text": "pveDamageDrop.Value()"
+  },
+  {
+    "addr": "0xd0a59b",
+    "text": "pvpDamageDrop.Value()"
+  },
+  {
+    "addr": "0xd0a950",
+    "text": "offsetIgnoreDamageDrop.Value()"
+  },
+  {
+    "addr": "0xd0a9b0",
+    "text": "pvpOffsetIgnoreDamageDrop.Value()"
+  },
+  {
+    "addr": "0xd0a9d8",
+    "text": "pveOffsetIgnoreDamageDrop.Value()"
+  },
+  {
+    "addr": "0xd0ad18",
+    "text": "[EventCollection] fail to GetItemCollectionCurrentCount. CharacterIdx(%d), missionIdx(%d), slotIdx(%d)"
+  },
+  {
+    "addr": "0xd0ad80",
+    "text": "[EventCollection] fail to AddItemCollectionCurrentCount. CharacterIdx(%d), missionIdx(%d), slotIdx(%d)"
+  },
+  {
+    "addr": "0xd0ae38",
+    "text": "[EventCollection] fail to IsItemCollectionReward. CharacterIdx(%d), missionIdx(%d)"
+  },
+  {
+    "addr": "0xd0ae90",
+    "text": "[EventCollection] fail to SetItemCollectionReward. CharacterIdx(%d), missionIdx(%d)"
+  },
+  {
+    "addr": "0xd0b538",
+    "text": "DropCount(%d/%d). ServerDependency(%s). Item(%q, %q, %d)"
+  },
+  {
+    "addr": "0xd104a0",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xd105e0",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xd10def",
+    "text": "Itemidx1"
+  },
+  {
+    "addr": "0xd10df8",
+    "text": "ItemOpt1"
+  },
+  {
+    "addr": "0xd10e01",
+    "text": "Itemidx2"
+  },
+  {
+    "addr": "0xd10e0a",
+    "text": "ItemOpt2"
+  },
+  {
+    "addr": "0xd10e13",
+    "text": "Itemidx3"
+  },
+  {
+    "addr": "0xd10e1c",
+    "text": "ItemOpt3"
+  },
+  {
+    "addr": "0xd115e8",
+    "text": "ITEMUNIT::IsValidItem(skillBook, true)"
+  },
+  {
+    "addr": "0xd11638",
+    "text": "skillBookData.sItemSkillBook.skillIndex == pNpcsData->sSkillUnit[iNSetIdx].iSkillIdx"
+  },
+  {
+    "addr": "0xd11690",
+    "text": "skillBookData.sItemSkillBook.skillLevel == pNpcsData->sSkillUnit[iNSetIdx].iSkillLv"
+  },
+  {
+    "addr": "0xd116e8",
+    "text": "skillBookData.sItemSkillBook.trainLimitLv >= 0 || skillBookData.sItemSkillBook.trainLimitLv <= g_pServerCtxEx->maxLevel"
+  },
+  {
+    "addr": "0xd11e90",
+    "text": "ITEMUNIT::IsValidItem(itemRewardData.itemIndex, true)"
+  },
+  {
+    "addr": "0xd11ec8",
+    "text": "ITEMUNIT::GetItemType(itemRewardData.itemIndex) == IDT_LOTS"
+  },
+  {
+    "addr": "0xd120a8",
+    "text": "(itemKind == 0) || ITEMUNIT::IsValidItem(itemKind, false)"
+  },
+  {
+    "addr": "0xd121f0",
+    "text": "Between<int>(pMobsCtx->multiDropType, ServerMobType::ItemDrop::Single, ServerMobType::ItemDrop::Multiple)"
+  },
+  {
+    "addr": "0xd13930",
+    "text": "CheckItemSerial"
+  },
+  {
+    "addr": "0xd13940",
+    "text": "TItemSerial ItemSerialManager::IssueSerial(TItemKindIdx)"
+  },
+  {
+    "addr": "0xd13980",
+    "text": "OnResultItems"
+  },
+  {
+    "addr": "0xd13d40",
+    "text": "void boost::io::detail::format_item<Ch, Tr, Alloc>::compute_states() [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>]"
+  },
+  {
+    "addr": "0xd13e80",
+    "text": "void boost::io::detail::put(T, const boost::io::detail::format_item<Ch, Tr, Alloc>&, typename boost::basic_format<Ch, Tr, Alloc>::string_type&, typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t&, boost::io::detail::locale_t*) [with Ch = char; Tr = std::char_traits<char>; Alloc = std::allocator<char>; T = const boost::io::detail::put_holder<char, std::char_traits<char> >&; typename boost::basic_format<Ch, Tr, Alloc>::string_type = std::__cxx11::basic_string<char>; typename boost::basic_format<Ch, Tr, Alloc>::internal_streambuf_t = boost::io::basic_altstringbuf<char, std::char_traits<char>, std::allocator<char> >; boost::io::detail::locale_t = std::locale]"
+  },
+  {
+    "addr": "0xd142f7",
+    "text": "DropItemCount"
+  },
+  {
+    "addr": "0xd14358",
+    "text": "Not Found Item Serial Info: ItemIdx(%d)"
+  },
+  {
+    "addr": "0xd14380",
+    "text": "pItemSerialData->iSerialEnd < serialMax"
+  },
+  {
+    "addr": "0xd143a8",
+    "text": "pIPSResultItems->bGroupIdx == pServerCtxEx_->iGroupIdx"
+  },
+  {
+    "addr": "0xd14550",
+    "text": "[ContentsControl] individualDropDungeonData_.size()(%d)"
+  },
+  {
+    "addr": "0xd145e0",
+    "text": "[ContentsControl] itemData_.size()(%d)"
+  },
+  {
+    "addr": "0xd146d8",
+    "text": "[ContentsControl] epicDropData_.size()(%d)"
+  },
+  {
+    "addr": "0xd14708",
+    "text": "[ContentsControl] slotDropData_.size()(%d)"
+  },
+  {
+    "addr": "0xd14738",
+    "text": "[ContentsControl] worldDropData_.size()(%d)"
+  },
+  {
+    "addr": "0xd14a20",
+    "text": "15IPS_ITEMSERIAL0"
+  },
+  {
+    "addr": "0xd14b20",
+    "text": "23ACE_Unmanaged_SingletonI17ItemSerialManager14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xd14b80",
+    "text": "13ACE_SingletonI17ItemSerialManager14ACE_Null_MutexE"
+  },
+  {
+    "addr": "0xd14de0",
+    "text": "17ItemSerialManager"
+  },
+  {
+    "addr": "0xd16550",
+    "text": "ReloadAlzDropControlData"
+  },
+  {
+    "addr": "0xd1697f",
+    "text": "UseDropDiscount"
+  },
+  {
+    "addr": "0xd1698f",
+    "text": "useDropDiscount(%s)"
+  },
+  {
+    "addr": "0xd16aa5",
+    "text": "AllowTradeChannel"
+  },
+  {
+    "addr": "0xd16ab7",
+    "text": "AllowTradeChannel(%s)"
+  },
+  {
+    "addr": "0xd16acd",
+    "text": "UseCheckInventoryHack"
+  },
+  {
+    "addr": "0xd16ae3",
+    "text": "UseInventoryHackCheck(%s)"
+  },
+  {
+    "addr": "0xd16afd",
+    "text": "UseCutUserInventoryHack"
+  },
+  {
+    "addr": "0xd16b15",
+    "text": "UseCutUserInventoryHack(%s)"
+  },
+  {
+    "addr": "0xd16b55",
+    "text": "LimitInventoryAlzSave"
+  },
+  {
+    "addr": "0xd16b6b",
+    "text": "LimitWarehouseAlzSave"
+  },
+  {
+    "addr": "0xd16b81",
+    "text": "LimitTradeAlz"
+  },
+  {
+    "addr": "0xd16b8f",
+    "text": "invenAlz > limitTradeAlz"
+  },
+  {
+    "addr": "0xd16ba8",
+    "text": "warehouseAlz > limitTradeAlz"
+  },
+  {
+    "addr": "0xd16c35",
+    "text": "DelayPartyLeaderLooting"
+  },
+  {
+    "addr": "0xd16c4d",
+    "text": "DelayPartyLeaderLooting(%d)"
+  },
+  {
+    "addr": "0xd16d1a",
+    "text": "LimitTradeChatLev"
+  },
+  {
+    "addr": "0xd16d43",
+    "text": "LimitTradeChatLev(%d)"
+  },
+  {
+    "addr": "0xd16ef5",
+    "text": "UseCheckBelongItem"
+  },
+  {
+    "addr": "0xd16f08",
+    "text": "UseCheckBelongItem(%s)"
+  },
+  {
+    "addr": "0xd170b6",
+    "text": "UseTradeChannelRestriction"
+  },
+  {
+    "addr": "0xd17132",
+    "text": "AlzDropRate"
+  },
+  {
+    "addr": "0xd1713e",
+    "text": "AlzBombDropRate"
+  },
+  {
+    "addr": "0xd173fb",
+    "text": "UseCashItemPeriodClear"
+  },
+  {
+    "addr": "0xd17412",
+    "text": "UseCashItemPeriodClear(%s)"
+  },
+  {
+    "addr": "0xd17443",
+    "text": "SoldItemRestoreLimitTime"
+  },
+  {
+    "addr": "0xd17577",
+    "text": "UseAllItemDrop"
+  },
+  {
+    "addr": "0xd17586",
+    "text": "UseAllItemDrop(%d)"
+  },
+  {
+    "addr": "0xd1781c",
+    "text": "UseItemChangeManager"
+  },
+  {
+    "addr": "0xd17831",
+    "text": "UseItemChangeManager(%s)"
+  },
+  {
+    "addr": "0xd1784a",
+    "text": "UseDeleteExpiredEventItems"
+  },
+  {
+    "addr": "0xd17985",
+    "text": "LogLevelInventoryLogDump"
+  },
+  {
+    "addr": "0xd1799e",
+    "text": "LogLevelInventoryLogDump(%d)"
+  },
+  {
+    "addr": "0xd17c8b",
+    "text": "MinTradeLevel"
+  },
+  {
+    "addr": "0xd17c99",
+    "text": "MinTradeLevel(%d)"
+  },
+  {
+    "addr": "0xd17d1b",
+    "text": "ItemTimeout"
+  },
+  {
+    "addr": "0xd17d27",
+    "text": "ItemTimeout(%d)"
+  },
+  {
+    "addr": "0xd17d37",
+    "text": "ItemOwnTimeout"
+  },
+  {
+    "addr": "0xd17d46",
+    "text": "ItemOwnTimeout(%d)"
+  },
+  {
+    "addr": "0xd17d59",
+    "text": "ItemTimeoutInIWar"
+  },
+  {
+    "addr": "0xd17d6b",
+    "text": "ItemTimeoutInIWar(%d)"
+  },
+  {
+    "addr": "0xd17d81",
+    "text": "ItemOwnTimeoutInIWar"
+  },
+  {
+    "addr": "0xd17d96",
+    "text": "ItemOwnTimeoutInIWar(%d)"
+  },
+  {
+    "addr": "0xd18138",
+    "text": "UseLimitAlzSave : inventory(%q), warehouse(%q)"
+  },
+  {
+    "addr": "0xd18240",
+    "text": "DimensionPortInventoryExtendFee"
+  },
+  {
+    "addr": "0xd183e0",
+    "text": "UseTradeChannelRestriction(%s)"
+  },
+  {
+    "addr": "0xd186c8",
+    "text": "SoldItemRestoreLimitTime : Minute(%d)"
+  },
+  {
+    "addr": "0xd18a88",
+    "text": "UseDeleteExpiredEventItems(%s)"
+  },
+  {
+    "addr": "0xd18b48",
+    "text": "MinTradeBattleStyleMasteryLevel"
+  },
+  {
+    "addr": "0xd18b68",
+    "text": "MinTradeBattleStyleMasteryLevel(%d)"
+  },
+  {
+    "addr": "0xd1b104",
+    "text": "dequeues %d item"
+  }
+]

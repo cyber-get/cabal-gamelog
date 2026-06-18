@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Runtime logs
+logs/
+*.log
+trc-import.last.log
+
+# Runtime environment files (contain secrets)
+*.env
+*.env.linux
+!*.env.example
+
+# Test data and reimports
+reimport-test/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary files
+/tmp/
+*.tmp

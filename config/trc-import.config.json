@@ -1,0 +1,16 @@
+ 
+ {
+  "trc_dir": "/var/log/cabal",
+  "server_name": "Server01",
+  "episode_tag": "EP35",
+  "contract_version": 1,
+  "mode": "dry-run",
+  "allow_unknown": false,
+  "limit": null,
+  "archive_dir": "",
+  "delete_after_process": false,
+  "min_age_minutes": 10,
+  "status_log_path": "/home/cabal_gamelog/trc-import.last.log",
+  "parser_name": "trc_importer",
+  "parser_version": "3.1.0"
+}

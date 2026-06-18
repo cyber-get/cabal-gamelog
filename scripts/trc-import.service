@@ -1,0 +1,14 @@
+[Unit]
+Description=TRC Import Runner (Cabal Audit DB)
+After=network.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/cabal_gamelog
+EnvironmentFile=/home/cabal_gamelog/scripts/trc-import.env
+ExecStart=/home/cabal_gamelog/scripts/trc-import-linux.sh
+User=root
+Group=root
+
+[Install]
+WantedBy=multi-user.target
